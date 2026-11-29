@@ -1,18 +1,6 @@
 [
   {
     "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pokemon TCG Mega Evolutions Delta Reign Three Booster Blister",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-evolutions-delta-reign-three-booster-blister",
-    "price": "$46.99",
-    "timestamp": "2026-11-03T04:05:07.123764+00:00",
-    "priority": true,
-    "image": "http://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolutions-Delta-Reign-Three-Booster-Blister.png?v=1793676664",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "OCARE NZ - Pokemon TCG",
     "title": "Pokemon TCG Scarlet & Violet Surging Sparks Booster",
     "url": "https://ocare.co.nz/products/pokemon-tcg-scarlet-violet-surging-sparks-booster",
     "price": "$18.99",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
+    "price": "$260.00",
+    "timestamp": "2026-11-29T02:01:33.228880+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_EN.jpg?v=1795163630",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 2.48
   }
 ]
