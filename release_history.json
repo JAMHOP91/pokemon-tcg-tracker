@@ -1,29 +1,5 @@
 [
   {
-    "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Sylveon ex Box / Greninja ex Box",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-sylveon-ex-box-greninja-ex-box",
-    "price": "$139.99",
-    "timestamp": "2026-11-03T04:46:02.235617+00:00",
-    "priority": true,
-    "image": "http://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Sylveon-ex-Box-Greninja-ex-Box.png?v=1787564274",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 3.11
-  },
-  {
-    "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pokemon TCG 30th Celebration Elite Trainer Box",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
-    "price": "$299.99",
-    "timestamp": "2026-11-03T04:46:02.235617+00:00",
-    "priority": true,
-    "image": "http://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box.png?v=1787562786",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 2.94
-  },
-  {
     "site": "Kidzstuffonline - Pokemon TCG",
     "title": "Pok\u00e9mon TCG Delta Reign Elite Trainer Box pre order",
     "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box",
@@ -11997,6 +11973,30 @@
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Ditto-Premium-Collection.png?v=1794959627",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[RESTOCK] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
+    "price": "$120.00",
+    "timestamp": "2026-11-30T10:31:47.499730+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Elite-Trainer-Box_EN_1200x1144.jpg?v=1795134766",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[RESTOCK] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$350.00",
+    "timestamp": "2026-11-30T10:31:47.499730+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
