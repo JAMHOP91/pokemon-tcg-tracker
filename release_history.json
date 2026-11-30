@@ -1,18 +1,6 @@
 [
   {
     "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Delta Reign Elite Trainer Box pre order",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box",
-    "price": "$149.99",
-    "timestamp": "2026-11-03T05:01:22.226217+00:00",
-    "priority": false,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/PokemonTCG-MegaEvolution6DeltaReignEliteTrainerB.webp?v=1793676866",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.47
-  },
-  {
-    "site": "Kidzstuffonline - Pokemon TCG",
     "title": "Pokemon TCG 30th Celebration Booster Bundle",
     "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-30th-celebration-booster-bundle",
     "price": "$89.99",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
+    "price": "$10.99",
+    "timestamp": "2026-11-30T20:02:15.462081+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
