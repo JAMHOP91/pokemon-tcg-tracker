@@ -1,29 +1,5 @@
 [
   {
-    "site": "Hobby Station - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014Delta Reign Booster Box",
-    "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolution-delta-reign-booster-box/",
-    "price": "$338.26",
-    "timestamp": "2026-11-04T01:16:06.305728+00:00",
-    "priority": true,
-    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30505/images/80351/10-10446-120-Delta-Reign-Boosters-2__54247.1793753612.220.220.jpg?c=2",
-    "limit": "Max purchase: 1 unit",
-    "seen_count": 0,
-    "msrp_ratio": 1.02
-  },
-  {
-    "site": "Hobby Station - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014Delta Reign Three-Booster Blister",
-    "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolution-delta-reign-three-booster-blister/",
-    "price": "$30.43",
-    "timestamp": "2026-11-04T01:16:06.305728+00:00",
-    "priority": true,
-    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30504/images/80349/10-10440-120-Delta-Reign-3-Booster-Blister-1__93968.1793753609.220.220.jpg?c=2",
-    "limit": "Max purchase: 1 unit",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pok\u00e9mon TCG Lumiose City Mini Tin (Assorted)",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-lumiose-city-mini-tin-assorted",
@@ -11997,6 +11973,30 @@
     "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
+    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
+    "price": "$29.99",
+    "timestamp": "2026-12-01T22:35:00.915251+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-01T22:35:00.915251+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/AscendedHeroes_BoosterPack_8ed9bca8-9882-4d72-86b6-3119b3c6604a.webp?v=1794434962",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
