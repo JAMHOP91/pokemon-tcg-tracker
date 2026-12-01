@@ -1,17 +1,5 @@
 [
   {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Pokemon TCG Pitch Black Booster Box",
-    "url": "https://toytime.co.nz/products/pokemon-tcg-pitch-black-booster-box-pre-order-17-7-2026",
-    "price": "$360.00",
-    "timestamp": "2026-11-03T21:20:52.864017+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/712845506_122203714544471322_1472360028819368492_n.jpg?v=1780891415",
-    "limit": "LIMIT 1 PER PERSON",
-    "seen_count": 3,
-    "msrp_ratio": null
-  },
-  {
     "site": "OCARE NZ - Pokemon TCG",
     "title": "Pokemon TCG 30th Celebration Ultra Premium Day/Night Collection",
     "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-daynight-collection",
@@ -11997,6 +11985,18 @@
     "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Binder Collection *PICKUP ONLY*",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-binder-collection",
+    "price": "$129.99",
+    "timestamp": "2026-12-01T15:53:13.007234+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Binder-Collection_EN.jpg?v=1795815771",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
