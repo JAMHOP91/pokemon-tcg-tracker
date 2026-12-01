@@ -24,6 +24,7 @@
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
       "https://www.coolshit.co.nz/product/POKEMONDAY",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/POKEMONDAY",
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
       "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-pok%C3%A9mon-day-2027-collection",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX"
@@ -111,8 +112,8 @@
   },
   "Otakumart - Pokemon TCG": {
     "seen_ids": [
-      "7558379864125",
-      "7558380781629"
+      "7558380781629",
+      "7558379864125"
     ],
     "zero_streak": 5271,
     "warned": true,
@@ -145,6 +146,8 @@
     "seen_ids": [
       "9231080751267",
       "7545847873699",
+      "8856349376675",
+      "9231080751267",
       "8850541740195",
       "8856349376675",
       "9227332059299",
@@ -529,6 +532,8 @@
       "8130032828477",
       "8130001633341",
       "8129906802749",
+      "8130032828477",
+      "8129992425533",
       "7915239145533",
       "8129992425533",
       "8130015068221"
@@ -2684,8 +2689,8 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9381118279934",
-      "9173828796670"
+      "9173828796670",
+      "9381118279934"
     ],
     "zero_streak": 0,
     "warned": false,
