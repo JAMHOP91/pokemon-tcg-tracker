@@ -1,18 +1,6 @@
 [
   {
     "site": "Hobby Station - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014 Delta Reign Booster Bundle",
-    "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolution-delta-reign-booster-bundle/",
-    "price": "$60.00",
-    "timestamp": "2026-11-04T01:16:06.305728+00:00",
-    "priority": true,
-    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30506/images/80358/10-10439-109-Delta-Reign-Booster-Bundle-1__91509.1793753617.220.220.jpg?c=2",
-    "limit": "Max purchase: 1 unit",
-    "seen_count": 0,
-    "msrp_ratio": 1.09
-  },
-  {
-    "site": "Hobby Station - Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution\u2014Delta Reign Booster Box",
     "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolution-delta-reign-booster-box/",
     "price": "$338.26",
@@ -11997,6 +11985,18 @@
     "image": "http://thegametree.co.nz/cdn/shop/products/31.png?v=1649200906",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Lumiose City Mini Tin",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-lumiose-city-mini-tin",
+    "price": "$22.99",
+    "timestamp": "2026-12-01T22:19:04.108364+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
