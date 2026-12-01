@@ -1,17 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: Charizard ex Premium Collection",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-charizard-ex-premium-collection",
-    "price": "$299.00",
-    "timestamp": "2026-11-03T06:40:48.071120+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_8b333e3c38e643789b56184d1b20928e~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "The Game Tree NZ",
     "title": "#43 Machamp - Pok\u00e9mon League (2002) - WotC Black Star Promo (LP+)",
     "url": "https://thegametree.co.nz/products/43-machamp-pokemon-league-february-2002-wotc-black-star-promo",
@@ -11996,6 +11984,18 @@
     "priority": false,
     "image": "http://www.playx.co.nz/cdn/shop/files/poke-force-tins.png?v=1785232857",
     "limit": "Limit 3 per Customer",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "Pokemon TCG - Mega Evolution Pitch Black Booster",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster",
+    "price": "$398.00",
+    "timestamp": "2026-12-01T05:16:37.518608+00:00",
+    "priority": false,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/692939_in_1000x1000_732x1000_d083202d-bb52-4dd4-84cf-3a31218c6540.jpg?v=1780627003",
+    "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
   }
