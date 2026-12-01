@@ -1,29 +1,5 @@
 [
   {
-    "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pokemon TCG Mega Evolutions Delta Reign Three Booster Blister",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-evolutions-delta-reign-three-booster-blister",
-    "price": "$46.99",
-    "timestamp": "2026-11-04T01:05:21.662343+00:00",
-    "priority": true,
-    "image": "http://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolutions-Delta-Reign-Three-Booster-Blister.png?v=1793676664",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
-    "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG 30th Celebration Tin",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-tin",
-    "price": "$149.99",
-    "timestamp": "2026-11-04T01:05:21.662343+00:00",
-    "priority": true,
-    "image": "http://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Tin-1.jpg?v=1793678370",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "Hobby Station - Pokemon TCG",
     "title": "Pokemon TCG Mega Evolutions \u2014Delta Reign Elite Trainer Box",
     "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolutions-delta-reign-elite-trainer-box/",
@@ -11997,6 +11973,30 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Smoliv 015/103 (ME06: Delta Reign)  - Reverse Holofoil",
+    "url": "https://cardbot.co.nz/products/smoliv-015-103-me06-delta-reign-reverse-holofoil",
+    "price": "$1.00",
+    "timestamp": "2026-12-01T19:41:01.775578+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_70b1cc9f-b148-4a74-a208-f9335a6d19a0.jpg?v=1794794453",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: Ascended Heroes Mega Feraligatr Tin",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
+    "price": "$109.00",
+    "timestamp": "2026-12-01T19:41:01.775578+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/beffc4_afbef18a069848bba8adc71178e78d48~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
