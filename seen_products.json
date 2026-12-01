@@ -318,6 +318,7 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10393465880816",
       "10399800885488",
       "10119290454256",
       "10070962241776",
@@ -403,8 +404,8 @@
   "Collect All Day": {
     "seen_ids": [
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2531,6 +2532,11 @@
       "9982539989232",
       "10171547386096",
       "15471511273779",
+      "10112186188016",
+      "15472579871027",
+      "10099042582768",
+      "15470057029939",
+      "10171578286320",
       "10171572912368",
       "15471516385587",
       "10171578286320",
