@@ -113,8 +113,8 @@
   },
   "Otakumart - Pokemon TCG": {
     "seen_ids": [
-      "7558379864125",
-      "7558380781629"
+      "7558380781629",
+      "7558379864125"
     ],
     "zero_streak": 5402,
     "warned": true,
@@ -323,6 +323,10 @@
       "10383916269808",
       "10393464865008",
       "10119290454256",
+      "10393465880816",
+      "10218488725744",
+      "10383916269808",
+      "10070962241776",
       "10399800885488",
       "10070962241776",
       "10218488725744",
@@ -404,8 +408,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
@@ -2188,7 +2192,9 @@
       "15533419954339",
       "15533442891939",
       "15533410287779",
-      "15533436666019"
+      "15533442891939",
+      "15533419954339",
+      "15533450494115"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2281,6 +2287,8 @@
       "8970824843462",
       "8909649739974",
       "9210544128198",
+      "8931072311494",
+      "8970824843462",
       "8789885321414",
       "9210561986758"
     ],
@@ -2977,6 +2985,7 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
+      "15374854095218",
       "15375120236914",
       "15375120433522",
       "15173465637234",
