@@ -1,18 +1,6 @@
 [
   {
     "site": "Hobby Station - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Tin Sylveon ex",
-    "url": "https://hobbystation.co.nz/pokemon-tcg-30th-celebration-tin-sylveon-ex/",
-    "price": "$94.78",
-    "timestamp": "2026-11-04T01:16:06.305728+00:00",
-    "priority": true,
-    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30507/images/80361/Pokemon-TCG-30th-Celebration-Tin-Day_EN__66105.1793753620.220.220.jpg?c=2",
-    "limit": "Max purchase: 1 unit",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Hobby Station - Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution\u2014 Delta Reign Booster Bundle",
     "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolution-delta-reign-booster-bundle/",
     "price": "$60.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-01T21:05:39.705953+00:00",
     "priority": false,
     "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "#31 Cleffa - Pok\u00e9mon League (February 2001) - WotC Black Star Promo",
+    "url": "https://thegametree.co.nz/products/cleffa-pokemon-league-february-2001-wotc-black-star-promo",
+    "price": "$36.98",
+    "timestamp": "2026-12-01T21:11:26.544898+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/products/31.png?v=1649200906",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
