@@ -1,18 +1,6 @@
 [
   {
     "site": "Toy Time - Pokemon TCG",
-    "title": "Pokemon TCG Pitch Black Single Pack",
-    "url": "https://toytime.co.nz/products/pokemon-tcg-pitch-black-single-pack",
-    "price": "$11.00",
-    "timestamp": "2026-11-03T21:20:52.864017+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/2318353445.jpg?v=1784500677",
-    "limit": null,
-    "seen_count": 5,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Toy Time - Pokemon TCG",
     "title": "Pokemon TCG Pitch Black Booster Box",
     "url": "https://toytime.co.nz/products/pokemon-tcg-pitch-black-booster-box-pre-order-17-7-2026",
     "price": "$360.00",
@@ -11997,6 +11985,18 @@
     "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Lumiose City Mini Tin",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-lumiose-city-mini-tin",
+    "price": "$22.99",
+    "timestamp": "2026-12-01T13:41:32.946246+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
