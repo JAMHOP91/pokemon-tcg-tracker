@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -111,8 +111,8 @@
   },
   "Otakumart - Pokemon TCG": {
     "seen_ids": [
-      "7558380781629",
-      "7558379864125"
+      "7558379864125",
+      "7558380781629"
     ],
     "zero_streak": 5279,
     "warned": true,
@@ -360,6 +360,7 @@
       "9811362316527",
       "9328351772911",
       "9640492007663",
+      "9811362414831",
       "9640491909359",
       "9811362414831"
     ],
@@ -2095,6 +2096,13 @@
   },
   "MetaLife - Pokemon TCG": {
     "seen_ids": [
+      "15522820981032",
+      "15522821046568",
+      "15421342253352",
+      "10213422137640",
+      "15421342187816",
+      "15421342220584",
+      "15402635297064",
       "15421342122280",
       "15522499854632",
       "15522820981032",
@@ -2183,6 +2191,8 @@
       "15533458948259",
       "15533450494115",
       "15533419954339",
+      "15533436666019",
+      "15533450494115",
       "15533410287779",
       "15533442891939"
     ],
@@ -2684,8 +2694,8 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9173828796670",
-      "9381118279934"
+      "9381118279934",
+      "9173828796670"
     ],
     "zero_streak": 0,
     "warned": false,
