@@ -1,29 +1,5 @@
 [
   {
-    "site": "The Game Tree NZ",
-    "title": "#43 Machamp - Pok\u00e9mon League (2002) - WotC Black Star Promo (LP+)",
-    "url": "https://thegametree.co.nz/products/43-machamp-pokemon-league-february-2002-wotc-black-star-promo",
-    "price": "$149.88",
-    "timestamp": "2026-11-03T08:20:54.249839+00:00",
-    "priority": false,
-    "image": "http://thegametree.co.nz/cdn/shop/products/43_Machamp.png?v=1642993859",
-    "limit": null,
-    "seen_count": 3,
-    "msrp_ratio": null
-  },
-  {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Perfect Order Booster Box",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-    "price": "$359.99",
-    "timestamp": "2026-11-03T09:10:54.149483+00:00",
-    "priority": false,
-    "image": "http://wpgames.co.nz/cdn/shop/files/PerfectOrder_BoosterBox.png?v=1774704201",
-    "limit": null,
-    "seen_count": 11,
-    "msrp_ratio": null
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: Charizard ex Premium Collection",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-charizard-ex-premium-collection",
@@ -11997,6 +11973,30 @@
     "image": "http://www.metalife.co.nz/cdn/shop/files/692939_in_1000x1000_732x1000_d083202d-bb52-4dd4-84cf-3a31218c6540.jpg?v=1780627003",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Binder Collection *PICKUP ONLY*",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-binder-collection",
+    "price": "$129.99",
+    "timestamp": "2026-12-01T06:41:14.721535+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Binder-Collection_EN.jpg?v=1795815771",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Poster Collection *PICKUP ONLY*",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-poster-collection-pickup-only",
+    "price": "$49.99",
+    "timestamp": "2026-12-01T06:41:14.721535+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Poster-Collection_EN.jpg?v=1795816086",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
