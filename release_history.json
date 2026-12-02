@@ -1,17 +1,5 @@
 [
   {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] 30th Celebration Ditto Premium Collection | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/30th-celebration-ditto-premium-collection-pokemon-tcg",
-    "price": "$96.00",
-    "timestamp": "2026-11-07T23:10:51.104432+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Toy Time - Pokemon TCG",
     "title": "Pokemon TCG Perfect Order Single Pack",
     "url": "https://toytime.co.nz/products/pokemon-tcg-perfect-order-single-pack",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-02T20:11:48.634515+00:00",
     "priority": false,
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Mienfoo 052/086 (SV: White Flare)  - Reverse Holofoil",
+    "url": "https://cardbot.co.nz/products/mienfoo-052-086-sv-white-flare-reverse-holofoil",
+    "price": "$1.00",
+    "timestamp": "2026-12-02T21:17:36.676404+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1774640514157_large_3a53aa17-0a11-415c-9776-9c9b77fd4f88.webp?v=1796246149",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
