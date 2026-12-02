@@ -1,29 +1,5 @@
 [
   {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Pokemon TCG Pitch Black Single Pack",
-    "url": "https://toytime.co.nz/products/pokemon-tcg-pitch-black-single-pack",
-    "price": "$11.00",
-    "timestamp": "2026-11-04T19:51:26.737873+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/2318353445.jpg?v=1784500677",
-    "limit": null,
-    "seen_count": 6,
-    "msrp_ratio": null
-  },
-  {
-    "site": "TCG NZ",
-    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014Pitch Black Elite Trainer Box",
-    "url": "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-pitch-black-elite-trainer-box",
-    "price": "$130.00",
-    "timestamp": "2026-11-04T21:16:01.201592+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/f9a8f0_af437f0aa742452782eea457fada67f6~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "limit": "Limit 1 per customer",
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "Kidzstuffonline - Pokemon TCG",
     "title": "Pok\u00e9mon TCG Delta Reign booster x1 pre order",
     "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
@@ -11997,6 +11973,30 @@
     "image": "http://cardbot.co.nz/cdn/shop/files/first-partner-illustration-27-cards-only.jpg?v=1796176228",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Phantasmal Flames Enhanced 2-Pack Blister (Raikou)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou",
+    "price": "$42.00",
+    "timestamp": "2026-12-02T04:15:42.713425+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou.jpg?v=1795916239",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: First Partner Illustration Collection (Series 2)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-first-partner-illustration-collection-series-2",
+    "price": "$59.00",
+    "timestamp": "2026-12-02T04:15:42.713425+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-first-partner-illustration-collection-series-2.jpg?v=1795916224",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
