@@ -1,29 +1,5 @@
 [
   {
-    "site": "The Game Tree NZ",
-    "title": "#18 Team Rocket's Meowth - Pok\u00e9mon League (August 2000) - WotC Black Star Promo (LP+)",
-    "url": "https://thegametree.co.nz/products/18-team-rockets-meowth-pokemon-league-august-2000-wotc-black-star-promo",
-    "price": "$53.98",
-    "timestamp": "2026-11-04T03:10:47.079261+00:00",
-    "priority": false,
-    "image": "http://thegametree.co.nz/cdn/shop/products/18_Team_Rockets_Meowth.png?v=1642993666",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Pokemon TCG Pitch Black Booster Box",
-    "url": "https://toytime.co.nz/products/pokemon-tcg-pitch-black-booster-box-pre-order-17-7-2026",
-    "price": "$360.00",
-    "timestamp": "2026-11-04T03:10:47.079261+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/712845506_122203714544471322_1472360028819368492_n.jpg?v=1780891415",
-    "limit": "LIMIT 1 PER PERSON",
-    "seen_count": 4,
-    "msrp_ratio": null
-  },
-  {
     "site": "WP Games - Pokemon TCG",
     "title": "Pokemon TCG: Mega Evolution - Chaos Rising Booster Box",
     "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolutions-chaos-rising-booster-box",
@@ -11996,6 +11972,30 @@
     "priority": false,
     "image": null,
     "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG Collector NZ",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign - Booster Box",
+    "url": "https://tcgcollectornz.com/products/pokemon-tcg-0100010",
+    "price": "$360.00",
+    "timestamp": "2026-12-02T01:58:02.501178+00:00",
+    "priority": true,
+    "image": "http://tcgcollectornz.com/cdn/shop/files/10-10446-120-Delta-Reign-Boosters-2.jpg?v=1787464008",
+    "limit": "LIMITED TO 1 PER HOUSEHOLD",
+    "seen_count": 0,
+    "msrp_ratio": 1.05
+  },
+  {
+    "site": "TCG Collector NZ",
+    "title": "Pokemon TCG: Mega Evolution: Pitch Black Booster Box *Sealed*",
+    "url": "https://tcgcollectornz.com/products/pokemon-tcg-1100011",
+    "price": "$360.00",
+    "timestamp": "2026-12-02T01:58:02.501178+00:00",
+    "priority": false,
+    "image": "http://tcgcollectornz.com/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Display_EN-750x1024.jpg?v=1777783295",
+    "limit": "LIMITED TO 1 PER HOUSEHOLD",
     "seen_count": 0,
     "msrp_ratio": null
   }
