@@ -1,17 +1,5 @@
 [
   {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Pokemon TCG Perfect Order Booster Box",
-    "url": "https://toytime.co.nz/products/pokemon-tcg-mega-evolutions-3-perfect-order-booster-pre-order-27-03-2026",
-    "price": "$340.00",
-    "timestamp": "2026-11-07T01:34:49.634931+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/2_3072bdfc-7285-41e0-a5bc-07ef49087202.webp?v=1771450521",
-    "limit": null,
-    "seen_count": 4,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pok\u00e9mon TCG Lumiose City Mini Tin (Assorted)",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-lumiose-city-mini-tin-assorted",
@@ -11997,6 +11985,18 @@
     "image": "http://cardbot.co.nz/cdn/shop/files/36a45816-c5da-4dce-a112-cc6f0820b534_20221201_large_986e2eb0-d588-4439-b264-55e8c9f22323.jpg?v=1796188301",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Zygarde ex Premium Collection",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
+    "price": "$99.99",
+    "timestamp": "2026-12-02T05:47:39.237035+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
