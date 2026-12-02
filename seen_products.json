@@ -264,6 +264,9 @@
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-checklane-blister",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-binder-collection",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-enhanced-booster-box",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-heroes-mini-tin",
+      "https://www.tcgnz.co.nz/product-page/pre-order-pokemon-tcg-sv-unova-mini-tin-sealed-box-8-tins",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-booster-bundle",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-three-booster-blister",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-chaos-rising-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-booster-bundle",
@@ -444,9 +447,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8584002666692",
       "8693048377540",
-      "8479841648836"
+      "8479841648836",
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2264,8 +2267,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2875,6 +2878,8 @@
       "9678183792917",
       "9530379600149",
       "9667703275797",
+      "9530379600149",
+      "9577428353301",
       "9678182744341",
       "9577428353301"
     ],
@@ -3083,8 +3088,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
