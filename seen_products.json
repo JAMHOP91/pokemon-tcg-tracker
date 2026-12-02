@@ -55,6 +55,8 @@
       "7330101002389",
       "9011807486101",
       "7330099691669",
+      "7330101002389",
+      "7330099200149",
       "7330101624981",
       "7330088353941",
       "7330099200149",
@@ -115,8 +117,8 @@
   },
   "Otakumart - Pokemon TCG": {
     "seen_ids": [
-      "7558380781629",
-      "7558379864125"
+      "7558379864125",
+      "7558380781629"
     ],
     "zero_streak": 5487,
     "warned": true,
@@ -359,10 +361,12 @@
   },
   "WP Games - Pokemon TCG": {
     "seen_ids": [
+      "9811362316527",
       "9640492007663",
       "9811362414831",
       "9388711182575",
       "9811361923311",
+      "9388711182575",
       "9328351772911",
       "9640491909359",
       "9811362316527"
@@ -408,6 +412,7 @@
     "seen_ids": [
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
@@ -2285,6 +2290,8 @@
     "seen_ids": [
       "8970824843462",
       "9210561986758",
+      "8970824843462",
+      "8931072311494",
       "9210544128198",
       "8931072311494",
       "8909649739974"
@@ -2541,6 +2548,13 @@
       "10112184385776",
       "10171560952048",
       "15471093776691",
+      "15471514386739",
+      "10171560952048",
+      "15471516385587",
+      "10112186188016",
+      "15471048098099",
+      "15471511273779",
+      "9599898976496",
       "10112141295856",
       "10112186188016",
       "9982539989232",
@@ -2988,6 +3002,14 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-binder-collection-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-emboar-tin",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box",
+      "https://www.bigpotato.co.nz/product-page/pok\u00e9mon-tcg-mega-evolutions-pitch-black-elite-trainer-box",
+      "https://www.bigpotato.co.nz/product-page/copy-of-pok\u00e9mon-tcg-mega-evolutions-pitch-black-elite-trainer-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-day-espeon",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-sylveon-ex-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box-1",
       "https://www.bigpotato.co.nz/product-page/pok\u00e9mon-tcg-mega-evolutions-pitch-black-elite-trainer-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box",
@@ -3081,8 +3103,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
