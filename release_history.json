@@ -1,17 +1,5 @@
 [
   {
-    "site": "Collectors Guild - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Delta Reign Booster Bundle & 3 Pack Blister Bundle (Limit 1, Pick-Up, Pre-Order)",
-    "url": "https://collectorsguild.co.nz/products/delta-reign-booster-bundle-3-pack-blister-bundle-limit-1-pick-up-pre-order",
-    "price": "$105.00",
-    "timestamp": "2026-11-07T23:05:07.911244+00:00",
-    "priority": false,
-    "image": "http://collectorsguild.co.nz/cdn/shop/files/dr.png?v=1792549540",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.88
-  },
-  {
     "site": "Otakumart - Pre-Orders",
     "title": "[SOLD OUT] 30th Celebration Ditto Premium Collection | Pokemon TCG",
     "url": "https://otakumart.co.nz/products/30th-celebration-ditto-premium-collection-pokemon-tcg",
@@ -11997,6 +11985,18 @@
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-ascended-heroes-tin-mega-feraligatr-ex.webp?v=1795916230",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Pitch Black Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-02T20:11:48.634515+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
