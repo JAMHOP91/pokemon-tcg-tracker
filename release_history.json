@@ -1,17 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
-    "price": "$340.00",
-    "timestamp": "2026-11-08T04:40:45.279437+00:00",
-    "priority": false,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
-    "limit": null,
-    "seen_count": 6,
-    "msrp_ratio": null
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: Cosmic Eclipse Booster Pack x 1",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-cosmic-eclipse-booster-pack-x-1",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pokemon TCG",
+    "title": "Delta Reign Booster Pack | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/delta-reign-booster-pack-pokemon-tcg",
+    "price": "$10.00",
+    "timestamp": "2026-12-02T23:16:05.828908+00:00",
+    "priority": false,
+    "image": "http://otakumart.co.nz/cdn/shop/files/10-10446-120-Delta-Reign-Boosters-8.jpg?v=1787291471",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": 1.05
   }
 ]
