@@ -406,9 +406,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2287,7 +2287,9 @@
       "8970824843462",
       "8909649739974",
       "8931072311494",
-      "9210544128198"
+      "9210561986758",
+      "8970824843462",
+      "8909649739974"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2842,8 +2844,8 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9381118279934",
-      "9173828796670"
+      "9173828796670",
+      "9381118279934"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2908,6 +2910,10 @@
       "8026242416758",
       "8069213454454",
       "8069235933302",
+      "8069235769462",
+      "7977004859510",
+      "8059218821238",
+      "8069235998838",
       "7977047195766",
       "8069235769462",
       "8192198901878",
