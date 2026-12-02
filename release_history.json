@@ -11998,5 +11998,29 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "TCG Collector NZ",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign - Booster Box",
+    "url": "https://tcgcollectornz.com/products/pokemon-tcg-0100010",
+    "price": "$360.00",
+    "timestamp": "2026-12-02T01:58:02.501178+00:00",
+    "priority": true,
+    "image": "http://tcgcollectornz.com/cdn/shop/files/10-10446-120-Delta-Reign-Boosters-2.jpg?v=1787464008",
+    "limit": "LIMITED TO 1 PER HOUSEHOLD",
+    "seen_count": 0,
+    "msrp_ratio": 1.05
+  },
+  {
+    "site": "TCG Collector NZ",
+    "title": "Pokemon TCG: Mega Evolution: Pitch Black Booster Box *Sealed*",
+    "url": "https://tcgcollectornz.com/products/pokemon-tcg-1100011",
+    "price": "$360.00",
+    "timestamp": "2026-12-02T01:58:02.501178+00:00",
+    "priority": false,
+    "image": "http://tcgcollectornz.com/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Display_EN-750x1024.jpg?v=1777783295",
+    "limit": "LIMITED TO 1 PER HOUSEHOLD",
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
