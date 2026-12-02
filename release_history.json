@@ -1,53 +1,5 @@
 [
   {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Chaos Rising Booster Box",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolutions-chaos-rising-booster-box",
-    "price": "$359.99",
-    "timestamp": "2026-11-04T04:40:46.488543+00:00",
-    "priority": false,
-    "image": "http://wpgames.co.nz/cdn/shop/files/PokemonTradingCardGame-MegaEvolutionME04-ChaosRising-BoosterBox.png?v=1779326682",
-    "limit": "Maximum 1 per person",
-    "seen_count": 9,
-    "msrp_ratio": null
-  },
-  {
-    "site": "PlayX - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Pokemon TCG: Mega Evolutions 6 Delta Reign Three Booster Blister",
-    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolutions-6-delta-reign-booster-bundle-limit-2-per-customer-pre-order-copy",
-    "price": "$34.99",
-    "timestamp": "2026-11-04T04:50:50.298479+00:00",
-    "priority": true,
-    "image": "http://www.playx.co.nz/cdn/shop/files/10-10440-120-Delta-Reign-3-Booster-Blister-1_1.jpg?v=1791536279",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Hobby Station - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014Delta Reign Three-Booster Blister",
-    "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolution-delta-reign-three-booster-blister/",
-    "price": "$30.43",
-    "timestamp": "2026-11-04T05:41:08.044784+00:00",
-    "priority": true,
-    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30504/images/80349/10-10440-120-Delta-Reign-3-Booster-Blister-1__93968.1793753609.220.220.jpg?c=2",
-    "limit": "Max purchase: 1 unit",
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG - 30th Celebration - Elite Trainer Box (English)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box-english",
-    "price": "$269.00",
-    "timestamp": "2026-11-04T06:34:53.173846+00:00",
-    "priority": true,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/30thCelebrationEliteTrainerBox1.png?v=1793773201",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 2.63
-  },
-  {
     "site": "The Game Tree NZ",
     "title": "#33 Scizor - Pok\u00e9mon League (June 2001) - WotC Black Star Promo",
     "url": "https://thegametree.co.nz/products/33-scizor-pokemon-league-june-2001-wotc-black-star-promo",
@@ -12021,6 +11973,30 @@
     "image": "http://tcgcollectornz.com/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Display_EN-750x1024.jpg?v=1777783295",
     "limit": "LIMITED TO 1 PER HOUSEHOLD",
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 151 Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-151-booster-pack",
+    "price": "$54.99",
+    "timestamp": "2026-12-02T02:23:44.150544+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Perfect Order Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-02T02:23:44.150544+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/PerfectOrder_BoosterBox.png?v=1774704201",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
