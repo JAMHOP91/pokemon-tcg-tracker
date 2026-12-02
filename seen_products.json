@@ -406,9 +406,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2264,8 +2264,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2460,8 +2460,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
-      "9041950081047"
+      "9041950081047",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2842,8 +2842,8 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9381118279934",
-      "9173828796670"
+      "9173828796670",
+      "9381118279934"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2976,6 +2976,8 @@
   },
   "Big Potato Collectibles - Pokemon Sealed": {
     "seen_ids": [
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-day-espeon",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-sealed-booster-box-36",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box-1",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-greninja-ex-box",
@@ -3083,8 +3085,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
