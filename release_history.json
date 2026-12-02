@@ -1,17 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: First Partner Illustration Collection - Series 2",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-first-partner-illustration-collection-series-2",
-    "price": "$109.00",
-    "timestamp": "2026-11-04T17:21:05.952633+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_9c188094f295464cba900477d0619d5c~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "Toy Time - Pokemon TCG",
     "title": "Pokemon TCG Pitch Black Single Pack",
     "url": "https://toytime.co.nz/products/pokemon-tcg-pitch-black-single-pack",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-02T03:16:09.219453+00:00",
     "priority": false,
     "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG 30th Celebration - First Partner Illustration Set of 27 Cards",
+    "url": "https://cardbot.co.nz/products/first-partner-illustration-set-of-27-cards-1",
+    "price": "$150.00",
+    "timestamp": "2026-12-02T03:36:22.395612+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/first-partner-illustration-27-cards-only.jpg?v=1796176228",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
