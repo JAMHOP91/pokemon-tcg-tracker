@@ -1,17 +1,5 @@
 [
   {
-    "site": "MetaLife - Pokemon TCG",
-    "title": "Pokemon TCG - Pitch Black Single Card",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-pitch-black-single-card",
-    "price": "$286.00",
-    "timestamp": "2026-11-07T17:10:45.002870+00:00",
-    "priority": false,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/pokemon-pitch-black-mega-darkrai-ex-116-084-card.png?v=1790732069",
-    "limit": null,
-    "seen_count": 5,
-    "msrp_ratio": null
-  },
-  {
     "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pokemon: Mega Evolution: Perfect Order: Sealed Booster Pack (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-perfect-order-sealed-booster-pack-english",
@@ -11997,6 +11985,18 @@
     "image": "http://thegametree.co.nz/cdn/shop/products/37.png?v=1649199971",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution-Pitch Black Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
+    "price": "$9.95",
+    "timestamp": "2026-12-02T13:07:53.572684+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
