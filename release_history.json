@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Masters NZ",
-    "title": "GOTHITELLE WHT TECH STICKER COLLECTION - PSA 10",
-    "url": "https://cardmasters.co.nz/products/gothitelle-wht-tech-sticker-collection-psa-10",
-    "price": "$80.00",
-    "timestamp": "2026-11-08T03:10:56.986790+00:00",
-    "priority": false,
-    "image": "https://cardmasters.co.nz/cdn/shop/files/B1eiU0WNk6K3nAZ0Ogobw_1200x2005.jpg?v=1787205290",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": 1.09
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Blister Booster Pack",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
+    "price": "$15.00",
+    "timestamp": "2026-12-02T22:11:21.856887+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/beffc4_7022311f8cad4a2dad2d385cf557b316~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
