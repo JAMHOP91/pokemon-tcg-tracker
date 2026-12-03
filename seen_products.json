@@ -20,6 +20,7 @@
   "Cool Shit - Pokemon": {
     "seen_ids": [
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
       "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
@@ -320,7 +321,6 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
-      "10070962241776",
       "10383916269808",
       "10393465880816",
       "10218488725744",
@@ -442,9 +442,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8693048377540",
+      "8584002666692",
       "8479841648836",
-      "8584002666692"
+      "8693048377540"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2285,6 +2285,7 @@
     "seen_ids": [
       "9113204097222",
       "9210544128198",
+      "9113204097222",
       "8931072311494",
       "8909649739974",
       "8970824843462",
@@ -2546,6 +2547,15 @@
       "10112179831024",
       "10171572912368",
       "15471514386739",
+      "10099042582768",
+      "10112141295856",
+      "10171547386096",
+      "10112184385776",
+      "15471093776691",
+      "9982539989232",
+      "10171578286320",
+      "10171560952048",
+      "15472579871027",
       "10112186188016",
       "9599898976496",
       "15471048098099",
@@ -2625,6 +2635,7 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
+      "8063603605588",
       "10280809857108",
       "10170166575188",
       "10170361905236",
@@ -2844,8 +2855,8 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9173828796670",
-      "9381118279934"
+      "9381118279934",
+      "9173828796670"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2987,6 +2998,9 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-tin-sylveon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-scarlet-violet-surging-sparks-booster-pack",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-mini-tin-assorted",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-tin-sylveon",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box-1",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-emboar-tin",
