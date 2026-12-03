@@ -1,29 +1,5 @@
 [
   {
-    "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pokemon TCG Mega Evolutions Pitch Black Booster",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-evolutions-pitch-black-booster",
-    "price": "$10.99",
-    "timestamp": "2026-11-08T21:34:51.100643+00:00",
-    "priority": false,
-    "image": "http://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolutions-Pitch-Black-Booster.jpg?v=1784019504",
-    "limit": null,
-    "seen_count": 18,
-    "msrp_ratio": null
-  },
-  {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Lumiose City Mini Tin",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-lumiose-city-mini-tin",
-    "price": "$22.99",
-    "timestamp": "2026-11-08T21:40:47.803090+00:00",
-    "priority": false,
-    "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
-    "limit": null,
-    "seen_count": 3,
-    "msrp_ratio": null
-  },
-  {
     "site": "Magic Red Dragon - Pokemon Pre-Orders",
     "title": "Pok\u00e9mon TCG: 30th Celebration Ultra-Premium Collection Night - PRE ORDER",
     "url": "https://www.magicreddragon.co.nz/product-page/copy-of-pok\u00e9mon-tcg-30th-celebration-ultra-premium-collection-night-pre-order",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 3,
     "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "100 Pokemon Cards + Bonus",
+    "url": "https://cardmasters.co.nz/products/100-pokemon-cards",
+    "price": "$10.00",
+    "timestamp": "2026-12-03T20:47:16.441452+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign Booster Box",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box-pre-order-copy",
+    "price": "$375.00",
+    "timestamp": "2026-12-03T20:47:16.441452+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/images_1_83b2d140-e02d-46a3-8df2-137eaf016a47.jpg?v=1792032128",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": 1.09
   }
 ]
