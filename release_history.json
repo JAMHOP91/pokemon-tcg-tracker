@@ -1,17 +1,5 @@
 [
   {
-    "site": "Redline Trading - English Pokemon TCG",
-    "title": "Ceruledge (Pokemon Day 2024) (Cosmos Holo) (040/091) - Miscellaneous Cards & Products",
-    "url": "https://redlinetrading.co.nz/products/ceruledge-pokemon-day-2024-cosmos-holo-040-091-miscellaneous-cards-products",
-    "price": "$8.00",
-    "timestamp": "2026-11-08T16:11:06.137164+00:00",
-    "priority": false,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/img20261023_09070639.jpg?v=1792730035",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "WP Games - Pokemon TCG",
     "title": "Pokemon TCG: Mega Evolution - Chaos Rising Booster Box",
     "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolutions-chaos-rising-booster-box",
@@ -11998,5 +11986,17 @@
     "limit": "Maximum 6 per person",
     "seen_count": 1,
     "msrp_ratio": 1.08
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME03 Perfect Order Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
+    "price": "$300.00",
+    "timestamp": "2026-12-03T07:46:36.836655+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
   }
 ]
