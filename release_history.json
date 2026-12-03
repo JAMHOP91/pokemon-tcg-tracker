@@ -1,17 +1,5 @@
 [
   {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Lumiose City Mini Tin",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-lumiose-city-mini-tin",
-    "price": "$22.99",
-    "timestamp": "2026-11-08T21:40:47.803090+00:00",
-    "priority": false,
-    "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
-    "limit": null,
-    "seen_count": 3,
-    "msrp_ratio": null
-  },
-  {
     "site": "Magic Red Dragon - Pokemon Pre-Orders",
     "title": "Pok\u00e9mon TCG: 30th Celebration Ultra-Premium Collection Night - PRE ORDER",
     "url": "https://www.magicreddragon.co.nz/product-page/copy-of-pok\u00e9mon-tcg-30th-celebration-ultra-premium-collection-night-pre-order",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.00",
+    "timestamp": "2026-12-03T22:16:56.480631+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
