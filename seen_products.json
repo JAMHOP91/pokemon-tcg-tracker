@@ -1,8 +1,8 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
     ],
     "zero_streak": 0,
@@ -2288,7 +2288,9 @@
       "9113204097222",
       "8909649739974",
       "9210561986758",
-      "8970824843462"
+      "9113204097222",
+      "8970824843462",
+      "8931072311494"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2462,8 +2464,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
-      "9041950081047"
+      "9041950081047",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3064,8 +3066,8 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120610376",
-      "7037120020552"
+      "7037120020552",
+      "7037120610376"
     ],
     "zero_streak": 0,
     "warned": false,
