@@ -405,8 +405,8 @@
   "Collect All Day": {
     "seen_ids": [
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2625,6 +2625,7 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
+      "10280809857108",
       "10170166575188",
       "10280809857108",
       "10170361905236"
@@ -2842,8 +2843,8 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9173828796670",
-      "9381118279934"
+      "9381118279934",
+      "9173828796670"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2913,6 +2914,15 @@
       "8026237894774",
       "9145932677238",
       "8026242416758",
+      "8192198901878",
+      "9145881297014",
+      "8004611539062",
+      "8185012945014",
+      "9145932677238",
+      "8026257686646",
+      "7977047195766",
+      "8069213454454",
+      "8026237894774",
       "8069235998838",
       "8069213454454",
       "8059218821238",
@@ -3062,8 +3072,8 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120020552",
-      "7037120610376"
+      "7037120610376",
+      "7037120020552"
     ],
     "zero_streak": 0,
     "warned": false,
