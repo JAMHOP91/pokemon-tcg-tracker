@@ -1,17 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: Mega Evolutions Booster Pack",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-booster-pack",
-    "price": "$25.00",
-    "timestamp": "2026-11-08T08:34:38.537422+00:00",
-    "priority": true,
-    "image": "https://static.wixstatic.com/media/beffc4_3e277c4d38114c10bf685001526145c6.svg/v1/fit/w_2500,h_1330,al_c/beffc4_3e277c4d38114c10bf685001526145c6.svg",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "MetaLife - Pokemon TCG",
     "title": "Pokemon TCG - Mega Evolution 6 Delta Reign Booster",
     "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-6-delta-reign-booster",
@@ -11997,6 +11985,18 @@
     "image": "https://static.wixstatic.com/media/beffc4_29486715f0e14063aae908c67227b833~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "Pokemon TCG - 30th Celebration Ultra Premium Day/Night Collection",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-day-night-collection",
+    "price": "$748.00",
+    "timestamp": "2026-12-03T01:16:39.268405+00:00",
+    "priority": true,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/pokemon-30th-premium-10-10448-120-original.jpg?v=1791851955",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
