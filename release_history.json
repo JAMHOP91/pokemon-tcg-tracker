@@ -1,17 +1,5 @@
 [
   {
-    "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Delta Reign Three booster blister",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-three-booster-blister",
-    "price": "$34.99",
-    "timestamp": "2026-11-08T07:34:47.174583+00:00",
-    "priority": false,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-3-Booster-Blister-1_1.webp?v=1793677369",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: Mega Evolutions Booster Pack",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-booster-pack",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: Scarlet & Violet Surging Sparks Booster Pack",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-scarlet-violet-surging-sparks-booster-pack",
+    "price": "$22.00",
+    "timestamp": "2026-12-03T01:11:17.666168+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/beffc4_29486715f0e14063aae908c67227b833~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
