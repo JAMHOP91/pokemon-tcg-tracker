@@ -1,17 +1,5 @@
 [
   {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] 30th Celebration Ditto Premium Collection | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/30th-celebration-ditto-premium-collection-pokemon-tcg",
-    "price": "$96.00",
-    "timestamp": "2026-11-08T23:40:49.355585+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Toy Time - Pokemon TCG",
     "title": "Pokemon TCG Perfect Order Booster Box",
     "url": "https://toytime.co.nz/products/pokemon-tcg-mega-evolutions-3-perfect-order-booster-pre-order-27-03-2026",
@@ -11996,6 +11984,18 @@
     "priority": false,
     "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30216/images/79769/P12105_ME2pt5_3D_Focused_Fighters_Premium_Collection_Left_EN__52850.1792118508.220.220.webp?c=2",
     "limit": "Max purchase: 1 unit",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Mega Forces Tin (Assorted) | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/mega-forces-tin-assorted-pokemon-tcg",
+    "price": "$55.00",
+    "timestamp": "2026-12-04T01:11:11.759270+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
   }
