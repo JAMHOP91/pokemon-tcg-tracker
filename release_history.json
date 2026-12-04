@@ -1,18 +1,6 @@
 [
   {
     "site": "Hobby Master - Pokemon",
-    "title": "DELTA REIGN: BOOSTER BOX",
-    "url": "https://hobbymaster.co.nz/products/product/47972",
-    "price": "$500.00 $650.00",
-    "timestamp": "2026-11-09T01:46:04.218285+00:00",
-    "priority": false,
-    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.49
-  },
-  {
-    "site": "Hobby Master - Pokemon",
     "title": "DELTA REIGN: BOOSTER BUNDLE",
     "url": "https://hobbymaster.co.nz/products/product/47974",
     "price": "$125.00 $150.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": 2.46
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Sleeved Blister Booster Pack",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack",
+    "price": "$9.99",
+    "timestamp": "2026-12-04T04:41:24.553609+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack-art-1.png?v=1794122726",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": 1.05
   }
 ]
