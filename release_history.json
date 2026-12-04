@@ -1,17 +1,5 @@
 [
   {
-    "site": "TCG Culture - Pokemon",
-    "title": "Pok\u00e9mon TCG: Mega Evolution - Phantasmal Flames Elite Trainer Box",
-    "url": "https://tcgculture.com/products/pokemon-tcg-mega-evolution-phantasmal-flames-elite-trainer-box",
-    "price": "$275.00",
-    "timestamp": "2026-11-10T00:16:07.606535+00:00",
-    "priority": true,
-    "image": "http://tcgculture.com/cdn/shop/files/PokemonTCG-MegaEvolution-PhantasmalFlamesEliteTrainerBox_1024x1024.png?v=1763854931",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "OCARE NZ - Pokemon TCG",
     "title": "Pokemon TCG 30th Celebration Ultra Premium Day/Night Collection",
     "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-daynight-collection",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": 1.05
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.00",
+    "timestamp": "2026-12-04T12:10:58.976852+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
   }
 ]
