@@ -1,17 +1,5 @@
 [
   {
-    "site": "Hobby Station - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014 Delta Reign Booster Bundle",
-    "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolution-delta-reign-booster-bundle/",
-    "price": "$60.00",
-    "timestamp": "2026-11-09T00:31:21.735485+00:00",
-    "priority": true,
-    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30506/images/80358/10-10439-109-Delta-Reign-Booster-Bundle-1__91509.1793753617.220.220.jpg?c=2",
-    "limit": "Max purchase: 1 unit",
-    "seen_count": 1,
-    "msrp_ratio": 1.07
-  },
-  {
     "site": "Hobby Master - Pokemon",
     "title": "DELTA REIGN: BOOSTER BOX",
     "url": "https://hobbymaster.co.nz/products/product/47972",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
+    "price": "$262.00",
+    "timestamp": "2026-12-04T04:18:39.003827+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_EN.jpg?v=1795163630",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": 2.46
   }
 ]
