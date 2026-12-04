@@ -1,17 +1,5 @@
 [
   {
-    "site": "Magic Red Dragon - Pokemon Pre-Orders",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Ultra-Premium Collection Night - PRE ORDER",
-    "url": "https://www.magicreddragon.co.nz/product-page/copy-of-pok\u00e9mon-tcg-30th-celebration-ultra-premium-collection-night-pre-order",
-    "price": null,
-    "timestamp": "2026-11-08T22:40:49.770486+00:00",
-    "priority": true,
-    "image": "https://static.wixstatic.com/media/6f86e7_109e93d96d6147d8a12eb6d4e42e39d1~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 4,
-    "msrp_ratio": null
-  },
-  {
     "site": "Kidzstuffonline - Pokemon TCG",
     "title": "Pok\u00e9mon TCG Delta Reign booster x1",
     "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
+    "price": "$369.99",
+    "timestamp": "2026-12-04T00:11:08.252603+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
+    "limit": "Maximum 6 per person",
+    "seen_count": 2,
+    "msrp_ratio": 1.08
   }
 ]
