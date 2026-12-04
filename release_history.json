@@ -1,30 +1,6 @@
 [
   {
     "site": "Hobby Master - Pokemon",
-    "title": "DELTA REIGN: 3 PACK BLISTER [SEEL]",
-    "url": "https://hobbymaster.co.nz/products/product/47975",
-    "price": "$70.00 $90.00",
-    "timestamp": "2026-11-09T02:01:31.722354+00:00",
-    "priority": false,
-    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Hobby Master - Pokemon",
-    "title": "DELTA REIGN: ELITE TRAINER BOX",
-    "url": "https://hobbymaster.co.nz/products/product/47973",
-    "price": "$225.00 $250.00",
-    "timestamp": "2026-11-09T02:01:31.722354+00:00",
-    "priority": false,
-    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 2.17
-  },
-  {
-    "site": "Hobby Master - Pokemon",
     "title": "30TH CELEBRATION EX TIN [SYLVEON EX]",
     "url": "https://hobbymaster.co.nz/products/product/47438",
     "price": "$140.00 $150.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": 1.05
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Terastal Gathering  booster pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-terastal-gathering-winner-takes-all",
+    "price": "$23.99",
+    "timestamp": "2026-12-04T05:11:30.749527+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Mega Forces Tin (Assorted) | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/mega-forces-tin-assorted-pokemon-tcg",
+    "price": "$55.00",
+    "timestamp": "2026-12-04T05:11:30.749527+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
