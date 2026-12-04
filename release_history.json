@@ -1,29 +1,5 @@
 [
   {
-    "site": "Razor Leaf - Pokemon TCG",
-    "title": "Journey Together Elite Trainer Box",
-    "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-journey-together-elite-trainer-box",
-    "price": "$260.00",
-    "timestamp": "2026-11-11T00:01:32.432304+00:00",
-    "priority": false,
-    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG-7990.jpg?v=1744870832",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "PlayX - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Pokemon TCG: Mega Forces Tin (Limit 3 per Customer) (Pre-Order)",
-    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-forces-tin-limit-3-per-customer-pre-order",
-    "price": "$79.99",
-    "timestamp": "2026-11-11T00:16:12.028631+00:00",
-    "priority": false,
-    "image": "http://www.playx.co.nz/cdn/shop/files/poke-force-tins.png?v=1785232857",
-    "limit": "Limit 3 per Customer",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Collectors Guild - Pokemon Pre-Orders",
     "title": "[RESTOCK] Delta Reign Booster Bundle & 3 Pack Blister Bundle (Limit 1, Pick-Up, Pre-Order)",
     "url": "https://collectorsguild.co.nz/products/delta-reign-booster-bundle-3-pack-blister-bundle-limit-1-pick-up-pre-order",
@@ -11997,6 +11973,30 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/AscendedHeroes_BoosterPack_8ed9bca8-9882-4d72-86b6-3119b3c6604a.webp?v=1794434962",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pokemon TCG ME2.5 Ascended Heroes Focused Fighters Premium Collection (SEALED CASE OF 6) PRE-ORDER",
+    "url": "https://www.coolshit.co.nz/product/copy-of-pokemon-tcg-me25-ascended-heroes-focused-fighters-premium-collection",
+    "price": "NZ$1,320.00",
+    "timestamp": "2026-12-04T20:05:10.662439+00:00",
+    "priority": false,
+    "image": "https://assets.bigcartel.com/product_images/436598352/Untitled+design.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "UMBREON GX  - PSA 10",
+    "url": "https://cardmasters.co.nz/products/umbreon-gx-psa-10",
+    "price": "$1250.00",
+    "timestamp": "2026-12-04T20:05:10.662439+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/jRu988owoUSgu55vLsce2A_4de7d673-71c0-4be4-8ee4-d90c42f5c5ed_1200x2021.jpg?v=1792811920",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
