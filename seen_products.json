@@ -2,8 +2,8 @@
   "JB Hi-Fi NZ": {
     "seen_ids": [
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -326,7 +326,7 @@
       "10383916269808",
       "10070962241776",
       "10393464865008",
-      "10393465880816"
+      "10383916269808"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2633,6 +2633,7 @@
     "seen_ids": [
       "10170361905236",
       "10170166575188",
+      "10170361905236",
       "8063603605588",
       "10280809857108"
     ],
@@ -2848,8 +2849,8 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9173828796670",
-      "9381118279934"
+      "9381118279934",
+      "9173828796670"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2876,7 +2877,6 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9667703275797",
       "9678182744341",
       "9577428353301",
       "9530379600149",
