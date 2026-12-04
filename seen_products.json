@@ -320,6 +320,8 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10119290454256",
+      "10070962241776",
       "10393464865008",
       "10383916269808",
       "10393465880816",
@@ -357,6 +359,9 @@
   },
   "WP Games - Pokemon TCG": {
     "seen_ids": [
+      "9328351772911",
+      "9388711182575",
+      "9640491909359",
       "9640492007663",
       "9811362316527",
       "9328351772911",
@@ -405,8 +410,8 @@
   "Collect All Day": {
     "seen_ids": [
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2266,8 +2271,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3087,8 +3092,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3133,6 +3138,9 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
+      "15173465637234",
+      "15286962356594",
+      "15375120466290",
       "15374854095218",
       "15286962356594",
       "15173465637234",
