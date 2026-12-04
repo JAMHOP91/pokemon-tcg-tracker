@@ -1,17 +1,5 @@
 [
   {
-    "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration ex Tin (Greninja ex)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-ex-tin-greninja-ex",
-    "price": "$125.00",
-    "timestamp": "2026-11-10T03:01:38.794173+00:00",
-    "priority": true,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/718673_in_1000x1000_7841db74-f9cc-4434-9902-01853fef8060.jpg?v=1794278971",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG ME06 Delta Reign Booster Box",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
@@ -11993,6 +11981,18 @@
     "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
     "price": "$330.00",
     "timestamp": "2026-12-04T13:40:56.031727+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
+    "price": "$40.00",
+    "timestamp": "2026-12-04T15:11:35.683025+00:00",
     "priority": false,
     "image": null,
     "limit": null,
