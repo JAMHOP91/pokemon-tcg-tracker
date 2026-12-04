@@ -1,29 +1,5 @@
 [
   {
-    "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Delta Reign Three booster blister",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-three-booster-blister",
-    "price": "$34.99",
-    "timestamp": "2026-11-10T20:16:07.412248+00:00",
-    "priority": false,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-3-Booster-Blister-1_1.webp?v=1793677369",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
-    "price": "$10.99",
-    "timestamp": "2026-11-10T20:16:07.412248+00:00",
-    "priority": false,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
-    "limit": null,
-    "seen_count": 4,
-    "msrp_ratio": null
-  },
-  {
     "site": "Razor Leaf - Pokemon TCG",
     "title": "Journey Together Elite Trainer Box",
     "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-journey-together-elite-trainer-box",
@@ -11997,6 +11973,30 @@
     "image": "http://wpgames.co.nz/cdn/shop/files/PokemonTradingCardGame-MegaEvolutionME04-ChaosRising-BoosterBox.png?v=1779326682",
     "limit": "Maximum 1 per person",
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Ascended Heroes Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-ascended-heroes-booster-pack",
+    "price": "$21.99",
+    "timestamp": "2026-12-04T19:01:52.138035+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_12.jpg?v=1794797509",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-04T19:01:52.138035+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/AscendedHeroes_BoosterPack_8ed9bca8-9882-4d72-86b6-3119b3c6604a.webp?v=1794434962",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
