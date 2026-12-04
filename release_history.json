@@ -1,29 +1,5 @@
 [
   {
-    "site": "Collectors Guild - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Delta Reign Booster Bundle & 3 Pack Blister Bundle (Limit 1, Pick-Up, Pre-Order)",
-    "url": "https://collectorsguild.co.nz/products/delta-reign-booster-bundle-3-pack-blister-bundle-limit-1-pick-up-pre-order",
-    "price": "$105.00",
-    "timestamp": "2026-11-11T00:46:06.492800+00:00",
-    "priority": false,
-    "image": "http://collectorsguild.co.nz/cdn/shop/files/dr.png?v=1792549540",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.91
-  },
-  {
-    "site": "MetaLife - Pokemon TCG",
-    "title": "Pokemon TCG - Mega Evolution 6 Delta Reign Elite Trainer Box",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-6-delta-reign-elite-trainer-box",
-    "price": "$168.00",
-    "timestamp": "2026-11-11T01:16:07.464669+00:00",
-    "priority": true,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/delta-reign-etb-milsims-1.jpg?v=1791853048",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 1.64
-  },
-  {
     "site": "Hobby Station - Pokemon TCG",
     "title": "Pokemon TCG Mega Evolutions \u2014Delta Reign Elite Trainer Box",
     "url": "https://hobbystation.co.nz/pokemon-tcg-mega-evolutions-delta-reign-elite-trainer-box/",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-04T20:05:10.662439+00:00",
     "priority": false,
     "image": "https://cardmasters.co.nz/cdn/shop/files/jRu988owoUSgu55vLsce2A_4de7d673-71c0-4be4-8ee4-d90c42f5c5ed_1200x2021.jpg?v=1792811920",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "#43 Machamp - Pok\u00e9mon League (2002) - WotC Black Star Promo (LP+)",
+    "url": "https://thegametree.co.nz/products/43-machamp-pokemon-league-february-2002-wotc-black-star-promo",
+    "price": "$149.88",
+    "timestamp": "2026-12-04T20:41:29.377704+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/products/43_Machamp.png?v=1642993859",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Mega Forces Tin (Assorted) | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/mega-forces-tin-assorted-pokemon-tcg",
+    "price": "$55.00",
+    "timestamp": "2026-12-04T20:41:29.377704+00:00",
+    "priority": false,
+    "image": null,
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
