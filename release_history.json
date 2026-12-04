@@ -1,29 +1,5 @@
 [
   {
-    "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
-    "price": "$10.99",
-    "timestamp": "2026-11-08T23:05:04.866967+00:00",
-    "priority": false,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": null
-  },
-  {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Lumiose City Mini Tin",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-lumiose-city-mini-tin",
-    "price": "$22.99",
-    "timestamp": "2026-11-08T23:40:49.355585+00:00",
-    "priority": false,
-    "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
-    "limit": null,
-    "seen_count": 4,
-    "msrp_ratio": null
-  },
-  {
     "site": "Otakumart - Pre-Orders",
     "title": "[SOLD OUT] 30th Celebration Ditto Premium Collection | Pokemon TCG",
     "url": "https://otakumart.co.nz/products/30th-celebration-ditto-premium-collection-pokemon-tcg",
@@ -11998,5 +11974,29 @@
     "limit": "Maximum 6 per person",
     "seen_count": 2,
     "msrp_ratio": 1.08
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "Pokemon TCG - Mega Evolution Perfect Order Booster",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster",
+    "price": "$12.00",
+    "timestamp": "2026-12-04T00:23:08.567829+00:00",
+    "priority": false,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/Perfect-Order-Booster-Box-scaled.webp?v=1768953563",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Station - Pokemon TCG",
+    "title": "Pokemon TCG: ME2.5 Ascended Heroes Focused Fighters Premium Collection",
+    "url": "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
+    "price": "$346.96 $260.00",
+    "timestamp": "2026-12-04T00:23:08.567829+00:00",
+    "priority": false,
+    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30216/images/79769/P12105_ME2pt5_3D_Focused_Fighters_Premium_Collection_Left_EN__52850.1792118508.220.220.webp?c=2",
+    "limit": "Max purchase: 1 unit",
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
