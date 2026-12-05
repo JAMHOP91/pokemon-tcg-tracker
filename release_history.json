@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Numel 021/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/numel-021-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774834319748_82864108-2a62-49fd-8aaa-c046d0dae784_1774834319748.webp?v=1794373160",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Lopunny 108/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/lopunny-108-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774845344446_7925d63a-53bf-4b94-86f6-a9de870ccab1_1774845344446.webp?v=1794373161",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Magnezone 047/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/magnezone-047-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774843312389_c4c6df00-04b0-4574-a767-bb4e1072a2c7_1774843312389.webp?v=1794373160",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Exeggcute 004/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/exeggcute-004-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11998,5 +11962,41 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "#30 Togepi - Pok\u00e9mon League (January 2001) - WotC Black Star Promo (LP+)",
+    "url": "https://thegametree.co.nz/products/30-togepi-pokemon-league-january-2001-wotc-black-star-promo",
+    "price": "$52.88",
+    "timestamp": "2026-12-05T22:10:54.581401+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/products/30_Togepi.png?v=1642993715",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "UMBREON GX  - PSA 10",
+    "url": "https://cardmasters.co.nz/products/umbreon-gx-psa-10",
+    "price": "$1250.00",
+    "timestamp": "2026-12-05T22:10:54.581401+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/jRu988owoUSgu55vLsce2A_4de7d673-71c0-4be4-8ee4-d90c42f5c5ed_1200x2021.jpg?v=1792811920",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign Booster Box",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box-pre-order-copy",
+    "price": "$375.00",
+    "timestamp": "2026-12-05T22:10:54.581401+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/images_1_83b2d140-e02d-46a3-8df2-137eaf016a47.jpg?v=1792032128",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": 1.08
   }
 ]
