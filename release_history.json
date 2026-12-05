@@ -1,29 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG 30th Celebration Mini Tin (one at random)",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-30th-celebration-mini-tin",
-    "price": "$40.00",
-    "timestamp": "2026-11-11T05:46:03.764944+00:00",
-    "priority": true,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/704186_in_1000x1000_e9cd3357-478c-4a4c-8b61-b91b47a43886.jpg?v=1791958635",
-    "limit": null,
-    "seen_count": 4,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Corphish 033/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/corphish-033-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260205_large_8ed46f33-b953-401a-b664-5946ba2d472e.jpg?v=1794373166",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Garganacl 084/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/garganacl-084-132-me01-mega-evolution",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": 1.14
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists 3-Booster Blister | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-3-booster-blister-pokemon-tcg",
+    "price": "$32.00",
+    "timestamp": "2026-12-05T00:41:15.632898+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Mega Forces Tin (Assorted) | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/mega-forces-tin-assorted-pokemon-tcg",
+    "price": "$55.00",
+    "timestamp": "2026-12-05T00:41:15.632898+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
