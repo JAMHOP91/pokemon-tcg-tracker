@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Nacli 082/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/nacli-082-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/fd3e9a7e-c319-4351-a1a6-78d86a524405_20250926_large_c4a4c9e2-f449-4742-8089-9e40db0efd9c.jpg?v=1794373162",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Inteleon 041/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/inteleon-041-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pokemon: Mega Evolution: Delta Reign: Sealed 3 Booster Pack (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-delta-reign-sealed-3-booster-pack-english",
+    "price": "$39.99",
+    "timestamp": "2026-12-05T09:31:42.823687+00:00",
+    "priority": true,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/DeltaReign3BoosterBlister_1webp.webp?v=1796462815",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": 4.16
   }
 ]
