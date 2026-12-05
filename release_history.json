@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Garganacl 084/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/garganacl-084-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774834268433_aeb6c54a-eb46-407d-b018-8704f03b66f3_1774834268433.webp?v=1794373164",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Croagunk 078/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/croagunk-078-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-05T00:41:15.632898+00:00",
     "priority": false,
     "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "100 Pokemon Cards + Bonus",
+    "url": "https://cardmasters.co.nz/products/100-pokemon-cards-bonus-copy",
+    "price": "$10.00",
+    "timestamp": "2026-12-05T01:16:05.207105+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
