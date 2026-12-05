@@ -48,7 +48,8 @@
   "The Game Tree NZ": {
     "seen_ids": [
       "7330088353941",
-      "7330099691669",
+      "7439107129493",
+      "7330101002389",
       "7330101624981",
       "7439125512341",
       "7439084388501",
@@ -154,7 +155,9 @@
       "9231080751267",
       "15460958896291",
       "8856349376675",
-      "15460993990819"
+      "8668035317923",
+      "9032850505891",
+      "9227332059299"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -406,9 +409,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2266,8 +2269,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2288,7 +2291,7 @@
       "8970824843462",
       "9210544128198",
       "9247019663558",
-      "9113204097222",
+      "9210544128198",
       "8909649739974",
       "8931072311494",
       "9210561986758"
