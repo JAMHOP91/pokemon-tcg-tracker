@@ -444,6 +444,7 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8584002666692",
       "8693048377540",
       "8584002666692",
       "8479841648836"
@@ -2293,7 +2294,9 @@
       "9247019663558",
       "8931072311494",
       "9210561986758",
-      "8909649739974"
+      "8931072311494",
+      "8970824843462",
+      "9210544128198"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2925,6 +2928,15 @@
       "7962983399542",
       "8026242416758",
       "7977004859510",
+      "8069235310710",
+      "8026237894774",
+      "8069235933302",
+      "8026242416758",
+      "9189746999414",
+      "8185012945014",
+      "8069213454454",
+      "8192198901878",
+      "7962983399542",
       "8069235998838",
       "9189746999414",
       "9145881297014",
@@ -2989,6 +3001,9 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-emboar-tin",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-booster-pack",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-greninja-ex-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box-1",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-day-espeon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-sylveon-ex-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-tin-sylveon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
@@ -3091,8 +3106,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
