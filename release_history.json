@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Scorbunny 026/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/scorbunny-026-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/b65e166c-b7af-4338-9610-2fbe64d1eb8b_20250926_large_da53e0f5-ea5f-4221-8643-f69df64b3fb4.jpg?v=1794373161",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pyroar 024/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/pyroar-024-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Ascended Heroes Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-ascended-heroes-booster-pack",
+    "price": "$21.99",
+    "timestamp": "2026-12-05T12:41:15.893972+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_12.jpg?v=1794797509",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
