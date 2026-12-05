@@ -1,17 +1,5 @@
 [
   {
-    "site": "PlayX - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Pokemon TCG: 30th Celebration Ultra-Premium Collection Day / Night (Limit 1 per Customer) (Pre-Order)",
-    "url": "https://www.playx.co.nz/products/pokemon-tcg-30th-celebration-battle-deck-espeon-ex-umbreon-ex-limit-2-per-customer-pre-order-copy",
-    "price": "$799.99",
-    "timestamp": "2026-11-11T03:46:08.136703+00:00",
-    "priority": true,
-    "image": "http://www.playx.co.nz/cdn/shop/files/9166204_1.jpg?v=1790906372",
-    "limit": "Limit 1 per Customer",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG 30th Celebration Mini Tin (one at random)",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-30th-celebration-mini-tin",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign - Booster Pack",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-05T00:06:14.056994+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/Screenshot2026-12-05130036.png?v=1796428864",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": 1.14
   }
 ]
