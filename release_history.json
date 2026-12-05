@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Croagunk 078/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/croagunk-078-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260216_large_220f106f-5382-46cb-8652-bf1ad38ff610.jpg?v=1794373163",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Dhelmise 018/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/dhelmise-018-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774838696023_577e0c58-0523-47c6-9e9b-f27d4613e754_1774838696023.webp?v=1794373163",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Strange Timepiece 128/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/strange-timepiece-128-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 151 Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-151-booster-pack",
+    "price": "$54.99",
+    "timestamp": "2026-12-05T03:11:22.227392+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Zygarde ex Premium Collection",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
+    "price": "$99.99",
+    "timestamp": "2026-12-05T03:11:22.227392+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
