@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Nuzleaf 014/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/nuzleaf-014-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260205_large_0177ad41-2e19-4160-a85f-85df5d19306d.jpg?v=1794373163",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Nacli 082/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/nacli-082-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pokemon: Mega Evolution: Ascended Heroes: Sealed Booster Pack (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-ascended-heroes-sealed-booster-pack-english",
+    "price": "$19.99",
+    "timestamp": "2026-12-05T09:16:05.017192+00:00",
+    "priority": true,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/AscendedHeroesBoosterPack_1webp.webp?v=1771229486",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
