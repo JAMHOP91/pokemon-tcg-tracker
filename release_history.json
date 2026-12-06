@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Spiritomb 087/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/spiritomb-087-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774834540593_8f13bb5e-ae18-4674-b820-a81527e184f2_1774834540593.webp?v=1794373158",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Heliolisk 053/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/heliolisk-053-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": 1.35
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-06T03:40:52.126144+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
+    "limit": "Maximum 6 per person",
+    "seen_count": 3,
+    "msrp_ratio": 1.04
   }
 ]
