@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Buneary 107/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/buneary-107-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260216_large_a650c83a-576f-4835-9cb5-275f5a931457.jpg?v=1794373156",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Centiskorch 030/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/centiskorch-030-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://thegametree.co.nz/cdn/shop/products/39.png?v=1649201922",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Zygarde ex Premium Collection",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
+    "price": "$99.99",
+    "timestamp": "2026-12-06T18:10:54.224704+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
