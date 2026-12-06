@@ -49,7 +49,8 @@
     "seen_ids": [
       "7330100445333",
       "7330101002389",
-      "7439125512341",
+      "7330100445333",
+      "7330099691669",
       "7330101330069",
       "9011807486101",
       "7330103165077",
@@ -494,9 +495,9 @@
       "https://hobbymaster.co.nz/products/product/47438",
       "https://hobbymaster.co.nz/products/product/46974"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-06T17:46:28.385705+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -3060,8 +3061,8 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120610376",
-      "7037120020552"
+      "7037120020552",
+      "7037120610376"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3079,8 +3080,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
