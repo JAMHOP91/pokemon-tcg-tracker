@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Shiftry 015/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/shiftry-015-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774842274724_dab2976c-cb79-4840-9abd-3ba7060d772b_1774842274724.webp?v=1794373155",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Shedinja 061/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/shedinja-061-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260205_large_4b494f9b-58c0-4871-adc6-8d77b114cb5b.jpg?v=1794373156",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Tyrogue 071/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/tyrogue-071-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774844375215_80d4619e-0fa2-43c7-943c-85ccd43c4c5c_1774844375215.webp?v=1794373155",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sizzlipede 029/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/sizzlipede-029-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11995,6 +11959,42 @@
     "timestamp": "2026-12-06T21:40:56.608966+00:00",
     "priority": false,
     "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Oricorio ex 024 (ME: Mega Evolution Promo)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/oricorio-ex-024-me-mega-evolution-promo-holofoil",
+    "price": "$16.00",
+    "timestamp": "2026-12-06T23:21:19.647803+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/20260216_large_daff617f-de47-49ac-a9b4-2e0d0ae2ce29.jpg?v=1796599209",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pikachu & Zekrom GX 33/181 (ME: 30th Celebration Classic Collection)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/pikachu-zekrom-gx-33-181-me-30th-celebration-classic-collection-holofoil",
+    "price": "$47.00",
+    "timestamp": "2026-12-06T23:21:19.647803+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1788186188383_large_d2bdcae1-a670-45ea-be8d-acea1d4c3f5e.jpg?v=1794557155",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Dark Tyranitar 19/109 (ME: 30th Celebration Classic Collection)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/dark-tyranitar-19-109-me-30th-celebration-classic-collection-holofoil",
+    "price": "$19.00",
+    "timestamp": "2026-12-06T23:21:19.647803+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1789062082327_large_d293dee5-8f47-4767-8b85-0f8e7c6c3916.jpg?v=1794557153",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
