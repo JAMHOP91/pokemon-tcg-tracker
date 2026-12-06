@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Mantine 032/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/mantine-032-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774842835912_5205dc5a-86a2-4985-adbb-4312cf8ed194_1774842835912.webp?v=1794373159",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Premium Power Pro 124/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/premium-power-pro-124-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774838729455_db58aae5-5497-46a5-a8ca-1adcc5d0d22f_1774838729455.webp?v=1794373158",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Helioptile 052/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/helioptile-052-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774843500071_650b2525-997e-48f7-9276-d15edf4245d9_1774843500071.webp?v=1794373158",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Magnemite 045/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/magnemite-045-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11961,42 @@
     "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign - Booster Pack",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-06T17:40:55.906037+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/Screenshot2026-12-05130036.png?v=1796428864",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": 1.14
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign Booster Box",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box-pre-order-copy",
+    "price": "$375.00",
+    "timestamp": "2026-12-06T17:40:55.906037+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/images_1_83b2d140-e02d-46a3-8df2-137eaf016a47.jpg?v=1792032128",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 1.08
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Topps Flagship Premier League 2026/27 - Pack",
+    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-27-pack",
+    "price": "$10.00",
+    "timestamp": "2026-12-06T17:40:55.906037+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/sportc.png?v=1795396897",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
