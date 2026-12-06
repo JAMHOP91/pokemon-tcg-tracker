@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Magnemite 045/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/magnemite-045-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774832248735_eb09fa92-bc51-47ef-96f1-7393379ccc9f_1774832248735.webp?v=1794373157",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Buneary 107/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/buneary-107-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://toytime.co.nz/cdn/shop/files/sportc.png?v=1795396897",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "#39 Misdreavus - Pok\u00e9mon League (September 2001) - WotC Black Star Promo (LP+)",
+    "url": "https://thegametree.co.nz/products/misdreavus-pokemon-league-september-2001-wotc-black-star-promo",
+    "price": "$25.98",
+    "timestamp": "2026-12-06T18:05:15.630935+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/products/39.png?v=1649201922",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
