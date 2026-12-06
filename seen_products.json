@@ -20,6 +20,7 @@
   "Cool Shit - Pokemon": {
     "seen_ids": [
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
+      "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/POKEMONDAY",
       "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
@@ -406,9 +407,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -444,9 +445,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8693048377540",
       "8479841648836",
-      "8584002666692",
-      "8693048377540"
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2109,6 +2110,11 @@
       "15402635297064",
       "15522499854632",
       "10302410391848",
+      "15421342122280",
+      "15421342187816",
+      "15421339173160",
+      "10132850377000",
+      "10365187621160",
       "10213422137640",
       "10132850377000",
       "10365187621160",
@@ -2264,8 +2270,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2468,8 +2474,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
