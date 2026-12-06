@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Exeggcute 004/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/exeggcute-004-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260217_large_eb843b0f-4b9f-40d5-8189-6f03f079a2d3.jpg?v=1794373159",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Exeggutor 005/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/exeggutor-005-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": 1.08
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
+    "price": "$120.00",
+    "timestamp": "2026-12-06T00:46:11.566653+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
