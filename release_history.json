@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Centiskorch 030/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/centiskorch-030-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260309_large_c3a19118-9608-4daa-b2db-dc604cc27fa7.jpg?v=1794373157",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Toxicroak 079/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/toxicroak-079-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260216_large_f620d897-6740-449d-99c5-3eb83ed7fa20.jpg?v=1794373156",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Shiftry 015/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/shiftry-015-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Pitch Black Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-06T21:40:56.608966+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Pack | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-pack-pokemon-tcg",
+    "price": "$10.00",
+    "timestamp": "2026-12-06T21:40:56.608966+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
