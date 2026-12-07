@@ -20,6 +20,7 @@
   "Cool Shit - Pokemon": {
     "seen_ids": [
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/MegaRayquaza",
@@ -2466,8 +2467,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
-      "9041950081047"
+      "9041950081047",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2629,10 +2630,10 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "10170166575188",
       "8063603605588",
       "10280809857108",
-      "10170361905236"
+      "10170361905236",
+      "10170166575188"
     ],
     "zero_streak": 0,
     "warned": false,
