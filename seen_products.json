@@ -19,6 +19,7 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/POKEMONDAY",
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
@@ -361,7 +362,8 @@
     "seen_ids": [
       "9811362414831",
       "9640491909359",
-      "9328351772911",
+      "9388711182575",
+      "9811362316527",
       "9640492007663",
       "9811361923311",
       "9388711182575",
@@ -494,9 +496,9 @@
       "https://hobbymaster.co.nz/products/product/47236",
       "https://hobbymaster.co.nz/products/product/46971"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-07T09:16:33.591709+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2466,8 +2468,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
-      "9041950081047"
+      "9041950081047",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
