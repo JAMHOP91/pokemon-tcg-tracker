@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Iron Defender 118/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/iron-defender-118-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/3d417e49-43bc-4abe-82b4-3fdd9689c813_20250926_large_89739cbb-c4a4-4d57-9898-dade9b39ff34.jpg?v=1794373152",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Clauncher 037/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/clauncher-037-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-07T06:41:14.155380+00:00",
     "priority": false,
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/img20261129_10115697.jpg?v=1795905554",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Surging Sparks Booster Pack",
+    "url": "https://redlinetrading.co.nz/products/surging-sparks-booster-pack",
+    "price": "$16.00",
+    "timestamp": "2026-12-07T06:46:06.704786+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/565604.jpg?v=1795916353",
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
