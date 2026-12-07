@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -19,7 +19,6 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
       "https://www.coolshit.co.nz/product/POKEMONDAY",
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
@@ -49,6 +48,8 @@
     "seen_ids": [
       "7330100445333",
       "7439084388501",
+      "7330101330069",
+      "7330088353941",
       "7439125512341",
       "7330088353941",
       "7330103165077",
@@ -2109,6 +2110,11 @@
       "15522821046568",
       "15421339173160",
       "15522499854632",
+      "15421339173160",
+      "15522821046568",
+      "15522820915496",
+      "15421342122280",
+      "15402635297064",
       "10302410391848",
       "15421342122280",
       "15522820915496",
@@ -2264,8 +2270,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2629,10 +2635,10 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "10170166575188",
       "10170361905236",
+      "10280809857108",
       "8063603605588",
-      "10280809857108"
+      "10170166575188"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3141,8 +3147,8 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
-      "15374854095218",
-      "15173465637234"
+      "15173465637234",
+      "15374854095218"
     ],
     "zero_streak": 0,
     "warned": false,
