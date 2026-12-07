@@ -25,6 +25,10 @@
       "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/POKEMONDAY",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/POKEMONDAY",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
@@ -2264,8 +2268,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2285,7 +2289,6 @@
     "seen_ids": [
       "9210561986758",
       "9247019663558",
-      "9210544128198",
       "8970824843462",
       "9113204097222",
       "8909649739974"
@@ -3095,8 +3098,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3141,8 +3144,8 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
-      "15173465637234",
-      "15374854095218"
+      "15374854095218",
+      "15173465637234"
     ],
     "zero_streak": 0,
     "warned": false,
