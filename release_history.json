@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Tinkatink 096/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/tinkatink-096-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774839926112_60f135f7-8277-4c11-9f61-2a721a8d4067_1774839926112.webp?v=1794373150",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Yungoos 109/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/yungoos-109-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Chi-Yu 031/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/chi-yu-031-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-greninja-ex-premium-collection.png?v=1790137780",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "Pokemon TCG - 30th Celebration Ultra Premium Day/Night Collection",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-day-night-collection",
+    "price": "$748.00",
+    "timestamp": "2026-12-07T18:40:57.611202+00:00",
+    "priority": true,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/pokemon-30th-premium-10-10448-120-original.jpg?v=1791851955",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution-Pitch Black Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
+    "price": "$9.95",
+    "timestamp": "2026-12-07T18:40:57.611202+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
