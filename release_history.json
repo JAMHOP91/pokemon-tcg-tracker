@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Chi-Yu 031/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/chi-yu-031-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Nincada 016/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/nincada-016-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-07T18:40:57.611202+00:00",
     "priority": false,
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
+    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
+    "price": "$29.99",
+    "timestamp": "2026-12-07T19:46:11.138535+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": null
