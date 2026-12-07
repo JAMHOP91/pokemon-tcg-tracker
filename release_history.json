@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Miltank 106/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/miltank-106-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/e2ab94a4-a4c8-4644-a355-2f2ea057a042_20250926_large_f72c166d-6148-484b-8d28-dc7efd6749fa.jpg?v=1794373152",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Bewear 112/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/bewear-112-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260217_large_a53acab7-7392-4d38-adc3-076013236c91.jpg?v=1794373154",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Iron Defender 118/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/iron-defender-118-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
+    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
+    "price": "$29.99",
+    "timestamp": "2026-12-07T06:41:14.155380+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Ceruledge (Pokemon Day 2024) (Cosmos Holo) (040/091) - Miscellaneous Cards & Products",
+    "url": "https://redlinetrading.co.nz/products/ceruledge-pokemon-day-2024-cosmos-holo-040-091-miscellaneous-cards-products",
+    "price": "$9.00",
+    "timestamp": "2026-12-07T06:41:14.155380+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/img20261129_10115697.jpg?v=1795905554",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
