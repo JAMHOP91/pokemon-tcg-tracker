@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Gholdengo 099/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/gholdengo-099-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260217_large_ccdcbb18-7fa5-4f31-88c8-4d9fc87afe3e.jpg?v=1794373151",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Frosmoth 043/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/frosmoth-043-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Poster-Collection_EN.jpg?v=1795816086",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection",
+    "url": "https://www.coolshit.co.nz/product/POKEMONDAY",
+    "price": "NZ$110.00",
+    "timestamp": "2026-12-07T13:51:03.937227+00:00",
+    "priority": false,
+    "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
