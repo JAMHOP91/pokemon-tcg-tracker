@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Volo 169/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/volo-169-196-swsh11-lost-origin-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Colress's Experiment 155/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/colresss-experiment-155-196-swsh11-lost-origin-reverse-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435460287/Untitled+design.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "[PRE-ORDER] Pokemon TCG - Mega Evolution Forces Tin",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-forces-tin",
+    "price": "$64.80",
+    "timestamp": "2026-12-07T23:35:25.004957+00:00",
+    "priority": true,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/4196211.png?v=1785282584",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
