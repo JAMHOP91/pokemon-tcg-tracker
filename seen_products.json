@@ -730,6 +730,8 @@
   },
   "Magic Red Dragon - Pokemon Pre-Orders": {
     "seen_ids": [
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-case-of-boxes-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-three-booster-blister-pre-order",
@@ -2466,8 +2468,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2631,6 +2633,7 @@
     "seen_ids": [
       "10170166575188",
       "8063603605588",
+      "10280809857108",
       "10170361905236",
       "10280809857108"
     ],
@@ -3141,8 +3144,8 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
-      "15374854095218",
-      "15173465637234"
+      "15173465637234",
+      "15374854095218"
     ],
     "zero_streak": 0,
     "warned": false,
