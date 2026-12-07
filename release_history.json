@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Clauncher 037/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/clauncher-037-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260205_large_685fe855-9b26-4e0a-919a-ff6cafa05f1c.jpg?v=1794373151",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Snover 035/132 (ME01: Mega Evolution)",
     "url": "https://cardbot.co.nz/products/snover-035-132-me01-mega-evolution",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/565604.jpg?v=1795916353",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Perfect Order Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-07T09:35:36.817207+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/PerfectOrder_BoosterBox.png?v=1774704201",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
