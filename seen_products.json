@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -322,6 +322,7 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10383916269808",
       "10119290454256",
       "10383916269808",
       "10218488725744",
@@ -445,8 +446,8 @@
   "TCG Collector NZ": {
     "seen_ids": [
       "8693048377540",
-      "8479841648836",
-      "8584002666692"
+      "8584002666692",
+      "8479841648836"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2189,12 +2190,14 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533458948259",
       "15533442891939",
       "15533419954339",
       "15533450494115",
       "15533410287779",
       "15533436666019",
-      "15533458948259"
+      "15533410287779",
+      "15533419954339"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2412,6 +2415,7 @@
     "seen_ids": [
       "15488902693013",
       "9152299892885",
+      "15489103822997",
       "15401330835605",
       "9285822251157",
       "15489103822997",
