@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Nincada 016/132 (ME01: Mega Evolution)",
-    "url": "https://cardbot.co.nz/products/nincada-016-132-me01-mega-evolution",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": true,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Clefairy 062/196 (SWSH11: Lost Origin)",
     "url": "https://cardbot.co.nz/products/clefairy-062-196-swsh11-lost-origin",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign Booster Box",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box-pre-order-copy",
+    "price": "$375.00",
+    "timestamp": "2026-12-07T21:11:32.183443+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/images_1_83b2d140-e02d-46a3-8df2-137eaf016a47.jpg?v=1792032128",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": 1.09
   }
 ]
