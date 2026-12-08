@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sizzlipede 09/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/sizzlipede-09-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Malamar 45/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/malamar-45-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Bundle | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-bundle-pokemon-tcg",
+    "price": "$60.00",
+    "timestamp": "2026-12-08T09:41:19.495748+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
