@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Kakuna 03/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/kakuna-03-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Full Heal 51/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/full-heal-51-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection",
+    "url": "https://www.coolshit.co.nz/product/POKEMONDAY",
+    "price": "NZ$110.00",
+    "timestamp": "2026-12-08T15:04:47.747400+00:00",
+    "priority": false,
+    "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
