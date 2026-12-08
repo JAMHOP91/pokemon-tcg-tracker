@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Suspicious Food Tin 66/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/suspicious-food-tin-66-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Inkay 44/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/inkay-44-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Chaos Rising Elite Trainer Box",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-chaos-rising-elite-trainer-box",
+    "price": "$160.00",
+    "timestamp": "2026-12-08T01:20:50.469413+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Chaos-Rising-Elite-Trainer-Box_EN-1024x976_780ec5de-f4c3-44d1-9126-32b47380e62d.jpg?v=1795583022",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
