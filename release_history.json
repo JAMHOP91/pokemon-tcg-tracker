@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Purrloin 39/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/purrloin-39-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Rockruff 29/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/rockruff-29-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-first-partner-illustration-collection-series-2.jpg?v=1795916224",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
+    "price": "$120.00",
+    "timestamp": "2026-12-08T12:11:45.091289+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
