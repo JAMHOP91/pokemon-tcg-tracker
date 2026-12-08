@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Duraludon 129/191 (SV08: Surging Sparks)",
-    "url": "https://cardbot.co.nz/products/duraludon-129-191-sv08-surging-sparks-1",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260206_large_90d7c966-e692-4fb9-afb1-9bd8b1374954.jpg?v=1794372720",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Bronzor 068/162 (SV05: Temporal Forces)",
     "url": "https://cardbot.co.nz/products/bronzor-068-162-sv05-temporal-forces",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Binder-Collection_EN.jpg?v=1795815771",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Binder Collection *PICKUP ONLY*",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-binder-collection",
+    "price": "$114.99",
+    "timestamp": "2026-12-08T23:46:09.406505+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Binder-Collection_EN.jpg?v=1795815771",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
