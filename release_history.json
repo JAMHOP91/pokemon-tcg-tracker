@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sizzlipede 027/191 (SV08: Surging Sparks)",
-    "url": "https://cardbot.co.nz/products/sizzlipede-027-191-sv08-surging-sparks",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Sandygast 090/191 (SV08: Surging Sparks)",
-    "url": "https://cardbot.co.nz/products/sandygast-090-191-sv08-surging-sparks",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Deino 117/191 (SV08: Surging Sparks)",
     "url": "https://cardbot.co.nz/products/deino-117-191-sv08-surging-sparks",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Pack | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-pack-pokemon-tcg",
+    "price": "$10.00",
+    "timestamp": "2026-12-08T22:46:53.107056+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Surging Sparks Booster Pack",
+    "url": "https://redlinetrading.co.nz/products/surging-sparks-booster-pack",
+    "price": "$16.00",
+    "timestamp": "2026-12-08T22:46:53.107056+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/565604.jpg?v=1795916353",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
