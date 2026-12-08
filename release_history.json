@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Absol 38/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/absol-38-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Suspicious Food Tin 66/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/suspicious-food-tin-66-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG_-30th-Celebration-Mini-Tins-2_00e10ffe-2663-40dd-b5cf-5fbe96518455.png?v=1789706572",
     "limit": "Limit 10 per Customer",
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 151 Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-151-booster-pack",
+    "price": "$54.99",
+    "timestamp": "2026-12-08T01:10:52.745200+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
