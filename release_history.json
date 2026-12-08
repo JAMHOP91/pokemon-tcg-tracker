@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Yamask 082/191 (SV08: Surging Sparks)",
-    "url": "https://cardbot.co.nz/products/yamask-082-191-sv08-surging-sparks",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/62b9aac2-b5b9-454b-bf73-2b394e4dda05_20241107_large_ad17964a-1d65-43db-ab90-2b51f29e346d.jpg?v=1794372726",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Altaria 134/191 (SV08: Surging Sparks)",
     "url": "https://cardbot.co.nz/products/altaria-134-191-sv08-surging-sparks",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": 1.05
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
+    "price": "$260.00",
+    "timestamp": "2026-12-08T22:05:11.619618+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_EN.jpg?v=1795163630",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": 2.44
   }
 ]
