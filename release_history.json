@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Altaria 134/191 (SV08: Surging Sparks)",
-    "url": "https://cardbot.co.nz/products/altaria-134-191-sv08-surging-sparks",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Helioptile 154/191 (SV08: Surging Sparks)",
     "url": "https://cardbot.co.nz/products/helioptile-154-191-sv08-surging-sparks-1",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": 2.44
+  },
+  {
+    "site": "Hobby Master - Pokemon",
+    "title": "UNOVA HEAVY HITTERS PREMIUM COLLECTION",
+    "url": "https://hobbymaster.co.nz/products/product/48238",
+    "price": "$250.00 $300.00",
+    "timestamp": "2026-12-08T22:16:05.346389+00:00",
+    "priority": false,
+    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
