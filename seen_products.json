@@ -406,9 +406,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2198,7 +2198,6 @@
   "Card Masters - Pre-Orders": {
     "seen_ids": [
       "15533450494115",
-      "15533419954339",
       "15533442891939",
       "15533458948259",
       "15533410287779",
@@ -2291,7 +2290,9 @@
   },
   "Toy Time - Pokemon TCG": {
     "seen_ids": [
-      "9210544128198",
+      "9113204097222",
+      "8909649739974",
+      "8970824843462",
       "9247019663558",
       "9113204097222",
       "8909649739974",
@@ -3163,6 +3164,7 @@
       "15286962356594",
       "15286962225522",
       "15375120466290",
+      "15286962356594",
       "15374854095218",
       "15375120236914",
       "15375120433522"
