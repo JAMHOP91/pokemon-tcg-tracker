@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Malamar 45/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/malamar-45-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20251120_large_f35f522c-34e7-4f6a-8e6f-ebc256184a5e.jpg?v=1794372734",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Potion 61/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/potion-61-73-champions-path",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-08T09:41:19.495748+00:00",
     "priority": false,
     "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2013 Ascended Heroes Elite Trainer Box",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$248.00",
+    "timestamp": "2026-12-08T10:05:31.159258+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/POK1010315101_1_9cc3e4c4-dadb-4b03-8de6-e0c280024af1.jpg?v=1796699286",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
