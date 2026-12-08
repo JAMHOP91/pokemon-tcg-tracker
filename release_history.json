@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Absol 38/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/absol-38-73-champions-path-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Beedrill 04/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/beedrill-04-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Ekans 33/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/ekans-33-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "https://static.wixstatic.com/media/beffc4_21116df208a1407c98d52bbc18e8c2ed~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "[PRE-ORDER] Pokemon TCG - Mega Evolution Forces Tin",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-forces-tin",
+    "price": "$66.80",
+    "timestamp": "2026-12-08T07:11:25.913754+00:00",
+    "priority": true,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/4196211.png?v=1785282584",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
+    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
+    "price": "$29.99",
+    "timestamp": "2026-12-08T07:11:25.913754+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
