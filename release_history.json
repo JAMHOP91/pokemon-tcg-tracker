@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Scraggy 41/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/scraggy-41-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Rolycoly 31/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/rolycoly-31-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Rotom Bike 63/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/rotom-bike-63-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-first-partner-illustration-collection-series-2.jpg?v=1795916224",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Mega Emboar ex 035 (Jumbo Cards)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/mega-emboar-ex-035-jumbo-cards-holofoil",
+    "price": "$4.00",
+    "timestamp": "2026-12-08T03:41:06.849024+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1783712729233_large_449568d0-d15b-484f-9f70-46580ff4da34.jpg?v=1796701134",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Mega Meganium ex 034 (Jumbo Cards)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/mega-meganium-ex-034-jumbo-cards-holofoil",
+    "price": "$4.00",
+    "timestamp": "2026-12-08T03:41:06.849024+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1783712743760_large_5ea7d7a9-33a1-4c90-b8a9-0fe648d80788.jpg?v=1796701132",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
