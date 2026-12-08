@@ -444,9 +444,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8584002666692",
       "8479841648836",
-      "8693048377540",
-      "8584002666692"
+      "8693048377540"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -494,9 +494,9 @@
       "https://hobbymaster.co.nz/products/product/46976",
       "https://hobbymaster.co.nz/products/product/47431"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-08T02:31:42.076317+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2266,8 +2266,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2908,7 +2908,7 @@
       "9667703275797",
       "9530379600149",
       "9678182744341",
-      "9577428353301"
+      "9678183792917"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3088,8 +3088,8 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120020552",
-      "7037120610376"
+      "7037120610376",
+      "7037120020552"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3107,8 +3107,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
