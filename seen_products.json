@@ -406,9 +406,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2640,6 +2640,7 @@
       "10280809857108",
       "10170361905236",
       "8063603605588",
+      "10280809857108",
       "10170166575188"
     ],
     "zero_streak": 0,
@@ -2908,11 +2909,11 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9678183792917",
       "9530379600149",
       "9577428353301",
-      "9678183792917",
-      "9667703275797",
-      "9678182744341"
+      "9678182744341",
+      "9667703275797"
     ],
     "zero_streak": 0,
     "warned": false,
