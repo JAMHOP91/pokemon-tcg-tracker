@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Colress's Experiment 155/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/colresss-experiment-155-196-swsh11-lost-origin-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Carvanha 11/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/carvanha-11-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.metalife.co.nz/cdn/shop/files/4196211.png?v=1785282584",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
+    "price": "NZ$360.00",
+    "timestamp": "2026-12-08T00:11:37.675299+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460287/Untitled+design.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
