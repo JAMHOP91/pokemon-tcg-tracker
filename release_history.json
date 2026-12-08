@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Full Heal 51/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/full-heal-51-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Bronzor 126/191 (SV08: Surging Sparks)",
     "url": "https://cardbot.co.nz/products/bronzor-126-191-sv08-surging-sparks-1",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-08T16:24:52.028628+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/AscendedHeroes_BoosterPack_8ed9bca8-9882-4d72-86b6-3119b3c6604a.webp?v=1794434962",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
