@@ -322,6 +322,7 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10218488725744",
       "10119290454256",
       "10393464865008",
       "10070962241776",
@@ -494,9 +495,9 @@
       "https://hobbymaster.co.nz/products/product/47431",
       "https://hobbymaster.co.nz/products/product/47051"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-08T01:46:30.609088+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2941,6 +2942,11 @@
       "9189746999414",
       "8026242416758",
       "8069235998838",
+      "8026242416758",
+      "8026237894774",
+      "9189746999414",
+      "8185012945014",
+      "9145932677238",
       "8192198901878",
       "7962983399542",
       "8069235933302",
@@ -3088,8 +3094,8 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120610376",
-      "7037120020552"
+      "7037120020552",
+      "7037120610376"
     ],
     "zero_streak": 0,
     "warned": false,
