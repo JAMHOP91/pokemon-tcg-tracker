@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Galarian Linoone 36/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/galarian-linoone-36-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Bede 50/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/bede-50-73-champions-path-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Nickit 46/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/nickit-46-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Galarian Zigzagoon 35/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/galarian-zigzagoon-35-73-champions-path",
     "price": "$1.00",
@@ -11995,6 +11959,42 @@
     "timestamp": "2026-12-08T00:16:40.110199+00:00",
     "priority": false,
     "image": "http://cardbot.co.nz/cdn/shop/files/d61e53d7-e0cf-4d82-abed-dc1c9d834f50_20240826_large_3e5ea85b-54d3-45ea-8c77-20b37f8eed9c.jpg?v=1796689108",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Frigibax Holiday Calendar 058/193 (Miscellaneous Cards & Products)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/frigibax-holiday-calendar-058-193-miscellaneous-cards-products-holofoil",
+    "price": "$4.00",
+    "timestamp": "2026-12-08T00:20:57.137346+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/0f68b7bd-6f0a-4d80-86c4-006b9af94e89_20241108_large_28588230-bcad-4c88-b9d8-33027f86cdd7.jpg?v=1796689348",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pikachu ex Holiday Calendar 063/193 (Miscellaneous Cards & Products)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/pikachu-ex-holiday-calendar-063-193-miscellaneous-cards-products-holofoil",
+    "price": "$25.00",
+    "timestamp": "2026-12-08T00:20:57.137346+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/5a0c44cb-e7cc-44ee-91dc-64d631a354ff_20250425_large_116219ad-f5a5-4794-b7da-7c8bab492bed.jpg?v=1796689308",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Eiscue ex Holiday Calendar 042/197 (Miscellaneous Cards & Products)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/eiscue-ex-holiday-calendar-042-197-miscellaneous-cards-products-holofoil",
+    "price": "$4.00",
+    "timestamp": "2026-12-08T00:20:57.137346+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/9f45f29c-7c0e-482a-b0ac-a7d02b81d868_20240916_large_26d3de9f-0895-4f30-b77a-feb0f42dd8b9.jpg?v=1796689240",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
