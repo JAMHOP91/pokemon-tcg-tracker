@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Galarian Zigzagoon 35/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/galarian-zigzagoon-35-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Absol 38/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/absol-38-73-champions-path",
     "price": "$1.00",
@@ -11996,6 +11984,18 @@
     "priority": false,
     "image": "http://cardbot.co.nz/cdn/shop/files/9f45f29c-7c0e-482a-b0ac-a7d02b81d868_20240916_large_26d3de9f-0895-4f30-b77a-feb0f42dd8b9.jpg?v=1796689240",
     "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "PlayX - Pokemon Pre-Orders",
+    "title": "[RESTOCK] Pokemon TCG 30th Celebration Mini Tin (Assorted) (Limit 10 per Customer) (Back Order)",
+    "url": "https://www.playx.co.nz/products/pokemon-tcg-30th-celebration-mini-tin-assorted-limit-10-per-customer-pre-order",
+    "price": "$49.99",
+    "timestamp": "2026-12-08T00:35:45.881414+00:00",
+    "priority": true,
+    "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG_-30th-Celebration-Mini-Tins-2_00e10ffe-2663-40dd-b5cf-5fbe96518455.png?v=1789706572",
+    "limit": "Limit 10 per Customer",
     "seen_count": 0,
     "msrp_ratio": null
   }
