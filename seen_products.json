@@ -495,9 +495,9 @@
       "https://hobbymaster.co.nz/products/product/46971",
       "https://hobbymaster.co.nz/products/product/47223"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-08T22:36:08.862665+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -536,7 +536,6 @@
   },
   "Otakumart - Pre-Orders": {
     "seen_ids": [
-      "8129992425533",
       "7915239145533",
       "8130032828477",
       "8129906802749",
@@ -3098,8 +3097,8 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120610376",
-      "7037120020552"
+      "7037120020552",
+      "7037120610376"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3171,7 +3170,12 @@
       "15286962225522",
       "15286962356594",
       "15375120269682",
-      "15173465637234"
+      "15375120466290",
+      "15375120236914",
+      "15375120433522",
+      "15286962356594",
+      "15375120302450",
+      "15374854095218"
     ],
     "zero_streak": 0,
     "warned": false,
