@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Potion 61/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/potion-61-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Purrloin 39/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/purrloin-39-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://cardbot.co.nz/cdn/shop/files/POK1010315101_1_9cc3e4c4-dadb-4b03-8de6-e0c280024af1.jpg?v=1796699286",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: First Partner Illustration Collection (Series 2)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-first-partner-illustration-collection-series-2",
+    "price": "$59.00",
+    "timestamp": "2026-12-08T11:40:56.752510+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-first-partner-illustration-collection-series-2.jpg?v=1795916224",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
