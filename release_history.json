@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Rotom Bike 63/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/rotom-bike-63-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Piers 58/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/piers-58-73-champions-path",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-08T03:41:06.849024+00:00",
     "priority": false,
     "image": "http://cardbot.co.nz/cdn/shop/files/1783712743760_large_5ea7d7a9-33a1-4c90-b8a9-0fe648d80788.jpg?v=1796701132",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG 30th Celebration Mini Tin",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-mini-tin",
+    "price": "$49.99",
+    "timestamp": "2026-12-08T04:40:57.235826+00:00",
+    "priority": true,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Mini-Tin.jpg?v=1790819697",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
