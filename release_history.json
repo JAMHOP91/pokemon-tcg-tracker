@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Carvanha 11/73 (Champion's Path)",
-    "url": "https://cardbot.co.nz/products/carvanha-11-73-champions-path",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/d09cb753-3104-48a4-a28d-e6face873b49_20240726_large_298523c8-1a8d-48d0-b1ec-b00dde550726.jpg?v=1794372741",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Galarian Linoone 36/73 (Champion's Path)",
     "url": "https://cardbot.co.nz/products/galarian-linoone-36-73-champions-path",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435460287/Untitled+design.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Cetoddle Holiday Calendar 053/193 (Miscellaneous Cards & Products)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/cetoddle-holiday-calendar-053-193-miscellaneous-cards-products-holofoil",
+    "price": "$3.00",
+    "timestamp": "2026-12-08T00:16:40.110199+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/d61e53d7-e0cf-4d82-abed-dc1c9d834f50_20240826_large_3e5ea85b-54d3-45ea-8c77-20b37f8eed9c.jpg?v=1796689108",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
