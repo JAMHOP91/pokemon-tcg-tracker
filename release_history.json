@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Battle Cage 085/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/battle-cage-085-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Carvanha 060/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/carvanha-060-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-09T07:51:23.444335+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 1.05
   }
 ]
