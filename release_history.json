@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Gloom 002/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/gloom-002-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Battle Cage 085/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/battle-cage-085-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$199.99",
+    "timestamp": "2026-12-09T07:46:12.703056+00:00",
+    "priority": false,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Unova-Heavy-Hitters-Premium-Collection.webp?v=1795672474",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
