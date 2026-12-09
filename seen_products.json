@@ -481,6 +481,8 @@
       "https://hobbymaster.co.nz/products/product/47223",
       "https://hobbymaster.co.nz/products/product/46974",
       "https://hobbymaster.co.nz/products/product/47973",
+      "https://hobbymaster.co.nz/products/product/47223",
+      "https://hobbymaster.co.nz/products/product/47051",
       "https://hobbymaster.co.nz/products/product/47431",
       "https://hobbymaster.co.nz/products/product/48238",
       "https://hobbymaster.co.nz/products/product/47439",
@@ -2272,8 +2274,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2293,6 +2295,7 @@
     "seen_ids": [
       "9210561986758",
       "9113204097222",
+      "9247019663558",
       "9210544128198",
       "8970824843462",
       "8909649739974",
@@ -2646,7 +2649,9 @@
       "10280809857108",
       "8063603605588",
       "10170361905236",
-      "10170166575188"
+      "10170166575188",
+      "8063603605588",
+      "10280809857108"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3110,7 +3115,6 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120020552",
       "7050592714824",
       "7037120610376",
       "7139898785864",
