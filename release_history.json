@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Lokix 010/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/lokix-010-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dizzying Valley 088/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/dizzying-valley-088-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://wpgames.co.nz/cdn/shop/files/PerfectOrder_BoosterBox.png?v=1774704201",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "[PRE-ORDER] Pokemon TCG - Mega Rayquaza ex Premium Tournament Collection",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
+    "price": "$188.00",
+    "timestamp": "2026-12-09T23:31:37.950554+00:00",
+    "priority": false,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/Mega-Rayquaza-ex-Premium-Tournament-Collection_EN.jpg?v=1795838856",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
