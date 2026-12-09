@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Smeargle 080/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/smeargle-080-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Gastly 054/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/gastly-054-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Darumaka 015/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/darumaka-015-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-09T09:21:11.289414+00:00",
     "priority": true,
     "image": "http://sealedandslabbed.co.nz/cdn/shop/files/MegaForcesTin-Darkraiwebp.webp?v=1796807362",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pok\u00e9mon: Scarlet & Violet: White Flare: Sealed Booster Pack (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-scarlet-violet-white-flare-sealed-booster-pack-english",
+    "price": "$19.99",
+    "timestamp": "2026-12-09T09:31:23.043003+00:00",
+    "priority": false,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/WhiteFlareBoosterPack_1webp.webp?v=1761184528",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pok\u00e9mon: Scarlet & Violet: Black Bolt: Sealed Booster Pack (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-scarlet-violet-black-bolt-sealed-booster-pack-english",
+    "price": "$19.99",
+    "timestamp": "2026-12-09T09:31:23.043003+00:00",
+    "priority": false,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/BlackBoltBoosterPack_1webp.webp?v=1761184277",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
