@@ -1,66 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Slugma 028/162 (SV05: Temporal Forces)",
-    "url": "https://cardbot.co.nz/products/slugma-028-162-sv05-temporal-forces",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Chatot 132/162 (SV05: Temporal Forces)",
-    "url": "https://cardbot.co.nz/products/chatot-132-162-sv05-temporal-forces",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Grubbin 018/162 (SV05: Temporal Forces)",
-    "url": "https://cardbot.co.nz/products/grubbin-018-162-sv05-temporal-forces",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Bramblin 020/162 (SV05: Temporal Forces)",
-    "url": "https://cardbot.co.nz/products/bramblin-020-162-sv05-temporal-forces",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Carvanha 042/162 (SV05: Temporal Forces)",
-    "url": "https://cardbot.co.nz/products/carvanha-042-162-sv05-temporal-forces",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Girafarig 066/162 (SV05: Temporal Forces)",
     "url": "https://cardbot.co.nz/products/girafarig-066-162-sv05-temporal-forces",
     "price": "$1.00",
@@ -11996,6 +11936,66 @@
     "priority": false,
     "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30731/images/81262/Pokemon-TCG-Mega-Forces-Tin-Mega-Darkrai-ex-Front_EN__69589.1796779956.220.220.jpg?c=2",
     "limit": "Max purchase: 1 unit",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Perfect Order Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-09T03:11:31.212664+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Booster",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolutions-4-chaos-rising-booster",
+    "price": "$9.99",
+    "timestamp": "2026-12-09T03:11:31.212664+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising: Checklane Blister",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolutions-4-checklane-blister",
+    "price": "$11.99",
+    "timestamp": "2026-12-09T03:11:31.212664+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/10-10405-102_grande.jpg?v=1779404721",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG:  Mega Greninja ex Premium Collection",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-greninja-ex-premium-collection",
+    "price": "$93.99",
+    "timestamp": "2026-12-09T03:11:31.212664+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Mega-Greninja-ex-Premium-Collection_EN-1-1024x731-1_grande.jpg?v=1780869247",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Moonlight Tin (Single, Assorted)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-moonlight-tin-single-assorted",
+    "price": "$49.99",
+    "timestamp": "2026-12-09T03:11:31.212664+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Moonlit-Tin-Mega-Clefable_EN_grande.jpg?v=1776291366",
+    "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
   }
