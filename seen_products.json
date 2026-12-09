@@ -534,7 +534,6 @@
   },
   "Otakumart - Pre-Orders": {
     "seen_ids": [
-      "8130015068221",
       "8130032828477",
       "8129992425533",
       "7915239145533",
@@ -2361,8 +2360,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2430,6 +2429,7 @@
       "15497093546133",
       "15488902693013",
       "15497208692885",
+      "9210168803477",
       "9152299892885",
       "15489103822997",
       "15401330835605",
@@ -3110,11 +3110,11 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120020552",
       "7050592714824",
-      "7050593370184",
+      "7139898785864",
+      "7037120020552",
       "7037120610376",
-      "7139898785864"
+      "7050593370184"
     ],
     "zero_streak": 0,
     "warned": false,
