@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Boltund 031/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/boltund-031-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Paldean Tauros 048/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/paldean-tauros-048-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
+    "price": "$259.00",
+    "timestamp": "2026-12-09T23:05:38.184048+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_EN.jpg?v=1795163630",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": 2.45
   }
 ]
