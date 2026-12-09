@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sableye 059/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/sableye-059-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Prinplup 028/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/prinplup-028-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-09T08:11:17.040702+00:00",
     "priority": false,
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Bundle | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-bundle-pokemon-tcg",
+    "price": "$60.00",
+    "timestamp": "2026-12-09T08:41:01.429370+00:00",
+    "priority": false,
+    "image": null,
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
