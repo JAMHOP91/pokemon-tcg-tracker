@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Darumaka 015/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/darumaka-015-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Firebreather 089/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/firebreather-089-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://sealedandslabbed.co.nz/cdn/shop/files/BlackBoltBoosterPack_1webp.webp?v=1761184277",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+    "price": "NZ$65.00",
+    "timestamp": "2026-12-09T10:06:02.790613+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460503/Untitled+design+_1_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
