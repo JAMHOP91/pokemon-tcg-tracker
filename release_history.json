@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Eternatus 069/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/eternatus-069-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Darmanitan 016/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/darmanitan-016-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Mamoswine 025/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/mamoswine-025-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Alcremie 044/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/alcremie-044-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11998,5 +11962,41 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Chaos Rising Booster Pack",
+    "url": "https://goblingames.nz/products/chaos-rising-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-09T04:31:41.113833+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Pitch Black Booster Pack",
+    "url": "https://goblingames.nz/products/pitch-black-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-09T04:31:41.113833+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Delta Reign Booster Pack",
+    "url": "https://goblingames.nz/products/delta-reign-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-09T04:31:41.113833+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/712099.jpg?v=1790976400",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": 1.26
   }
 ]
