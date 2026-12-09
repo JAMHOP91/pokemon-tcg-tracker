@@ -147,6 +147,8 @@
     "seen_ids": [
       "7545847873699",
       "8850541740195",
+      "7409030103203",
+      "9231080751267",
       "15460993990819",
       "8856349376675",
       "9227332059299",
@@ -2200,7 +2202,6 @@
       "15533410287779",
       "15533442891939",
       "15533419954339",
-      "15533458948259",
       "15533450494115",
       "15533436666019"
     ],
@@ -2361,8 +2362,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2925,6 +2926,7 @@
       "9690402259221",
       "9530379600149",
       "9678182744341",
+      "9678183792917",
       "9667703275797",
       "9690403602709"
     ],
