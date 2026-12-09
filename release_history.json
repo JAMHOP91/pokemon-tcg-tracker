@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Krokorok 065/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/krokorok-065-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Sacred Charm 093/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/sacred-charm-093-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Smeargle 080/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/smeargle-080-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11998,5 +11974,29 @@
     "limit": "Maximum 6 per person",
     "seen_count": 5,
     "msrp_ratio": 1.05
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pok\u00e9mon: Mega Evolution: Mega Forces Tin: Mega Zeraora ex (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-mega-forces-tin-mega-zeraora-ex-english",
+    "price": "$55.99",
+    "timestamp": "2026-12-09T09:21:11.289414+00:00",
+    "priority": true,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/MegaForcesTin-Zeroararkwebp.webp?v=1796808179",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pok\u00e9mon: Mega Evolution: Mega Forces Tin: Mega Darkrai ex (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-mega-forces-tin-mega-darkrai-ex-english",
+    "price": "$55.99",
+    "timestamp": "2026-12-09T09:21:11.289414+00:00",
+    "priority": true,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/MegaForcesTin-Darkraiwebp.webp?v=1796807362",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
