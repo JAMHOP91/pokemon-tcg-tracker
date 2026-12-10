@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Drowzee 096/165 (SV: Scarlet & Violet 151)",
-    "url": "https://cardbot.co.nz/products/drowzee-096-165-sv-scarlet-violet-151",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Black Belt's Training 097/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/black-belts-training-097-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Buneary 083/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/buneary-083-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30732/images/81266/Unova-Heavy-Hitters-Premium-Collection_EN__95120.1796780219.220.220.jpg?c=2",
     "limit": "Max purchase: 2 units",
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+    "price": "$169.00",
+    "timestamp": "2026-12-10T23:10:58.674422+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/6f86e7_5e932841682648a493e0d8a0791cae14~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Phantasmal Flames Enhanced 2-Pack Blister (Raikou)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou",
+    "price": "$42.00",
+    "timestamp": "2026-12-10T23:10:58.674422+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou.jpg?v=1795916239",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
