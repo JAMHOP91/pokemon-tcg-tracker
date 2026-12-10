@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Duraludon 129/191 (SV08: Surging Sparks)",
-    "url": "https://cardbot.co.nz/products/duraludon-129-191-sv08-surging-sparks",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Helioptile 154/191 (SV08: Surging Sparks)",
     "url": "https://cardbot.co.nz/products/helioptile-154-191-sv08-surging-sparks",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Blister",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+    "price": "$9.50",
+    "timestamp": "2026-12-10T14:21:13.635255+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488386-Product-0-I-639307268405364604.jpg?crop=center&amp;height=630&amp;v=1795130408&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
