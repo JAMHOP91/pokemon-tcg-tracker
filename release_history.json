@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Buneary 083/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/buneary-083-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Jumbo Ice Cream 091/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/jumbo-ice-cream-091-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Valentines-Box_EN-removebg-preview_0d804869-dd64-42f6-b921-082a3539c2b5_1200x872.png?v=1795136056",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "Pok\u00e9mon TCG Mega Forces Tin",
+    "url": "https://cardmasters.co.nz/products/pokemon-tcg-mega-forces-tin",
+    "price": "$55.00",
+    "timestamp": "2026-12-10T06:51:26.086972+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Forces-Tin_1444x630.webp?v=1796885266",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
