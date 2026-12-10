@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Swinub 023/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/swinub-023-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Nymble 009/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/nymble-009-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11996,6 +11984,18 @@
     "priority": false,
     "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
     "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "PlayX - Pokemon Pre-Orders",
+    "title": "[RESTOCK] Pokemon TCG: Mega Evolution - Ascended Heroes Elite Trainer Box (Limit 2 per Customer) (Back Order)",
+    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box-limit-2-per-customer-pre-order",
+    "price": "$239.99",
+    "timestamp": "2026-12-10T02:31:22.008781+00:00",
+    "priority": true,
+    "image": "http://www.playx.co.nz/cdn/shop/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976_1.jpg?v=1768368335",
+    "limit": "Limit 2 per Customer",
     "seen_count": 0,
     "msrp_ratio": null
   }
