@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Diglett 050/165 (SV: Scarlet & Violet 151)",
-    "url": "https://cardbot.co.nz/products/diglett-050-165-sv-scarlet-violet-151",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Spearow 021/165 (SV: Scarlet & Violet 151)",
     "url": "https://cardbot.co.nz/products/spearow-021-165-sv-scarlet-violet-151",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-10T14:35:31.605820+00:00",
     "priority": false,
     "image": "https://static.wixstatic.com/media/beffc4_7022311f8cad4a2dad2d385cf557b316~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Mega Forces Tin PRE ORDER",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-forces-tin-pre-order",
+    "price": "$69.99",
+    "timestamp": "2026-12-10T14:41:36.241265+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
