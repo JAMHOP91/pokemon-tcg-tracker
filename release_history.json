@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Granbull 038/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/granbull-038-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Seviper 062/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/seviper-062-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Swinub 023/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/swinub-023-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-10T02:06:22.862999+00:00",
     "priority": false,
     "image": "https://www.jbhifi.co.nz/cdn/shop/t/297/assets/jbhifi-logo-og.png?v=176084301132049389171796341333",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "100 Pokemon Cards + Bonus",
+    "url": "https://cardmasters.co.nz/products/100-pokemon-cards-bonus-1",
+    "price": "$10.00",
+    "timestamp": "2026-12-10T02:11:44.401031+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Display (Box)",
+    "url": "https://goblingames.nz/products/perfect-order-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-10T02:11:44.401031+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
