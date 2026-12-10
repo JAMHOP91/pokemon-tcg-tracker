@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Nymble 009/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/nymble-009-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Meloetta 040/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/meloetta-040-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11996,6 +11984,18 @@
     "priority": true,
     "image": "http://www.playx.co.nz/cdn/shop/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976_1.jpg?v=1768368335",
     "limit": "Limit 2 per Customer",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Forces Tin",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-forces-tin",
+    "price": "$69.99",
+    "timestamp": "2026-12-10T04:23:26.324546+00:00",
+    "priority": false,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Forces-Tin.jpg?v=1796876460",
+    "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
   }
