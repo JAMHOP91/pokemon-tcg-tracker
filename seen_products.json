@@ -151,7 +151,6 @@
       "15460958896291",
       "9227332059299",
       "15460993990819",
-      "8850541740195",
       "8856349376675",
       "8668035317923",
       "9231224963235",
@@ -326,6 +325,8 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10393465880816",
+      "10119290454256",
       "10383916269808",
       "10399800885488",
       "10393465880816",
@@ -541,6 +542,7 @@
       "8130032828477",
       "8130001633341",
       "7915239145533",
+      "8130001633341",
       "8129992425533",
       "8129906802749",
       "8130015068221"
@@ -2363,8 +2365,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2923,6 +2925,7 @@
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
       "9577428353301",
+      "9690402259221",
       "9667703275797",
       "9530379600149",
       "9690403602709",
@@ -3122,7 +3125,7 @@
       "7139898785864",
       "7037120020552",
       "7050592714824",
-      "7037120610376"
+      "7139898785864"
     ],
     "zero_streak": 0,
     "warned": false,
