@@ -1,54 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Gliscor 050/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/gliscor-050-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Vibrava 052/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/vibrava-052-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Misdreavus 035/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/misdreavus-035-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Bronzong 072/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/bronzong-072-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Duraludon 074/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/duraludon-074-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11997,6 +11949,54 @@
     "image": "http://wpgames.co.nz/cdn/shop/files/PokemonTradingCardGame-MegaEvolutionME04-ChaosRising-BoosterBox.png?v=1779326682",
     "limit": "Maximum 1 per person",
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Pok\u00e9mon Day 2027 Collection | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/pokemon-day-2027-collection-pokemon-tcg",
+    "price": "$36.00",
+    "timestamp": "2026-12-10T12:06:04.984467+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://otakumart.co.nz/products/pokemon-tcg-valentine-s-box",
+    "price": "$36.00",
+    "timestamp": "2026-12-10T12:06:04.984467+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Mega Rayquaza ex Premium Tournament Collection | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/mega-rayquaza-ex-premium-tournament-collection-pokemon-tcg",
+    "price": "$120.00",
+    "timestamp": "2026-12-10T12:06:04.984467+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Unova Heavy Hitters Premium Collection | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/unova-heavy-hitters-premium-collection-pokemon-tcg",
+    "price": "$155.00",
+    "timestamp": "2026-12-10T12:06:04.984467+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
