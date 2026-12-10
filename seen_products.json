@@ -2133,6 +2133,14 @@
   },
   "MetaLife - Pokemon TCG": {
     "seen_ids": [
+      "10213422137640",
+      "15522820981032",
+      "15421339173160",
+      "15402635297064",
+      "10302410391848",
+      "15522499854632",
+      "10132850377000",
+      "15421342122280",
       "10365187621160",
       "15522820981032",
       "10132850377000",
@@ -3038,6 +3046,8 @@
   },
   "Big Potato Collectibles - Pokemon Sealed": {
     "seen_ids": [
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-booster-blister-pack",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-tin-sylveon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-day-espeon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
@@ -3152,8 +3162,8 @@
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
       "8231326056566",
-      "9143106863222",
-      "7965951098998"
+      "7965951098998",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3207,7 +3217,10 @@
       "15375120236914",
       "15374854095218",
       "15375120433522",
-      "15375120466290"
+      "15375120302450",
+      "15375120466290",
+      "15286962225522",
+      "15173465637234"
     ],
     "zero_streak": 0,
     "warned": false,
