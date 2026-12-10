@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Larvitar 047/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/larvitar-047-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Drowzee 096/165 (SV: Scarlet & Violet 151)",
     "url": "https://cardbot.co.nz/products/drowzee-096-165-sv-scarlet-violet-151",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Station - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Unova Heavy Hitters Premium Collection",
+    "url": "https://hobbystation.co.nz/pokemon-tcg-unova-heavy-hitters-premium-collection/",
+    "price": "$164.35",
+    "timestamp": "2026-12-10T21:41:29.123131+00:00",
+    "priority": false,
+    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30732/images/81266/Unova-Heavy-Hitters-Premium-Collection_EN__95120.1796780219.220.220.jpg?c=2",
+    "limit": "Max purchase: 2 units",
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
