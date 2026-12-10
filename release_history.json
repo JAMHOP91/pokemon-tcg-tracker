@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pyroar 016/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/pyroar-016-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Roto Stick 127/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/roto-stick-127-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$189.99",
+    "timestamp": "2026-12-10T20:50:57.909598+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonunovaheavyhitters.webp?v=1796772490",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
