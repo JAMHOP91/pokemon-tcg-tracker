@@ -21,6 +21,9 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/POKEMONDAY",
+      "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
@@ -409,8 +412,8 @@
   "Collect All Day": {
     "seen_ids": [
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
