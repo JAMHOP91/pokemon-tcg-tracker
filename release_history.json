@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sandile 064/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/sandile-064-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Granbull 038/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/granbull-038-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-10T00:06:35.116395+00:00",
     "priority": false,
     "image": "http://www.metalife.co.nz/cdn/shop/files/Pokemon-TCG-Pokemon-Day-2027-Collection-Front_EN.jpg?v=1795838857",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pokemon TCG - Mega Forces Tin",
+    "url": "https://www.jbhifi.co.nz/products/card-game-pokemon-tcg-mega-forces-tin",
+    "price": "$53",
+    "timestamp": "2026-12-10T02:06:22.862999+00:00",
+    "priority": false,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/t/297/assets/jbhifi-logo-og.png?v=176084301132049389171796341333",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
