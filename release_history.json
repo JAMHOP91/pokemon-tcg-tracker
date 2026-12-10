@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Techno Radar 130/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/techno-radar-130-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Magmar 126/165 (SV: Scarlet & Violet 151)",
     "url": "https://cardbot.co.nz/products/magmar-126-165-sv-scarlet-violet-151",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": 1.18
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign - Booster Pack",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-10T18:41:01.818852+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/Screenshot2026-12-05130036.png?v=1796428864",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 1.15
   }
 ]
