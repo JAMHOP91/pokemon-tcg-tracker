@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Archaludon 075/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/archaludon-075-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260216_large_ffc03313-2191-4cac-970d-e8017a40301a.jpg?v=1794372353",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Blowtorch 086/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/blowtorch-086-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: Delta Reign Booster Blister Pack",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-booster-blister-pack",
+    "price": "$15.00",
+    "timestamp": "2026-12-10T09:11:01.362774+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/beffc4_3e0d0ce12694413397708ed9a503c7d3~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
