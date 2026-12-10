@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Linoone 082/094 (ME02: Phantasmal Flames)",
-    "url": "https://cardbot.co.nz/products/linoone-082-094-me02-phantasmal-flames",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Piloswine 024/094 (ME02: Phantasmal Flames)",
     "url": "https://cardbot.co.nz/products/piloswine-024-094-me02-phantasmal-flames",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-10T06:10:53.682612+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 1.18
   }
 ]
