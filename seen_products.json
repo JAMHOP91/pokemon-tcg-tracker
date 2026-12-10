@@ -2,9 +2,9 @@
   "JB Hi-Fi NZ": {
     "seen_ids": [
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+      "https://www.jbhifi.co.nz/products/card-game-pokemon-tcg-mega-forces-tin",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-      "https://www.jbhifi.co.nz/products/card-game-pokemon-tcg-mega-forces-tin"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2318,6 +2318,7 @@
       "8970824843462",
       "9113204097222",
       "9247019663558",
+      "9113204097222",
       "9210561986758",
       "8909649739974",
       "9210544128198"
@@ -2502,7 +2503,7 @@
     "seen_ids": [
       "9041950081047",
       "8888685723671",
-      "9141361606679"
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2900,6 +2901,9 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
+      "9381118279934",
+      "9190592971006",
+      "9173828796670",
       "9269784477950",
       "9173828796670",
       "9190592971006",
