@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Helioptile 154/191 (SV08: Surging Sparks)",
-    "url": "https://cardbot.co.nz/products/helioptile-154-191-sv08-surging-sparks",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Bronzor 126/191 (SV08: Surging Sparks)",
-    "url": "https://cardbot.co.nz/products/bronzor-126-191-sv08-surging-sparks",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Diglett 050/165 (SV: Scarlet & Violet 151)",
     "url": "https://cardbot.co.nz/products/diglett-050-165-sv-scarlet-violet-151",
     "price": "$1.00",
@@ -11996,6 +11972,30 @@
     "priority": true,
     "image": "https://www.jbhifi.co.nz/cdn/shop/files/488386-Product-0-I-639307268405364604.jpg?crop=center&amp;height=630&amp;v=1795130408&amp;width=1200",
     "limit": "Limit 1 per order",
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
+    "price": "$10.99",
+    "timestamp": "2026-12-10T14:31:19.711213+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Blister Booster Pack",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
+    "price": "$15.00",
+    "timestamp": "2026-12-10T14:31:19.711213+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/beffc4_7022311f8cad4a2dad2d385cf557b316~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
   }
