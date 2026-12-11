@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Regigigas 086/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/regigigas-086-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Shaymin 087/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/shaymin-087-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": 1.05
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection",
+    "url": "https://www.coolshit.co.nz/product/POKEMONDAY",
+    "price": "NZ$110.00",
+    "timestamp": "2026-12-11T06:21:48.656104+00:00",
+    "priority": false,
+    "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
   }
 ]
