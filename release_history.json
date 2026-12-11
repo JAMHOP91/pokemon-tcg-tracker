@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Noibat 090/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/noibat-090-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Exeggcute 102/165 (SV: Scarlet & Violet 151)",
     "url": "https://cardbot.co.nz/products/exeggcute-102-165-sv-scarlet-violet-151",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-11T09:40:59.851308+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
+    "limit": "Maximum 6 per person",
+    "seen_count": 6,
+    "msrp_ratio": 1.05
   }
 ]
