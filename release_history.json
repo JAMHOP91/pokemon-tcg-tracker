@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Ogre's Mask 118/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/ogres-mask-118-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Magnemite 081/165 (SV: Scarlet & Violet 151)",
-    "url": "https://cardbot.co.nz/products/magnemite-081-165-sv-scarlet-violet-151",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Haban Berry 111/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/haban-berry-111-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Hippopotas 052/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/hippopotas-052-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11961,42 @@
     "image": "https://static.wixstatic.com/media/6f86e7_db18883a619b4f10a94a487ef58863c4~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME03 Perfect Order Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
+    "price": "$300.00",
+    "timestamp": "2026-12-11T17:16:24.074420+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Evolution Delta Reign Elite Trainer Box",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+    "price": "$150.00",
+    "timestamp": "2026-12-11T17:16:24.074420+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.webp?v=1794007419",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": 1.41
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Ceruledge (Pokemon Day 2024) (Cosmos Holo) (040/091) - Miscellaneous Cards & Products",
+    "url": "https://redlinetrading.co.nz/products/ceruledge-pokemon-day-2024-cosmos-holo-040-091-miscellaneous-cards-products",
+    "price": "$8.00",
+    "timestamp": "2026-12-11T17:16:24.074420+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/img20261129_10115697.jpg?v=1795905554",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
