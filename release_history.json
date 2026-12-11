@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Seaking 021/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/seaking-021-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Earthen Vessel 106/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/earthen-vessel-106-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2013 Delta Reign Sleeved Booster Pack Art Set (4 Packs)",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-booster-pack-art-set-4-packs",
+    "price": "$45.00",
+    "timestamp": "2026-12-11T00:41:52.940363+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/UntitledDesign_46.png?v=1796949307",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": 4.71
   }
 ]
