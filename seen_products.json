@@ -495,9 +495,9 @@
       "https://hobbymaster.co.nz/products/product/45463",
       "https://hobbymaster.co.nz/products/product/48238"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-11T04:02:03.538144+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2290,8 +2290,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2942,7 +2942,10 @@
       "9690402259221",
       "9667703275797",
       "9678183792917",
-      "9577428353301"
+      "9530379600149",
+      "9577428353301",
+      "9690403602709",
+      "9678182744341"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3205,7 +3208,7 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
-      "15375120466290",
+      "15375120236914",
       "15375120433522",
       "15286962356594",
       "15375120302450",
