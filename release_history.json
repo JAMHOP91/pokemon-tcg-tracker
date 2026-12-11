@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Area Zero Underdepths 094/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/area-zero-underdepths-094-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Black Belt's Training 098/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/black-belts-training-098-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/B1eiU0WNk6K3nAZ0Ogobw_1200x2005.jpg?v=1787205290",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Mega Forces Tin PRE ORDER",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-forces-tin-pre-order",
+    "price": "$69.99",
+    "timestamp": "2026-12-11T09:01:32.121185+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
