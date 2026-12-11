@@ -330,7 +330,10 @@
       "10070962241776",
       "10218488725744",
       "10383916269808",
-      "10399800885488"
+      "10393464865008",
+      "10218488725744",
+      "10119290454256",
+      "10070962241776"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -495,9 +498,9 @@
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/46974"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-11T05:46:35.545806+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2387,8 +2390,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2502,8 +2505,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2936,6 +2939,8 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9577428353301",
+      "9690403602709",
       "9667703275797",
       "9678182744341",
       "9690403602709",
