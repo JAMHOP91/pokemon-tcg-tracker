@@ -444,9 +444,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8584002666692",
+      "8693048377540",
       "8479841648836",
-      "8693048377540"
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -495,9 +495,9 @@
       "https://hobbymaster.co.nz/products/product/48238",
       "https://hobbymaster.co.nz/products/product/47232"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-11T10:16:43.308444+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2217,8 +2217,6 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
-      "15533436666019",
-      "15533442891939",
       "15533410287779",
       "15533419954339",
       "15533458948259"
