@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Shaymin 087/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/shaymin-087-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Area Zero Underdepths 094/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/area-zero-underdepths-094-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "GOTHITELLE WHT TECH STICKER COLLECTION - PSA 10",
+    "url": "https://cardmasters.co.nz/products/gothitelle-wht-tech-sticker-collection-psa-10",
+    "price": "$80.00",
+    "timestamp": "2026-12-11T08:41:00.260914+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/B1eiU0WNk6K3nAZ0Ogobw_1200x2005.jpg?v=1787205290",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
