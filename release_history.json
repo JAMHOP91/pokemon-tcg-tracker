@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Seel 086/165 (SV: Scarlet & Violet 151)",
-    "url": "https://cardbot.co.nz/products/seel-086-165-sv-scarlet-violet-151",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Friends in Paldea 109/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/friends-in-paldea-109-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-11T03:31:17.766702+00:00",
     "priority": false,
     "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - White Flare Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-white-flare-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-11T05:05:40.262529+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
