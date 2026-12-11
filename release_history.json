@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Black Belt's Training 096/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/black-belts-training-096-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Exeggutor 002/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/exeggutor-002-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Ciphermaniac's Codebreaking 104/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/ciphermaniacs-codebreaking-104-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME03 Perfect Order Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
+    "price": "$300.00",
+    "timestamp": "2026-12-11T10:48:26.901839+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Delta Reign Booster Pack",
+    "url": "https://goblingames.nz/products/delta-reign-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-11T10:48:26.901839+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/712099.jpg?v=1790976400",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": 1.26
   }
 ]
