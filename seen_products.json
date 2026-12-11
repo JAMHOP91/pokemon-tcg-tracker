@@ -543,7 +543,12 @@
       "8129992425533",
       "8118257647677",
       "8118255878205",
-      "8130001633341"
+      "8129992425533",
+      "8129906802749",
+      "8118256566333",
+      "8130001633341",
+      "8130032828477",
+      "8130015068221"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2503,8 +2508,8 @@
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
       "9141361606679",
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2667,7 +2672,6 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "8063603605588",
       "7853389774932",
       "10280790261844",
       "10280809857108",
@@ -3049,6 +3053,9 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-scarlet-violet-surging-sparks-booster-pack",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box",
       "https://www.bigpotato.co.nz/product-page/copy-of-pok\u00e9mon-tcg-mega-evolutions-pitch-black-elite-trainer-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-booster-pack",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-scarlet-violet-surging-sparks-booster-pack",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-sealed-booster-box-36",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-booster-blister-pack",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-sylveon-ex-box",
@@ -3136,7 +3143,6 @@
     "seen_ids": [
       "7050593370184",
       "7037120610376",
-      "7139898785864",
       "7037120020552",
       "7050592714824"
     ],
@@ -3159,9 +3165,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "7965951098998",
       "8231326056566",
-      "9143106863222",
-      "7965951098998"
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
