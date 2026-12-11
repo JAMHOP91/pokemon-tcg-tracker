@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Earthen Vessel 106/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/earthen-vessel-106-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Scream Tail 042/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/scream-tail-042-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": 4.71
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Kpop Demon Hunters Series 2 Classic Edition Gold Booster Pack",
+    "url": "https://toytime.co.nz/products/kpop-demon-hunters-series-2-classic-edition-gold-booster-pack",
+    "price": "$5.50",
+    "timestamp": "2026-12-11T01:01:29.866362+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/kkpop.png?v=1796950676",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
