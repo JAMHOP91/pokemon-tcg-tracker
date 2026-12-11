@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Scream Tail 042/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/scream-tail-042-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Cottonee 007/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/cottonee-007-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-11T01:05:30.915488+00:00",
     "priority": false,
     "image": "http://toytime.co.nz/cdn/shop/files/kkpop.png?v=1796950676",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "afterpay instore",
+    "url": "https://toytime.co.nz/products/afterpay-instore",
+    "price": "$120.00",
+    "timestamp": "2026-12-11T02:41:30.746465+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/logo_transparent_aa1500fd-9f68-4014-a035-576cd56a9efe.png?v=1630447660",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
