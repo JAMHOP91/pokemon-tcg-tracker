@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Kieran 113/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/kieran-113-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Ogre's Mask 118/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/ogres-mask-118-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Binder-Collection_EN.jpg?v=1795815771",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
+    "price": "$379.00",
+    "timestamp": "2026-12-11T16:10:58.208928+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/6f86e7_db18883a619b4f10a94a487ef58863c4~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
