@@ -446,6 +446,7 @@
     "seen_ids": [
       "8693048377540",
       "8584002666692",
+      "8693048377540",
       "8479841648836"
     ],
     "zero_streak": 0,
@@ -495,7 +496,7 @@
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/48238"
     ],
-    "zero_streak": 0,
+    "zero_streak": 3,
     "warned": false,
     "first_failure_at": null,
     "prices": {
@@ -3136,6 +3137,7 @@
     "seen_ids": [
       "7050592714824",
       "7050593370184",
+      "7050592714824",
       "7037120610376",
       "7037120020552",
       "7139898785864"
