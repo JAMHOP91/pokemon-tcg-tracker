@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Ciphermaniac's Codebreaking 104/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/ciphermaniacs-codebreaking-104-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Tangela 114/165 (SV: Scarlet & Violet 151)",
-    "url": "https://cardbot.co.nz/products/tangela-114-165-sv-scarlet-violet-151",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Slowking 019/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/slowking-019-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": 1.26
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Poster Collection *PICKUP ONLY*",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-poster-collection-pickup-only",
+    "price": "$49.99",
+    "timestamp": "2026-12-11T11:01:32.628061+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Poster-Collection_EN.jpg?v=1795816086",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Razor Leaf - Pokemon TCG",
+    "title": "Pokemon TCG - Delta Reign Booster Box",
+    "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-11T11:01:32.628061+00:00",
+    "priority": false,
+    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG_4487.jpg?v=1795213597",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": 1.05
   }
 ]
