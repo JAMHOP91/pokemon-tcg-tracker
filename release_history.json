@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Larry's Skill 115/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/larrys-skill-115-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Great Tusk 055/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/great-tusk-055-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Suicune 024/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/suicune-024-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "[PRE-ORDER] Pokemon TCG - Mega Evolution 7 Flowing Fists Three Booster Blister",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-7-flowing-fists-three-booster-blister",
+    "price": "$36.80",
+    "timestamp": "2026-12-11T19:41:34.662428+00:00",
+    "priority": true,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_E2_80_94Flowing-Fists-Three-Booster-Blister_EN.jpg?v=1795838850",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Razor Leaf - Pokemon TCG",
+    "title": "Pokemon TCG - Delta Reign Booster Box",
+    "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-11T19:41:34.662428+00:00",
+    "priority": false,
+    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG_4487.jpg?v=1795213597",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": 1.04
   }
 ]
