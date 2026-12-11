@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Hippopotas 052/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/hippopotas-052-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Festival Grounds 108/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/festival-grounds-108-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Riolu 050/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/riolu-050-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Larry's Skill 115/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/larrys-skill-115-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11995,6 +11959,42 @@
     "timestamp": "2026-12-11T17:16:24.074420+00:00",
     "priority": false,
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/img20261129_10115697.jpg?v=1795905554",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "100 Pokemon Cards + Bonus",
+    "url": "https://cardmasters.co.nz/products/100-pokemon-cards-bonus-copy",
+    "price": "$10.00",
+    "timestamp": "2026-12-11T18:46:23.963650+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "SINISTCHA ex SPECIAL ILLUSTRATION  - PSA 10",
+    "url": "https://cardmasters.co.nz/products/sinistcha-ex-special-illustration-psa-10",
+    "price": "$250.00",
+    "timestamp": "2026-12-11T18:46:23.963650+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/mcCxfMJKFkendxJyCmArCw_1200x1996.jpg?v=1787625754",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "UMBREON GX  - PSA 10",
+    "url": "https://cardmasters.co.nz/products/umbreon-gx-psa-10",
+    "price": "$1250.00",
+    "timestamp": "2026-12-11T18:46:23.963650+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/jRu988owoUSgu55vLsce2A_4de7d673-71c0-4be4-8ee4-d90c42f5c5ed_1200x2021.jpg?v=1792811920",
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
