@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Rescue Board 126/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/rescue-board-126-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Kieran 113/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/kieran-113-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Binder Collection *PICKUP ONLY*",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-binder-collection",
+    "price": "$114.99",
+    "timestamp": "2026-12-11T14:42:18.381285+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Binder-Collection_EN.jpg?v=1795815771",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
