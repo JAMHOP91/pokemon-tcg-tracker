@@ -1,54 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Buneary 083/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/buneary-083-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Goldeen 020/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/goldeen-020-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Caterpie 010/165 (SV: Scarlet & Violet 151)",
-    "url": "https://cardbot.co.nz/products/caterpie-010-165-sv-scarlet-violet-151",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Binding Mochi 095/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/binding-mochi-095-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sneasel 061/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/sneasel-061-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11949,54 @@
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou.jpg?v=1795916239",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Kayou My Little Pony Trading Card Game: Hearth's Warming Eve Foil Booster Pack",
+    "url": "https://toytime.co.nz/products/kayou-my-little-pony-trading-card-game-hearths-warming-eve-foil-booster-pack",
+    "price": "$8.00",
+    "timestamp": "2026-12-11T00:05:59.042006+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/mlp.png?v=1796946880",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "My Little Pony Friendship Eternal Fun Moments Collector Cards Series 4 - Assorted",
+    "url": "https://toytime.co.nz/products/my-little-pony-friendship-eternal-fun-moments-collector-cards-series-4-assorted",
+    "price": "$5.50",
+    "timestamp": "2026-12-11T00:05:59.042006+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/mlp3.png?v=1796947320",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Lugia 149/147 (ME: 30th Celebration Classic Collection)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/lugia-149-147-me-30th-celebration-classic-collection-holofoil",
+    "price": "$333.00",
+    "timestamp": "2026-12-11T00:05:59.042006+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1788188915120_large_3a81b451-2a8a-4faa-bddc-cf3d1c82a767.jpg?v=1794557156",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Genesect EX Team Plasma 11/101 (ME: 30th Celebration Classic Collection)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/genesect-ex-team-plasma-11-101-me-30th-celebration-classic-collection-holofoil",
+    "price": "$13.00",
+    "timestamp": "2026-12-11T00:05:59.042006+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1789062174780_large_b446e656-5968-410c-a1d3-74ee811a9e2a.jpg?v=1794557155",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
