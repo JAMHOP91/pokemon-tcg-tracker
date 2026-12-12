@@ -1,17 +1,5 @@
 [
   {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
-    "price": "$15.99",
-    "timestamp": "2026-11-11T22:16:00.744041+00:00",
-    "priority": true,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/AscendedHeroes_BoosterPack_8ed9bca8-9882-4d72-86b6-3119b3c6604a.webp?v=1794434962",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Kidzstuffonline - Pokemon TCG",
     "title": "Pok\u00e9mon TCG Delta Reign booster x1",
     "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 7,
     "msrp_ratio": 1.04
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Poster Collection *PICKUP ONLY*",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-poster-collection-pickup-only",
+    "price": "$49.99",
+    "timestamp": "2026-12-12T22:10:59.111596+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Poster-Collection_EN.jpg?v=1795816086",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
   }
 ]
