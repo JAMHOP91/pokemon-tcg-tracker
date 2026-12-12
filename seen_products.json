@@ -62,7 +62,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "8713055273109": 29.88,
       "8745246556309": 33.88,
@@ -159,7 +159,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "7409030103203": 10.0,
       "8668035317923": 10.0,
@@ -334,7 +334,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "10176981205232": 30.19,
       "10076303622384": 235.99,
@@ -370,7 +370,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "8540499149039": 21.99,
       "9328351772911": 359.99,
@@ -450,7 +450,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "8542844682436": 360.0,
       "8479841648836": 360.0,
@@ -547,7 +547,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "7964217802813": 115.0,
       "7964215935037": 30.0,
@@ -677,7 +677,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "9619080151279": 249.99,
       "9619080216815": 144.99,
@@ -697,7 +697,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "10276187308116": 150.0,
       "10288263495764": 35.0
@@ -737,7 +737,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {},
     "availability": {
       "15423821611241": {
@@ -1001,7 +1001,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "8320457048264": 359.99,
       "8319521259720": 44.99,
@@ -2149,7 +2149,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "10302497227048": 148.0,
       "10132850377000": 10.8,
@@ -2190,7 +2190,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "8631859577028": 60.0,
       "8631863279812": 60.0,
@@ -2221,13 +2221,14 @@
     "seen_ids": [
       "15533458948259",
       "15533442891939",
+      "15533458948259",
       "15533419954339",
       "15533410287779",
       "15533436666019"
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "9215569133731": 32.0,
       "9228422611107": 130.0,
@@ -2297,7 +2298,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "7506199085102": 64.99,
       "7651030859822": 74.99
@@ -2324,7 +2325,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "8931072311494": 9.99,
       "8970824843462": 11.0,
@@ -2357,7 +2358,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "9814982197488": 36.99
     },
@@ -2376,7 +2377,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T02:50:58.204672+00:00",
+    "first_failure_at": null,
     "prices": {
       "9096634695930": 329.99,
       "9294396063994": 119.99,
