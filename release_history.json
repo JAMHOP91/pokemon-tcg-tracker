@@ -1,53 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG 30th Celebration Knock Out Collection",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-30th-celebration-knock-out-collection",
-    "price": "$40.00",
-    "timestamp": "2026-11-11T06:16:00.419438+00:00",
-    "priority": true,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/704152_in_1000x1000_322a8fa7-e776-44b5-93ec-79dd091fee58.jpg?v=1788351732",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Duraludon 069/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/duraludon-069-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:16:00.419438+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/036fad2d-571a-486c-8fb1-4f3d888b967a_20250116_large_8b14c030-1306-4f7d-8cc4-f87c76e7a442.jpg?v=1794371879",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Briar 100/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/briar-100-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:16:00.419438+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260205_large_0017dac3-0d3d-4248-90a4-d64a499f0383.jpg?v=1794371879",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Professor's Research 124/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/professors-research-124-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:16:00.419438+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/7dfa4603-e77c-4a1e-8737-e93c7c07b61b_20250116_large_088d7bec-e8f4-41d3-b336-d5dfda74513a.jpg?v=1794371879",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Sealed Pok\u00e9mon TCG: Poke Ball Tin D21 2021 Cosmic Eclipse Vivid Voltage Rebel",
     "url": "https://www.bigpotato.co.nz/product-page/sealed-pok\u00e9mon-tcg-poke-ball-tin-d21-2021-cosmic-eclipse-vivid-voltage-rebel",
@@ -11997,6 +11949,54 @@
     "image": "http://sealedandslabbed.co.nz/cdn/shop/files/MegaForcesTin-Dragonitewebp.webp?v=1796808089",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "SINISTCHA ex SPECIAL ILLUSTRATION  - PSA 10",
+    "url": "https://cardmasters.co.nz/products/sinistcha-ex-special-illustration-psa-10",
+    "price": "$250.00",
+    "timestamp": "2026-12-12T10:11:04.270022+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/mcCxfMJKFkendxJyCmArCw_1200x1996.jpg?v=1787625754",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Pitch Black Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-12T10:11:04.270022+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$65.00",
+    "timestamp": "2026-12-12T10:11:04.270022+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration ex Tin (Sylveon ex)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-tin-sylveon-ex",
+    "price": "$125.00",
+    "timestamp": "2026-12-12T10:11:04.270022+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/718674_in_1000x1000_8f860779-a020-43ec-a349-2865e8b4a59a.jpg?v=1793996587",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
