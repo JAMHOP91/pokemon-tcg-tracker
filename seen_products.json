@@ -406,9 +406,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -445,8 +445,8 @@
   "TCG Collector NZ": {
     "seen_ids": [
       "8693048377540",
-      "8479841648836",
-      "8584002666692"
+      "8584002666692",
+      "8479841648836"
     ],
     "zero_streak": 27,
     "warned": true,
@@ -2311,6 +2311,7 @@
     "seen_ids": [
       "9266858164422",
       "9247019663558",
+      "9266891882694",
       "8909649739974",
       "9210561986758",
       "9210544128198",
@@ -2944,7 +2945,9 @@
       "9678183792917",
       "9577428353301",
       "9678182744341",
-      "9690403602709"
+      "9690402259221",
+      "9530379600149",
+      "9678183792917"
     ],
     "zero_streak": 13,
     "warned": false,
