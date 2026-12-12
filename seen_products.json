@@ -146,6 +146,8 @@
       "15460993990819",
       "7545847873699",
       "9032850505891",
+      "15460958896291",
+      "9231080751267",
       "9227332059299",
       "8668035317923",
       "8856349376675",
@@ -324,6 +326,8 @@
     "seen_ids": [
       "10399800885488",
       "10070962241776",
+      "10119290454256",
+      "10399800885488",
       "10393465880816",
       "10383916269808",
       "10218488725744",
@@ -2290,8 +2294,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2431,8 +2435,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2502,9 +2506,9 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9141361606679",
       "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9141361606679"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2907,6 +2911,7 @@
       "9190592971006",
       "9233072521470",
       "9381118279934",
+      "9190592971006",
       "9173828796670",
       "9233032642814"
     ],
@@ -2938,6 +2943,7 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9667703275797",
       "9690402259221",
       "9690403602709",
       "9667703275797",
@@ -3138,6 +3144,7 @@
     "seen_ids": [
       "7037120020552",
       "7050592714824",
+      "7050593370184",
       "7139898785864",
       "7050593370184",
       "7037120610376"
