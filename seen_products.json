@@ -53,6 +53,9 @@
       "7439107129493",
       "7330101624981",
       "7439084388501",
+      "7330099691669",
+      "7330088353941",
+      "7439107129493",
       "7330100445333",
       "7439125512341",
       "7330101002389",
@@ -322,7 +325,7 @@
   "Cardtopia NZ": {
     "seen_ids": [
       "10383916269808",
-      "10119290454256",
+      "10399800885488",
       "10218488725744",
       "10393464865008",
       "10393465880816",
@@ -363,7 +366,9 @@
       "9811361923311",
       "9328351772911",
       "9640491909359",
-      "9811362414831"
+      "9811362414831",
+      "9811362316527",
+      "9328351772911"
     ],
     "zero_streak": 13,
     "warned": false,
@@ -2385,8 +2390,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2429,8 +2434,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
     ],
     "zero_streak": 0,
     "warned": false,
