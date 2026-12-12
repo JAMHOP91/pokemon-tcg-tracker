@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Masters NZ",
-    "title": "Astral Radiance Booster Box",
-    "url": "https://cardmasters.co.nz/products/pre-order-astral-radiance-booster-box",
-    "price": "$800.00",
-    "timestamp": "2026-11-11T12:46:03.095865+00:00",
-    "priority": false,
-    "image": "https://cardmasters.co.nz/cdn/shop/products/astral-radiance-booster-box-555913_1200x1200.jpg?v=1703484049",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: Delta Reign Elite Trainer Box",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 8,
     "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon  - Delta Reign Single Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-live-stream-delta-reign-single-sleeved-booster-pack",
+    "price": "$10.20",
+    "timestamp": "2026-12-12T19:10:52.964568+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/1600_1.jpg?v=1794297147",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": 1.07
   }
 ]
