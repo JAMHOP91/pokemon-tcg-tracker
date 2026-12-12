@@ -1,29 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG ME06 Delta Reign ETB",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
-    "price": "$140.00",
-    "timestamp": "2026-11-11T10:16:03.439422+00:00",
-    "priority": false,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
-    "limit": null,
-    "seen_count": 5,
-    "msrp_ratio": 1.37
-  },
-  {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG 30th Celebration ETB",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
-    "price": "$220.00",
-    "timestamp": "2026-11-11T10:31:30.657994+00:00",
-    "priority": true,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/30th-celebration-elite-trainer-box-169-en.png?v=1787042029",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": 2.15
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: Delta Reign Elite Trainer Box",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
@@ -11997,6 +11973,30 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$189.99",
+    "timestamp": "2026-12-12T18:11:19.471792+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonunovaheavyhitters.webp?v=1796772490",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Pitch Black Booster Pack",
+    "url": "https://goblingames.nz/products/pitch-black-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-12T18:11:19.471792+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
