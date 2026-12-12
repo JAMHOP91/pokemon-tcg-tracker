@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Professor Sada's Vitality 120/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/professor-sadas-vitality-120-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG 30th Celebration Knock Out Collection",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-30th-celebration-knock-out-collection",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pok\u00e9mon: Mega Evolution: Mega Forces Tin: Mega Dragonite ex (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-mega-forces-tin-mega-dragonite-ex-english",
+    "price": "$55.99",
+    "timestamp": "2026-12-12T07:01:43.623014+00:00",
+    "priority": true,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/MegaForcesTin-Dragonitewebp.webp?v=1796808089",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
