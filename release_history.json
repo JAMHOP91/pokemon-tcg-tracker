@@ -1,17 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: Delta Reign Elite Trainer Box",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
-    "price": "$249.00",
-    "timestamp": "2026-11-11T11:01:37.734793+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_3e277c4d38114c10bf685001526145c6.svg/v1/fit/w_2500,h_1330,al_c/beffc4_3e277c4d38114c10bf685001526145c6.svg",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 2.44
-  },
-  {
     "site": "Card Masters NZ",
     "title": "Astral Radiance Booster Box",
     "url": "https://cardmasters.co.nz/products/pre-order-astral-radiance-booster-box",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME03 Perfect Order Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
+    "price": "$300.00",
+    "timestamp": "2026-12-12T18:40:59.817164+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
