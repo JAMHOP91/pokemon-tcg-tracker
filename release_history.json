@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Hawlucha 089/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/hawlucha-089-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Professor's Research 123/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/professors-research-123-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Professor Sada's Vitality 120/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/professor-sadas-vitality-120-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-12T03:21:02.642423+00:00",
     "priority": false,
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Evolution_Ascended_Heroes_Booster_Bundle.jpg?v=1766019915",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Moonlight Tin (Single, Assorted)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-moonlight-tin-single-assorted",
+    "price": "$49.99",
+    "timestamp": "2026-12-12T05:21:01.513164+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Moonlit-Tin-Mega-Clefable_EN_grande.jpg?v=1776291366",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Pack",
+    "url": "https://goblingames.nz/products/perfect-order-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-12T05:21:01.513164+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
