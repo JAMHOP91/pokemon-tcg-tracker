@@ -2290,8 +2290,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3124,9 +3124,9 @@
     "seen_ids": [
       "https://www.gameslab.co.nz/products/pokemon-mega-zygarde-ex-premium-collection"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-12T13:37:17.603797+00:00",
     "prices": {},
     "availability": {},
     "last_seen": {
