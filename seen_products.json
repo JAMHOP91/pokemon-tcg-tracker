@@ -3,6 +3,7 @@
     "seen_ids": [
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
     ],
     "zero_streak": 0,
@@ -547,7 +548,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "7964217802813": 115.0,
       "7964215935037": 30.0,
@@ -677,7 +678,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "9619080151279": 249.99,
       "9619080216815": 144.99,
@@ -697,7 +698,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "10276187308116": 150.0,
       "10288263495764": 35.0
@@ -737,7 +738,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {},
     "availability": {
       "15423821611241": {
@@ -1001,7 +1002,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "8320457048264": 359.99,
       "8319521259720": 44.99,
@@ -2149,7 +2150,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "10302497227048": 148.0,
       "10132850377000": 10.8,
@@ -2190,7 +2191,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "8631859577028": 60.0,
       "8631863279812": 60.0,
@@ -2227,7 +2228,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "9215569133731": 32.0,
       "9228422611107": 130.0,
@@ -2297,7 +2298,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "7506199085102": 64.99,
       "7651030859822": 74.99
@@ -2324,7 +2325,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "8931072311494": 9.99,
       "8970824843462": 11.0,
@@ -2357,7 +2358,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "9814982197488": 36.99
     },
@@ -2376,7 +2377,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "9096634695930": 329.99,
       "9294396063994": 119.99,
@@ -2465,7 +2466,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "9285795938453": 139.99,
       "9268784496789": 99.99,
@@ -2510,7 +2511,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "8888685723671": 10.99,
       "8847851880471": 29.99,
@@ -2560,7 +2561,7 @@
     "seen_ids": [],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {},
     "availability": {},
     "last_seen": {},
@@ -2577,6 +2578,18 @@
   },
   "Animal Kingdoms - Pokemon TCG": {
     "seen_ids": [
+      "15471048098099",
+      "10171578286320",
+      "10112179831024",
+      "15471458222387",
+      "9982539989232",
+      "15471514386739",
+      "10171560952048",
+      "15471516385587",
+      "10171547386096",
+      "15471511273779",
+      "10112186188016",
+      "15471093776691",
       "15472579871027",
       "10171560952048",
       "10112186188016",
@@ -2599,7 +2612,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "10111551209712": 398.0,
       "10111548522736": 32.9,
@@ -2678,7 +2691,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "10214103613524": 110.0,
       "10214066389076": 25.0,
@@ -2796,7 +2809,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "9554478235904": 147.0,
       "9493316403456": 62.0,
@@ -2914,7 +2927,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "9173828796670": 9.99,
       "9233032642814": 9.99,
@@ -2950,7 +2963,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "9577428353301": 9.95,
       "9577428123925": 359.99,
@@ -2997,7 +3010,7 @@
     ],
     "zero_streak": 6,
     "warned": false,
-    "first_failure_at": "2026-12-12T04:35:20.487076+00:00",
+    "first_failure_at": null,
     "prices": {
       "8069213454454": 9.99,
       "8026253328502": 159.99,
