@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Glass Trumpet 110/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/glass-trumpet-110-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pupitar 048/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/pupitar-048-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://static.wixstatic.com/media/6f86e7_e1f3033eeb7145a49fff5f36017d87ef~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - White Flare Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-white-flare-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-12T01:46:41.245240+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
