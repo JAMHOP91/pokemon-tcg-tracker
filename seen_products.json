@@ -406,9 +406,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -495,9 +495,9 @@
       "https://hobbymaster.co.nz/products/product/47438",
       "https://hobbymaster.co.nz/products/product/47223"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -536,6 +536,8 @@
   },
   "Otakumart - Pre-Orders": {
     "seen_ids": [
+      "8130015068221",
+      "8130001633341",
       "8129906802749",
       "8130015068221",
       "8118255878205",
@@ -2431,8 +2433,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2463,7 +2465,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "9285795938453": 139.99,
       "9268784496789": 99.99,
@@ -2508,7 +2510,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "8888685723671": 10.99,
       "8847851880471": 29.99,
@@ -2558,7 +2560,7 @@
     "seen_ids": [],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {},
     "availability": {},
     "last_seen": {},
@@ -2597,7 +2599,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "10111551209712": 398.0,
       "10111548522736": 32.9,
@@ -2676,7 +2678,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "10214103613524": 110.0,
       "10214066389076": 25.0,
@@ -2794,7 +2796,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "9554478235904": 147.0,
       "9493316403456": 62.0,
@@ -2912,7 +2914,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "9173828796670": 9.99,
       "9233032642814": 9.99,
@@ -2948,7 +2950,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "9577428353301": 9.95,
       "9577428123925": 359.99,
@@ -2995,7 +2997,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "8069213454454": 9.99,
       "8026253328502": 159.99,
@@ -3138,11 +3140,14 @@
       "7139898785864",
       "7037120610376",
       "7050593370184",
-      "7037120020552"
+      "7037120610376",
+      "7037120020552",
+      "7050592714824",
+      "7139898785864"
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "7037120020552": 12.0,
       "7037120610376": 360.0
@@ -3166,7 +3171,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "7716056825974": 420.0,
       "7650220736630": 280.0,
@@ -3209,6 +3214,11 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
+      "15375120466290",
+      "15286962356594",
+      "15375120269682",
+      "15374854095218",
+      "15375120302450",
       "15375120236914",
       "15375120466290",
       "15375120269682",
@@ -3221,7 +3231,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T00:01:33.876683+00:00",
+    "first_failure_at": "2026-12-12T00:05:53.922171+00:00",
     "prices": {
       "15173456462194": 45.0,
       "15173438570866": 75.0,
