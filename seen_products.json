@@ -999,7 +999,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T13:31:39.602192+00:00",
+    "first_failure_at": null,
     "prices": {
       "8320457048264": 359.99,
       "8319521259720": 44.99,
@@ -2147,7 +2147,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T13:31:39.602192+00:00",
+    "first_failure_at": null,
     "prices": {
       "10302497227048": 148.0,
       "10132850377000": 10.8,
@@ -2188,7 +2188,7 @@
     "seen_ids": [],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T13:31:39.602192+00:00",
+    "first_failure_at": null,
     "prices": {
       "8631859577028": 60.0,
       "8631863279812": 60.0,
@@ -2217,6 +2217,7 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533419954339",
       "15533458948259",
       "15533419954339",
       "15533436666019",
@@ -2225,7 +2226,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T13:31:39.602192+00:00",
+    "first_failure_at": null,
     "prices": {
       "9215569133731": 32.0,
       "9228422611107": 130.0,
@@ -2295,7 +2296,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T13:31:39.602192+00:00",
+    "first_failure_at": null,
     "prices": {
       "7506199085102": 64.99,
       "7651030859822": 74.99
@@ -2322,7 +2323,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T13:31:39.602192+00:00",
+    "first_failure_at": null,
     "prices": {
       "8931072311494": 9.99,
       "8970824843462": 11.0,
@@ -2355,7 +2356,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T13:31:39.602192+00:00",
+    "first_failure_at": null,
     "prices": {
       "9814982197488": 36.99
     },
@@ -2374,7 +2375,7 @@
     "seen_ids": [],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-12T13:31:39.602192+00:00",
+    "first_failure_at": null,
     "prices": {
       "9096634695930": 329.99,
       "9294396063994": 119.99,
@@ -2387,8 +2388,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2733,6 +2734,25 @@
       "10418916098304",
       "10333788438784",
       "10449577083136",
+      "10418917769472",
+      "10418916032768",
+      "10449576788224",
+      "10418917933312",
+      "10418917802240",
+      "10418914918656",
+      "10418914984192",
+      "10418914656512",
+      "10455520313600",
+      "10418914754816",
+      "10418916589824",
+      "10449577279744",
+      "10310731563264",
+      "10310731432192",
+      "10455506780416",
+      "10418918162688",
+      "10418917081344",
+      "10418914689280",
+      "10418915836160",
       "10449577181440",
       "10418917376256",
       "10449576919296",
