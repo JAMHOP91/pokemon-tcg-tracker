@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dusclops 036/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/dusclops-036-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Heatran 068/131 (SV: Prismatic Evolutions)",
-    "url": "https://cardbot.co.nz/products/heatran-068-131-sv-prismatic-evolutions",
-    "price": "$1.00",
-    "timestamp": "2026-11-11T06:01:37.169108+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Hawlucha 089/131 (SV: Prismatic Evolutions)",
     "url": "https://cardbot.co.nz/products/hawlucha-089-131-sv-prismatic-evolutions",
     "price": "$1.00",
@@ -11996,6 +11972,30 @@
     "priority": false,
     "image": "http://toytime.co.nz/cdn/shop/files/712845506_122203714544471322_1472360028819368492_n.jpg?v=1780891415",
     "limit": "LIMIT 1 PER PERSON",
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Mega Forces Tin PRE ORDER",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-forces-tin-pre-order",
+    "price": "$69.99",
+    "timestamp": "2026-12-12T03:21:02.642423+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME02.5 Ascended Heroes Booster Bundle",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle-pre-order-ship-on-february-20-2026",
+    "price": "$120.00",
+    "timestamp": "2026-12-12T03:21:02.642423+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Evolution_Ascended_Heroes_Booster_Bundle.jpg?v=1766019915",
+    "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
   }
