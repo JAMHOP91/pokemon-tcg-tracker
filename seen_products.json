@@ -46,6 +46,9 @@
   "The Game Tree NZ": {
     "seen_ids": [
       "9011807486101",
+      "7439125512341",
+      "7330100445333",
+      "7330101624981",
       "7330103165077",
       "7330101330069",
       "7330099200149",
@@ -493,9 +496,9 @@
       "https://hobbymaster.co.nz/products/product/47431",
       "https://hobbymaster.co.nz/products/product/45463"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-13T11:41:23.582612+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -539,6 +542,8 @@
       "8130015068221",
       "8130001633341",
       "8129992425533",
+      "8118256566333",
+      "8118257647677",
       "8129906802749",
       "8130032828477",
       "8118257647677"
@@ -2129,7 +2134,7 @@
   },
   "MetaLife - Pokemon TCG": {
     "seen_ids": [
-      "10365187621160",
+      "15522499854632",
       "15421342187816",
       "15522821046568",
       "15402635297064",
@@ -2502,9 +2507,9 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
       "9141361606679",
-      "9041950081047"
+      "9041950081047",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
