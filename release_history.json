@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Tornadus 126/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/tornadus-126-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-12T16:01:31.177921+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776401870469_8c593bd5-6917-47c7-ab08-e8fe199912cd_1776401870469.webp?v=1794499290",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Poltchageist 005/084 (ME05: Pitch Black)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/poltchageist-005-084-me05-pitch-black-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon  - Delta Reign Single Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-live-stream-delta-reign-single-sleeved-booster-pack",
+    "price": "$10.20",
+    "timestamp": "2026-12-13T03:50:59.857121+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/1600_1.jpg?v=1794297147",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": 1.07
   }
 ]
