@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Houndstone 106/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/houndstone-106-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20251211_large_2aac3a3c-b30a-4cde-b04c-a72e56c90104.jpg?v=1794538773",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Professors Research Professor Turo 190 198 190/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
     "url": "https://cardbot.co.nz/products/professors-research-professor-turo-190-198-190-198-sv01-scarlet-violet-base-set-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pokemon TCG - Mega Forces Tin",
+    "url": "https://www.jbhifi.co.nz/products/card-game-pokemon-tcg-mega-forces-tin",
+    "price": "$53",
+    "timestamp": "2026-12-13T19:07:08.107173+00:00",
+    "priority": false,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/479861-Product-0-I-639180380404443933.jpg?crop=center&amp;height=630&amp;v=1782441305&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
