@@ -2,8 +2,8 @@
   "JB Hi-Fi NZ": {
     "seen_ids": [
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -326,6 +326,10 @@
       "10070962241776",
       "10393464865008",
       "10393465880816",
+      "10393464865008",
+      "10218488725744",
+      "10383916269808",
+      "10399800885488",
       "10119290454256",
       "10383916269808",
       "10399800885488"
@@ -495,7 +499,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-13T20:46:27.277008+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2129,6 +2133,7 @@
   },
   "MetaLife - Pokemon TCG": {
     "seen_ids": [
+      "15421342122280",
       "10364438642984",
       "15421342187816",
       "15522820915496",
