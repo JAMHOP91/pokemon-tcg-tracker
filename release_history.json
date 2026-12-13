@@ -1,17 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: Delta Reign Elite Trainer Box",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
-    "price": "$249.00",
-    "timestamp": "2026-11-13T00:46:01.054729+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_d498e14e885b458d817c9abf954498fa~mv2.avif/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 3,
-    "msrp_ratio": 2.41
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Kindler 143/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/kindler-143-172-swsh09-brilliant-stars-reverse-holofoil",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Razor Leaf - Pokemon TCG",
+    "title": "Pokemon TCG - Delta Reign Booster Box",
+    "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-13T06:46:13.372928+00:00",
+    "priority": false,
+    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG_4487.jpg?v=1795213597",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 1.04
   }
 ]
