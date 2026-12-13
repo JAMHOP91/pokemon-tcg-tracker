@@ -323,6 +323,8 @@
   "Cardtopia NZ": {
     "seen_ids": [
       "10399800885488",
+      "10383916269808",
+      "10218488725744",
       "10393464865008",
       "10383916269808",
       "10218488725744",
@@ -404,6 +406,7 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set"
@@ -2502,9 +2505,9 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9141361606679",
       "8888685723671",
-      "9041950081047"
+      "9041950081047",
+      "9141361606679"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3152,9 +3155,9 @@
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
       "8231326056566",
+      "9143106863222",
       "9149560815734",
-      "7965951098998",
-      "9143106863222"
+      "7965951098998"
     ],
     "zero_streak": 0,
     "warned": false,
