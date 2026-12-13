@@ -1,17 +1,5 @@
 [
   {
-    "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
-    "price": "$10.99",
-    "timestamp": "2026-11-12T06:46:04.357282+00:00",
-    "priority": false,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
-    "limit": null,
-    "seen_count": 5,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution \u2013 Delta Reign Elite Trainer Box",
     "url": "https://cardbot.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Poster-Collection_EN.jpg?v=1795816086",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Booster",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolutions-4-chaos-rising-booster",
+    "price": "$9.99",
+    "timestamp": "2026-12-13T00:10:57.992007+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
