@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Revavroom 142/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/revavroom-142-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/ade44409-e669-4081-9e05-c768eabc5b8c_20250207_large_82d0471b-5d13-4eee-afe9-35cc998f8fcd.jpg?v=1794538771",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Kingambit 134/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
     "url": "https://cardbot.co.nz/products/kingambit-134-198-sv01-scarlet-violet-base-set-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Evolution_Ascended_Heroes_Booster_Bundle.jpg?v=1766019915",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
+    "price": "$40.00",
+    "timestamp": "2026-12-13T20:21:00.526552+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
