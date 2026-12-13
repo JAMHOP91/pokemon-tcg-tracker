@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Klawf 122/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/klawf-122-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260212_large_4899963b-3a58-4f75-8188-6be9c59214d9.jpg?v=1794538775",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dondozo 061/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
     "url": "https://cardbot.co.nz/products/dondozo-061-198-sv01-scarlet-violet-base-set-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Sleeved Blister Booster Pack",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack",
+    "price": "$9.99",
+    "timestamp": "2026-12-13T13:11:15.817410+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack-art-1.png?v=1794122726",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": 1.04
   }
 ]
