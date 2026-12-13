@@ -1,8 +1,8 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
     ],
     "zero_streak": 0,
@@ -24,6 +24,7 @@
       "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
+      "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
@@ -323,8 +324,9 @@
   "Cardtopia NZ": {
     "seen_ids": [
       "10218488725744",
+      "10383916269808",
+      "10119290454256",
       "10393465880816",
-      "10399800885488",
       "10070962241776",
       "10383916269808",
       "10393464865008",
@@ -2290,8 +2292,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2973,6 +2975,8 @@
       "7852324159606",
       "8004611539062",
       "8192198901878",
+      "8069235310710",
+      "7852324159606",
       "8069213454454",
       "8069235310710",
       "8069235998838",
