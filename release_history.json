@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Klefki 096/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/klefki-096-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/ca69adb4-a7a9-4a41-b54c-320c8b38a785_20241108_large_b7116a34-512b-43e8-a48a-ce5af82d5277.jpg?v=1794538769",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Koraidon 124/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/koraidon-124-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260127_large_e934a425-da47-4c7d-af12-ce73a6b90bf9.jpg?v=1794538770",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Miraidon 080/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
     "url": "https://cardbot.co.nz/products/miraidon-080-198-sv01-scarlet-violet-base-set-holofoil",
     "price": "$0.00",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-13T21:16:06.394322+00:00",
     "priority": false,
     "image": "http://cardbot.co.nz/cdn/shop/files/20260210_large_8d8e60e3-a8ef-42be-840c-0e736db46a91.jpg?v=1797196638",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Master - Pokemon",
+    "title": "MEGA FORCES TIN - MEGA DRAGONITE EX",
+    "url": "https://hobbymaster.co.nz/products/product/48258",
+    "price": "$100.00",
+    "timestamp": "2026-12-13T21:40:55.281841+00:00",
+    "priority": false,
+    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
+    "price": "$40.00",
+    "timestamp": "2026-12-13T21:40:55.281841+00:00",
+    "priority": false,
+    "image": null,
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
