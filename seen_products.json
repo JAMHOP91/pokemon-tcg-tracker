@@ -148,6 +148,8 @@
       "9032850505891",
       "8856349376675",
       "7545847873699",
+      "9032850505891",
+      "9227332059299",
       "8668035317923",
       "8850541740195",
       "15593381888163",
@@ -404,8 +406,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set"
     ],
     "zero_streak": 0,
