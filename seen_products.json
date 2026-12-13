@@ -404,6 +404,7 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
@@ -541,7 +542,11 @@
       "8129906802749",
       "8118257647677",
       "8118256566333",
-      "8130032828477"
+      "8118255878205",
+      "8129906802749",
+      "8130032828477",
+      "8130015068221",
+      "8129992425533"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2218,6 +2223,7 @@
   "Card Masters - Pre-Orders": {
     "seen_ids": [
       "15533436666019",
+      "15533458948259",
       "15533419954339",
       "15533442891939",
       "15533458948259",
@@ -3206,6 +3212,7 @@
       "15286962356594",
       "15374854095218",
       "15375120466290",
+      "15375120236914",
       "15286962225522",
       "15375120433522",
       "15375120269682",
