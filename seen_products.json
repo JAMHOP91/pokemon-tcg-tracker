@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2290,8 +2290,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2575,6 +2575,17 @@
   },
   "Animal Kingdoms - Pokemon TCG": {
     "seen_ids": [
+      "15471048098099",
+      "10111551209712",
+      "15471093776691",
+      "10171578286320",
+      "15471514386739",
+      "10112184385776",
+      "10112179831024",
+      "9599898976496",
+      "9982539989232",
+      "10112186188016",
+      "10112141295856",
       "10171572912368",
       "15471093776691",
       "15471048098099",
