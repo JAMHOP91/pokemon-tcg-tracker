@@ -406,6 +406,7 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set"
@@ -495,9 +496,9 @@
       "https://hobbymaster.co.nz/products/product/48238",
       "https://hobbymaster.co.nz/products/product/47974"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-13T19:46:33.009081+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2933,6 +2934,7 @@
       "9667703275797",
       "9678183792917",
       "9690403602709",
+      "9678182744341",
       "9577428353301",
       "9530379600149",
       "9690402259221",
