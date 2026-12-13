@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution \u2013 Delta Reign Elite Trainer Box",
-    "url": "https://cardbot.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
-    "price": "$151.00",
-    "timestamp": "2026-11-12T10:01:25.852199+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/73493167-IMG-000.jpg?v=1794476862",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.47
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Tornadus 126/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/tornadus-126-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$2.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-13T00:10:57.992007+00:00",
     "priority": false,
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Razor Leaf - Pokemon TCG",
+    "title": "Pokemon TCG - Ascended Heroes Elite Trainer Box",
+    "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-ascended-heroes-elite-trainer-box",
+    "price": "$239.99",
+    "timestamp": "2026-12-13T03:31:21.648712+00:00",
+    "priority": false,
+    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG-0423.webp?v=1771489889",
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
