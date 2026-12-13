@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pawmot 076/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/pawmot-076-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/b100721b-512d-4d0e-b70b-da896c02c011_20250207_large_a4e18016-de95-4b53-9c59-67b7f25e5a2a.jpg?v=1794538772",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Quaquaval 054/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
     "url": "https://cardbot.co.nz/products/quaquaval-054-198-sv01-scarlet-violet-base-set-holofoil",
     "price": "$0.00",
@@ -11993,6 +11981,18 @@
     "url": "https://hobbymaster.co.nz/products/product/48259",
     "price": "$100.00",
     "timestamp": "2026-12-13T21:46:09.152786+00:00",
+    "priority": false,
+    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Master - Pokemon",
+    "title": "MEGA FORCES TIN - MEGA ZERAORA EX",
+    "url": "https://hobbymaster.co.nz/products/product/48260",
+    "price": "$100.00",
+    "timestamp": "2026-12-13T22:05:15.048947+00:00",
     "priority": false,
     "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
     "limit": null,
