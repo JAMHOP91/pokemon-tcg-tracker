@@ -405,8 +405,8 @@
   "Collect All Day": {
     "seen_ids": [
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2387,8 +2387,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2934,7 +2934,10 @@
       "9530379600149",
       "9577428353301",
       "9667703275797",
-      "9678182744341"
+      "9690403602709",
+      "9678183792917",
+      "9690402259221",
+      "9530379600149"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3208,6 +3211,9 @@
       "15375120269682",
       "15375120302450",
       "15375120236914",
+      "15374854095218",
+      "15173465637234",
+      "15286962225522",
       "15375120466290",
       "15286962356594"
     ],
