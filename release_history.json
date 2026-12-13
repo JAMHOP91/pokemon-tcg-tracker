@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Skeledirge 038/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/skeledirge-038-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20251211_large_4703ba1f-1077-49b3-8861-f3691a82fa3d.jpg?v=1794538773",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Cyclizar 164/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/cyclizar-164-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/6bda1b5c-e514-4a90-8e87-47f20d57201c_20250207_large_8fbf95a5-69d8-4377-8bde-5021a32b18e9.jpg?v=1794538774",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Hawlucha 118/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
     "url": "https://cardbot.co.nz/products/hawlucha-118-198-sv01-scarlet-violet-base-set-holofoil",
     "price": "$0.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": 1.04
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-13T16:11:11.391908+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": 1.04
+  },
+  {
+    "site": "Razor Leaf - Pokemon TCG",
+    "title": "[hololive OFFICIAL CARD GAME] hBP07e Diva Fever - Booster Box",
+    "url": "https://www.razorleaf.co.nz/products/hololive-official-card-game-hbp07e-diva-fever-booster-box",
+    "price": "$109.99",
+    "timestamp": "2026-12-13T16:11:11.391908+00:00",
+    "priority": false,
+    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG_4426.webp?v=1795039846",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
   }
 ]
