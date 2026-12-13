@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Miraidon 080/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/miraidon-080-198-sv01-scarlet-violet-base-set-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:01:30.163837+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/f706e031-5de6-4737-9ec0-7012c0ab460d_20250207_large_5ada7bfc-5e67-4c89-85f1-858ada73e4c5.jpg?v=1794538767",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pawmot 076/198 (SV01: Scarlet & Violet Base Set)  - Holofoil",
     "url": "https://cardbot.co.nz/products/pawmot-076-198-sv01-scarlet-violet-base-set-holofoil",
     "price": "$0.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-13T21:40:55.281841+00:00",
     "priority": false,
     "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Master - Pokemon",
+    "title": "MEGA FORCES TIN - MEGA DARKRAI EX",
+    "url": "https://hobbymaster.co.nz/products/product/48259",
+    "price": "$100.00",
+    "timestamp": "2026-12-13T21:46:09.152786+00:00",
+    "priority": false,
+    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
