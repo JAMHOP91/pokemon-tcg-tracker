@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Adventure Lantern 090/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/adventure-lantern-090-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_a208c695-2c7d-4041-908b-73143611b787.jpg?v=1794541460",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Zarude 071/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/zarude-071-103-me06-delta-reign-reverse-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": 1.25
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 30th Anniversary Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-30th-anniversary-booster-pack",
+    "price": "$20.99",
+    "timestamp": "2026-12-14T21:22:50.105312+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/30thboosterpack.jpg?v=1794797395",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
   }
 ]
