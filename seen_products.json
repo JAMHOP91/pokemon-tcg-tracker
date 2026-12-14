@@ -498,7 +498,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-14T05:21:11.943310+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2320,6 +2320,10 @@
       "9210561986758",
       "8970824843462",
       "9267015024838",
+      "9210561986758",
+      "9113204097222",
+      "8970824843462",
+      "9266866847942",
       "9247019663558",
       "9266858164422",
       "9266891882694",
@@ -2393,8 +2397,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2902,6 +2906,7 @@
     "seen_ids": [
       "9233032642814",
       "9233072521470",
+      "9173828796670",
       "9381118279934",
       "9173828796670",
       "9190592971006"
@@ -3153,8 +3158,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9149560815734",
       "8231326056566",
+      "9149560815734",
       "9143106863222"
     ],
     "zero_streak": 0,
