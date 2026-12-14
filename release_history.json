@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Zoroark ex 067/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/zoroark-ex-067-103-me06-delta-reign-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793923443070_large_fcf3293f-2aab-491a-9abf-e80293d7ac92.webp?v=1794541463",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Growlithe 018/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/growlithe-018-103-me06-delta-reign-reverse-holofoil",
     "price": "$0.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-14T09:51:07.970204+00:00",
     "priority": false,
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Forces_Tin.jpg?v=1797239097",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Pok\u00e9mon Day 2027 Collection | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/pokemon-day-2027-collection-pokemon-tcg",
+    "price": "$36.00",
+    "timestamp": "2026-12-14T10:46:33.926897+00:00",
+    "priority": false,
+    "image": null,
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
