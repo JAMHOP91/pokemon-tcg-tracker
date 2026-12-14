@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Emcee's Hype 092/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/emcees-hype-092-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_e26f7860-d6d4-4478-bd1f-a1f93814108a.jpg?v=1794541460",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Surskit 002/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/surskit-002-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME02.5 Ascended Heroes Booster Bundle",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle-pre-order-ship-on-february-20-2026",
+    "price": "$120.00",
+    "timestamp": "2026-12-14T18:11:00.270323+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Evolution_Ascended_Heroes_Booster_Bundle.jpg?v=1766019915",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
