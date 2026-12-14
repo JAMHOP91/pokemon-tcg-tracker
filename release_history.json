@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Tornadus V 185/198 (SWSH06: Chilling Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/tornadus-v-185-198-swsh06-chilling-reign-holofoil",
-    "price": "$61.00",
-    "timestamp": "2026-11-13T03:16:02.562825+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20ef44bd-5e34-4148-8c11-8257d3241b3f_20211006_large_59df054e-0b23-4ddc-ba4e-ae27ccf221ac.jpg?v=1794539374",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Hop's Dubwool 136/159 (SV09: Journey Together)  - Holofoil",
     "url": "https://cardbot.co.nz/products/hops-dubwool-136-159-sv09-journey-together-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "Pokemon TCG - Delta Reign Single Card",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-delta-reign-single-card",
+    "price": "$3.00",
+    "timestamp": "2026-12-14T02:11:12.754972+00:00",
+    "priority": false,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/ME06_EN_11.png?v=1795829153",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
