@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Zorua 066/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/zorua-066-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_1c184a87-d047-4785-a42e-ccf2fb53ef71.jpg?v=1794541461",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Emcee's Hype 092/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/emcees-hype-092-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Evolution_Ascended_Heroes_Booster_Wrap_ca7cf3f6-5a9c-417f-93a0-8b1768a48d1f_1200x800.webp?v=1771910434",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$65.00",
+    "timestamp": "2026-12-14T17:40:59.693412+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
