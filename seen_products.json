@@ -490,6 +490,13 @@
       "https://hobbymaster.co.nz/products/product/47974",
       "https://hobbymaster.co.nz/products/product/47232",
       "https://hobbymaster.co.nz/products/product/47973",
+      "https://hobbymaster.co.nz/products/product/47236",
+      "https://hobbymaster.co.nz/products/product/48238",
+      "https://hobbymaster.co.nz/products/product/46971",
+      "https://hobbymaster.co.nz/products/product/48260",
+      "https://hobbymaster.co.nz/products/product/47431",
+      "https://hobbymaster.co.nz/products/product/46974",
+      "https://hobbymaster.co.nz/products/product/48259",
       "https://hobbymaster.co.nz/products/product/47975",
       "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/47438",
@@ -2294,8 +2301,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2896,6 +2903,9 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
+      "9381118279934",
+      "9233072521470",
+      "9190592971006",
       "9173828796670",
       "9233072521470",
       "9381118279934",
