@@ -20,6 +20,8 @@
   "Cool Shit - Pokemon": {
     "seen_ids": [
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/MegaRayquaza",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
       "https://www.coolshit.co.nz/product/MegaRayquaza",
@@ -404,9 +406,9 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2223,6 +2225,7 @@
     "seen_ids": [
       "15533442891939",
       "15533458948259",
+      "15533436666019",
       "15533410287779",
       "15533419954339",
       "15533436666019"
@@ -2294,8 +2297,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2900,7 +2903,10 @@
       "9381118279934",
       "9233072521470",
       "9233032642814",
-      "9173828796670"
+      "9190592971006",
+      "9233072521470",
+      "9173828796670",
+      "9381118279934"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2971,6 +2977,10 @@
       "7852324159606",
       "8185012945014",
       "7962983399542",
+      "7977004859510",
+      "9189746999414",
+      "8026237894774",
+      "8069213454454",
       "8069235998838",
       "9206464807030",
       "8026237894774",
@@ -3149,8 +3159,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
       "9149560815734",
+      "8231326056566",
       "9143106863222"
     ],
     "zero_streak": 0,
