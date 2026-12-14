@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Kecleon 083/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/kecleon-083-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_f833c837-335a-4792-b85a-92532cf9b12e.jpg?v=1794541463",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Liepard 065/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/liepard-065-103-me06-delta-reign",
     "price": "$0.00",
@@ -11993,6 +11981,18 @@
     "url": "https://otakumart.co.nz/products/mega-rayquaza-ex-premium-tournament-collection-pokemon-tcg",
     "price": "$120.00",
     "timestamp": "2026-12-14T03:35:19.406974+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://otakumart.co.nz/products/pokemon-tcg-valentine-s-box",
+    "price": "$36.00",
+    "timestamp": "2026-12-14T05:10:51.340047+00:00",
     "priority": false,
     "image": null,
     "limit": null,
