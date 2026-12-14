@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -323,6 +323,7 @@
   "Cardtopia NZ": {
     "seen_ids": [
       "10070962241776",
+      "10393465880816",
       "10393464865008",
       "10218488725744",
       "10393465880816",
@@ -362,6 +363,9 @@
       "9811362414831",
       "9388711182575",
       "9811362316527",
+      "9640491909359",
+      "9328351772911",
+      "9388711182575",
       "9811361923311",
       "9640491909359",
       "9328351772911"
@@ -2393,8 +2397,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
-      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/"
+      "https://hobbystation.co.nz/pokemon-tcg-me2-5-ascended-heroes-focused-fighters-premium-collection/",
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3131,6 +3135,7 @@
       "7037120020552",
       "7050593370184",
       "7037120610376",
+      "7050593370184",
       "7050592714824",
       "7139898785864"
     ],
