@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Blaziken VMAX TG15/TG30 (SWSH12: Silver Tempest Trainer Gallery)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/blaziken-vmax-tg15-tg30-swsh12-silver-tempest-trainer-gallery-holofoil",
-    "price": "$70.00",
-    "timestamp": "2026-11-13T03:31:18.260807+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260113_large_05ffaa72-53a2-4cec-87ec-aa58caecc4d1.jpg?v=1794540059",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Kecleon 083/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/kecleon-083-103-me06-delta-reign",
     "price": "$0.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-14T03:05:29.293870+00:00",
     "priority": false,
     "image": "https://static.wixstatic.com/media/6f86e7_d16c03b617934276a5409d1d1a1ab2df~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Mega Rayquaza ex Premium Tournament Collection | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/mega-rayquaza-ex-premium-tournament-collection-pokemon-tcg",
+    "price": "$120.00",
+    "timestamp": "2026-12-14T03:31:11.496511+00:00",
+    "priority": false,
+    "image": null,
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
