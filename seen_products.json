@@ -496,9 +496,9 @@
       "https://hobbymaster.co.nz/products/product/46971",
       "https://hobbymaster.co.nz/products/product/47051"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-14T11:11:19.628587+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -3127,6 +3127,7 @@
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
       "7037120610376",
+      "7050592714824",
       "7037120020552",
       "7139898785864",
       "7050593370184",
