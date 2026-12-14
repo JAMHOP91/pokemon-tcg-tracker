@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Grapploct 092/198 (SWSH06: Chilling Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/grapploct-092-198-swsh06-chilling-reign-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T03:16:02.562825+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/6ff878df-3ec9-472a-83f7-61fecdc91583_20230828_large_3014ff0f-efb8-4a1a-ae8e-eddab286aaa1.jpg?v=1794539375",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Tornadus V 185/198 (SWSH06: Chilling Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/tornadus-v-185-198-swsh06-chilling-reign-holofoil",
     "price": "$61.00",
@@ -11997,6 +11985,18 @@
     "image": "https://static.wixstatic.com/media/6f86e7_5c3d9d5e79774b2ea7550c08388eb137~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Display (Box)",
+    "url": "https://goblingames.nz/products/perfect-order-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-14T01:41:01.166048+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
