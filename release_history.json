@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Grisham 093/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/grisham-093-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_0426f7b6-eccf-408f-9e21-d846a020befe.jpg?v=1794541462",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Zoroark ex 067/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/zoroark-ex-067-103-me06-delta-reign-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://toytime.co.nz/cdn/shop/files/712845506_122203714544471322_1472360028819368492_n.jpg?v=1780891415",
     "limit": "LIMIT 1 PER PERSON",
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG Mega Forces Tin (All 3)",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-forces-tin",
+    "price": "$165.00",
+    "timestamp": "2026-12-14T09:51:07.970204+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Forces_Tin.jpg?v=1797239097",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
