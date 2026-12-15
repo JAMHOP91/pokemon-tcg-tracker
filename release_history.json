@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Golett 046/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/golett-046-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_dfda0354-e40e-498f-991d-4a341cb29e11.jpg?v=1794541457",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Heat Rotom ex 119/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/heat-rotom-ex-119-103-me06-delta-reign-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 3,
     "msrp_ratio": 1.06
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "PONCHO PIKACHU RAYQUAZA - PSA 9 - (PICK UP ONLY)",
+    "url": "https://cardmasters.co.nz/products/poncho-pikachu-rayquaza-psa-9",
+    "price": "$15000.00",
+    "timestamp": "2026-12-15T06:10:57.692789+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/4_2Ot1hWAUC43Vw3io7lUA_1200x2008.jpg?v=1792809038",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
