@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Legendary Summit (Right) 097/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/legendary-summit-right-097-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_095b1124-a079-4361-bd15-59d70cc03633.jpg?v=1794541458",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Cacturne 005/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/cacturne-005-103-me06-delta-reign-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2013 Ascended Heroes Elite Trainer Box",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$245.00",
+    "timestamp": "2026-12-15T04:21:55.524933+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/POK1010315101_1_9cc3e4c4-dadb-4b03-8de6-e0c280024af1.jpg?v=1796699286",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
