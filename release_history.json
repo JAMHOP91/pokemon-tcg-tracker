@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Wattrel 040/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/wattrel-040-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_295b2e32-2668-4dbe-be7d-424a674dceaa.jpg?v=1794541456",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Kommo-o 075/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/kommo-o-075-103-me06-delta-reign-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.metalife.co.nz/cdn/shop/files/Perfect-Order-Booster-Box-scaled.webp?v=1768953563",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Pack",
+    "url": "https://goblingames.nz/products/perfect-order-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-15T09:06:41.320963+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
