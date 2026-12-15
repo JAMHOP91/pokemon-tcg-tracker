@@ -496,9 +496,9 @@
       "https://hobbymaster.co.nz/products/product/47438",
       "https://hobbymaster.co.nz/products/product/46974"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-15T00:46:41.789224+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2294,8 +2294,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2928,6 +2928,8 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9690403602709",
+      "9530379600149",
       "9667703275797",
       "9690403602709",
       "9530379600149",
@@ -3124,9 +3126,9 @@
     "seen_ids": [
       "7139898785864",
       "7037120610376",
-      "7050593370184",
+      "7050592714824",
       "7037120020552",
-      "7050592714824"
+      "7050593370184"
     ],
     "zero_streak": 0,
     "warned": false,
