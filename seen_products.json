@@ -46,7 +46,13 @@
   "The Game Tree NZ": {
     "seen_ids": [
       "7439084388501",
+      "7330099691669",
+      "7330088353941",
+      "7330101330069",
+      "7330101624981",
       "7330101002389",
+      "7330100445333",
+      "9011807486101",
       "7439107129493",
       "7330099200149",
       "7330100445333",
@@ -496,9 +502,9 @@
       "https://hobbymaster.co.nz/products/product/47431",
       "https://hobbymaster.co.nz/products/product/47236"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-15T03:31:28.021414+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2502,8 +2508,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2580,6 +2586,7 @@
       "15471516385587",
       "9982539989232",
       "10112184385776",
+      "15471514386739",
       "10171578286320",
       "15471511273779",
       "10112179831024",
