@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Drowzee 043/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/drowzee-043-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_f32d65c1-871e-4f36-9ce2-d0ea6f78f713.jpg?v=1794541454",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Legendary Pyroduct (Right) 095/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/legendary-pyroduct-right-095-103-me06-delta-reign",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": 1.25
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Elite Trainer Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-elite-trainer-box-pokemon-tcg",
+    "price": "$120.00",
+    "timestamp": "2026-12-15T15:22:15.119595+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
