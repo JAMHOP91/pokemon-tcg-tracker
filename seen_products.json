@@ -404,6 +404,7 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set"
@@ -496,9 +497,9 @@
       "https://hobbymaster.co.nz/products/product/46973",
       "https://hobbymaster.co.nz/products/product/48258"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-15T06:16:32.708915+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -913,6 +914,9 @@
       "8356629938376",
       "8335789949128",
       "8191527682248",
+      "7693485375688",
+      "8283394932936",
+      "8283395686600",
       "8311952507080",
       "8320457179336",
       "8052571701448",
@@ -2294,8 +2298,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2893,7 +2897,6 @@
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
       "9381118279934",
-      "9233072521470",
       "9190592971006",
       "9233032642814",
       "9173828796670"
@@ -2926,7 +2929,7 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9690402259221",
+      "9530379600149",
       "9667703275797",
       "9577428353301",
       "9690403602709",
@@ -3145,8 +3148,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
       "9149560815734",
+      "9143106863222",
       "8231326056566"
     ],
     "zero_streak": 0,
