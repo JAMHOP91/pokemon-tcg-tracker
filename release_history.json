@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Shaymin 008/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/shaymin-008-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_e374ee5a-db32-48c6-8d7a-c88ca726529e.jpg?v=1794541456",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Altaria 082/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/altaria-082-103-me06-delta-reign-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Forces_Tin.jpg?v=1797239097",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$179.90",
+    "timestamp": "2026-12-15T07:46:34.275473+00:00",
+    "priority": false,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/Pokemon_TCG__Unova_Heavy_Hitters_Premium_Collection_nbsp_-1.jpg?v=1796886900",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
