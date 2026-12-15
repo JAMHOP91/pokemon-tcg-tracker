@@ -496,9 +496,9 @@
       "https://hobbymaster.co.nz/products/product/46973",
       "https://hobbymaster.co.nz/products/product/47973"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-15T00:05:59.752970+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2928,6 +2928,7 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9690403602709",
       "9577428353301",
       "9530379600149",
       "9667703275797",
@@ -3126,7 +3127,10 @@
       "7139898785864",
       "7037120020552",
       "7050592714824",
-      "7050593370184"
+      "7139898785864",
+      "7037120610376",
+      "7050593370184",
+      "7037120020552"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3202,6 +3206,7 @@
       "15173465637234",
       "15375120302450",
       "15375120433522",
+      "15374854095218",
       "15375120466290",
       "15375120269682"
     ],
