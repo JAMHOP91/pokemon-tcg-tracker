@@ -11964,11 +11964,23 @@
     "msrp_ratio": null
   },
   {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-15T21:35:34.682507+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": 1.16
+  },
+  {
     "site": "GetThoseMons - Sealed Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Scarlet & Violet - Black Bolt Booster Pack",
     "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-black-bolt-booster-pack",
     "price": "$15.99",
-    "timestamp": "2026-12-15T21:31:02.000305+00:00",
+    "timestamp": "2026-12-15T21:35:34.682507+00:00",
     "priority": false,
     "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
     "limit": null,
