@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pawmot 039/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/pawmot-039-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_a74c7d1e-6e7f-4322-8869-d6cb68415fe2.jpg?v=1794541453",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Raikou ex 033/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/raikou-ex-033-103-me06-delta-reign-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793923172179_large_01732808-f386-4a27-9980-901281488af4.webp?v=1794541453",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Aarune 089/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/aarune-089-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11973,30 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/PokemonTCGAscendedHeroesFocusedFighters-PremiumCollection.jpg?v=1793221014",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "[PRE-ORDER] Pokemon TCG - Mega Evolution 7 Flowing Fists Booster",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-7-flowing-fists-booster",
+    "price": "$10.80",
+    "timestamp": "2026-12-15T21:10:51.317451+00:00",
+    "priority": true,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_E2_80_94Flowing-Fists-Booster-Display_EN.jpg?v=1795838839",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Chaos Rising Booster Pack",
+    "url": "https://goblingames.nz/products/chaos-rising-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-15T21:10:51.317451+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
