@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Growlithe 018/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/growlithe-018-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_da7bf5e3-50f3-4a80-9dfc-de3d596a4af2.jpg?v=1794541457",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Golett 046/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/golett-046-103-me06-delta-reign",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon  - Delta Reign Single Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-live-stream-delta-reign-single-sleeved-booster-pack",
+    "price": "$10.20",
+    "timestamp": "2026-12-15T05:51:19.064474+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/1600_1.jpg?v=1794297147",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 1.06
   }
 ]
