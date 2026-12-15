@@ -25,7 +25,7 @@
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
       "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
       "https://www.coolshit.co.nz/product/MegaRayquaza",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSETB"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -363,6 +363,7 @@
       "9388711182575",
       "9328351772911",
       "9640491909359",
+      "9811362316527",
       "9811361923311",
       "9811362414831"
     ],
@@ -496,9 +497,9 @@
       "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/47439"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-15T05:11:22.101905+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -541,6 +542,8 @@
   "Otakumart - Pre-Orders": {
     "seen_ids": [
       "8130032828477",
+      "8129992425533",
+      "8118255878205",
       "8130015068221",
       "8118257647677",
       "8129992425533",
@@ -2294,8 +2297,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2928,7 +2931,6 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9667703275797",
       "9577428353301",
       "9530379600149",
       "9690403602709",
