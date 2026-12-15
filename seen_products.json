@@ -498,7 +498,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-15T15:01:45.193718+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2500,8 +2500,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
