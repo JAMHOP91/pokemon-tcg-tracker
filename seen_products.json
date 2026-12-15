@@ -25,7 +25,8 @@
       "https://www.coolshit.co.nz/product/POKEMONDAY",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
       "https://www.coolshit.co.nz/product/MegaRayquaza",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
+      "https://www.coolshit.co.nz/product/POKEMONDAY"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -495,7 +496,7 @@
       "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/48238"
     ],
-    "zero_streak": 0,
+    "zero_streak": 3,
     "warned": false,
     "first_failure_at": null,
     "prices": {
