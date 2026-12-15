@@ -496,9 +496,9 @@
       "https://hobbymaster.co.nz/products/product/47431",
       "https://hobbymaster.co.nz/products/product/47974"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-15T02:40:59.660378+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2502,8 +2502,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
-      "9041950081047"
+      "9041950081047",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2926,6 +2926,7 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9690403602709",
       "9667703275797",
       "9577428353301",
       "9690403602709",
@@ -2958,6 +2959,18 @@
   },
   "Sealed & Slabbed - Pokemon Sealed": {
     "seen_ids": [
+      "8069213454454",
+      "9206464807030",
+      "8026237894774",
+      "7962983399542",
+      "8026242416758",
+      "7852324159606",
+      "8185012945014",
+      "7977004859510",
+      "9206378889334",
+      "8069235998838",
+      "8069235310710",
+      "9145932677238",
       "9206471262326",
       "8004611539062",
       "8026257686646",
@@ -3145,9 +3158,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9149560815734",
+      "9143106863222",
       "8231326056566",
-      "9143106863222"
+      "9149560815734"
     ],
     "zero_streak": 0,
     "warned": false,
