@@ -153,7 +153,8 @@
       "8668035317923",
       "9032850505891",
       "15460993990819",
-      "15460958896291"
+      "9227332059299",
+      "7545847873699"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -322,6 +323,9 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10070962241776",
+      "10218488725744",
+      "10119290454256",
       "10383916269808",
       "10218488725744",
       "10393465880816",
@@ -404,6 +408,7 @@
   },
   "Collect All Day": {
     "seen_ids": [
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
       "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
       "https://www.collectallday.com/new/blastoise-vmax-starter-set"
@@ -2222,10 +2227,10 @@
   "Card Masters - Pre-Orders": {
     "seen_ids": [
       "15533442891939",
-      "15533410287779",
-      "15533436666019",
       "15533419954339",
-      "15533458948259"
+      "15533436666019",
+      "15533458948259",
+      "15533410287779"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2500,8 +2505,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2892,11 +2897,11 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9233072521470",
-      "9381118279934",
+      "9173828796670",
       "9233032642814",
-      "9190592971006",
-      "9173828796670"
+      "9381118279934",
+      "9233072521470",
+      "9190592971006"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3145,9 +3150,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "9149560815734",
       "8231326056566",
-      "9143106863222",
-      "9149560815734"
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3194,6 +3199,7 @@
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
       "15375120302450",
+      "15375120236914",
       "15375120466290",
       "15286962356594",
       "15375120236914",
