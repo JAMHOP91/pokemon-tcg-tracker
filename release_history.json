@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Landorus 054/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/landorus-054-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_09650aa1-73d4-4f73-aabf-b3b039d3095f.jpg?v=1794541453",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Wishiwashi ex 029/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/wishiwashi-ex-029-103-me06-delta-reign-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793923156677_large_e898a317-c50a-43ac-a8d3-9032c2b99683.webp?v=1794541452",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Torkoal 022/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/torkoal-022-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_91ab8764-65fb-4d36-942f-626d1fba86f3.jpg?v=1794541452",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Onix 051/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/onix-051-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11961,42 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View    Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+    "price": "NZ$35.00",
+    "timestamp": "2026-12-15T21:47:42.612582+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460587/Untitled+design+_3_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution Pitch Black Booster (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+    "price": "NZ$359.00",
+    "timestamp": "2026-12-15T21:47:42.612582+00:00",
+    "priority": false,
+    "image": "https://assets.bigcartel.com/product_images/425269320/17.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pok\u00e9mon TCG Mega Evolution Pitch Black ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-etb-preorder-ship-on-july-17-2026",
+    "price": "$125.00",
+    "timestamp": "2026-12-15T21:47:42.612582+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Elite_Trainer_Box.jpg?v=1777873130",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
