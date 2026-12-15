@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Heat Rotom ex 119/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/heat-rotom-ex-119-103-me06-delta-reign-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_c525185a-a51b-408e-835d-521f992dc350.jpg?v=1794541457",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Emcee's Hype 092/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/emcees-hype-092-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_5bb828c1-9f94-4016-ad68-ed51dd0b3a75.jpg?v=1794541457",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Kommo-o 075/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/kommo-o-075-103-me06-delta-reign-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11973,30 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/4_2Ot1hWAUC43Vw3io7lUA_1200x2008.jpg?v=1792809038",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising: Checklane Blister",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolutions-4-checklane-blister",
+    "price": "$11.99",
+    "timestamp": "2026-12-15T06:31:36.451121+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/10-10405-102_grande.jpg?v=1779404721",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - Black Bolt Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-black-bolt-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-15T06:31:36.451121+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
