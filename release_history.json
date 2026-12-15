@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Aarune 089/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/aarune-089-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1794009742928_large_cb37f5b0-8975-41a4-8f43-5a695de4f5b3.jpg?v=1794541454",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sharpedo 062/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/sharpedo-062-103-me06-delta-reign-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - Black Bolt Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-black-bolt-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-15T21:31:02.000305+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
