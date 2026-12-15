@@ -498,7 +498,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-15T00:46:41.789224+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2665,7 +2665,6 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "10170166575188",
       "8063603605588",
       "10564313219156",
       "10280809857108",
