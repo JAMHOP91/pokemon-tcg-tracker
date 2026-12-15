@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -143,6 +143,8 @@
   },
   "Card Masters NZ": {
     "seen_ids": [
+      "8856349376675",
+      "15460958896291",
       "7409030103203",
       "15593381888163",
       "15460958896291",
@@ -405,8 +407,8 @@
   "Collect All Day": {
     "seen_ids": [
       "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/blastoise-vmax-starter-set",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/blastoise-vmax-starter-set"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -442,9 +444,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8479841648836",
+      "8693048377540",
       "8584002666692",
-      "8693048377540"
+      "8479841648836"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -540,6 +542,9 @@
   },
   "Otakumart - Pre-Orders": {
     "seen_ids": [
+      "8118257647677",
+      "8129906802749",
+      "8130032828477",
       "8118256566333",
       "8129906802749",
       "8130015068221",
@@ -3123,6 +3128,8 @@
       "7050593370184",
       "7050592714824",
       "7139898785864",
+      "7037120610376",
+      "7050593370184",
       "7037120020552",
       "7037120610376"
     ],
@@ -3145,9 +3152,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
       "8231326056566",
-      "9149560815734"
+      "9149560815734",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
