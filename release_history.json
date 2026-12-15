@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Electivire 031/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/electivire-031-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_c7c3fc80-1460-40ec-b41f-0057dde0eaec.jpg?v=1794541457",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Growlithe 018/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/growlithe-018-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pok\u00e9mon: Mega Evolution: Lumiose City: Mini Tin: Gallade (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-lumiose-city-mini-tin-gallade-english",
+    "price": "$29.99",
+    "timestamp": "2026-12-15T05:41:25.258675+00:00",
+    "priority": true,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/LumioseCityMiniTins_Gallade_1webp.webp?v=1780644524",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
