@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Spinarak 058/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/spinarak-058-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_18af0800-d4bf-4ff9-a2e3-71cd6802122e.jpg?v=1794541458",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Legendary Trench (Left) 098/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/legendary-trench-left-098-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Pack | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-pack-pokemon-tcg",
+    "price": "$10.00",
+    "timestamp": "2026-12-15T03:31:28.021414+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
