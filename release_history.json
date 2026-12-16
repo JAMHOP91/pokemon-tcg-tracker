@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Kilowattrel 041/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/kilowattrel-041-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_60aedd11-3436-4a83-b2c8-b24826e86c04.jpg?v=1794541450",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Tate and Liza's Training 102/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/tate-and-lizas-training-102-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View    Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+    "price": "NZ$35.00",
+    "timestamp": "2026-12-16T05:46:26.488496+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460587/Untitled+design+_3_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
