@@ -1,6 +1,7 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
@@ -441,9 +442,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8584002666692",
       "8479841648836",
-      "8693048377540"
+      "8693048377540",
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -497,7 +498,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-16T16:41:05.479313+00:00",
+    "first_failure_at": "2026-12-16T16:46:54.433895+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2293,8 +2294,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2453,8 +2454,7 @@
       "9345801978005",
       "15401415344277",
       "15497059926165",
-      "15497093546133",
-      "15488902693013",
+      "15497132540053",
       "15401330835605",
       "15497132540053"
     ],
@@ -3195,6 +3195,11 @@
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
       "15286962356594",
+      "15375120236914",
+      "15426383839602",
+      "15173465637234",
+      "15374854095218",
+      "15375120269682",
       "15286962225522",
       "15375120302450",
       "15426383839602",
