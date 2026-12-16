@@ -1,7 +1,6 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
     ],
@@ -2295,8 +2294,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2961,6 +2960,8 @@
   },
   "Sealed & Slabbed - Pokemon Sealed": {
     "seen_ids": [
+      "7962983399542",
+      "8026257686646",
       "8026237894774",
       "8026242416758",
       "8069235933302",
@@ -3148,9 +3149,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "9143106863222",
       "9149560815734",
-      "8231326056566",
-      "9143106863222"
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
