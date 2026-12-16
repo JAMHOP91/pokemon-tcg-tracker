@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Legendary Summit (Left) 096/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/legendary-summit-left-096-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Masquerain 003/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/masquerain-003-103-me06-delta-reign-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2014 Delta Reign Blister",
+    "url": "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
+    "price": "$9.50",
+    "timestamp": "2026-12-16T20:01:11.152667+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/483598-Product-0-I-639228694804719669.jpg?height=630&amp;pad_color=ffffff&amp;v=1787272746&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
