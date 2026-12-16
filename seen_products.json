@@ -50,6 +50,8 @@
       "7330100445333",
       "7439107129493",
       "7330099200149",
+      "7330101624981",
+      "7330101330069",
       "7330101002389",
       "7330099691669",
       "9011807486101",
@@ -263,6 +265,7 @@
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-chaos-rising-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-2-pack-blister",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-pitch-black-booster-box",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-binder-collection",
       "https://www.tcgnz.co.nz/product-page/pre-order-pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-binder-collection",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-checklane-blister",
@@ -2220,7 +2223,6 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
-      "15533419954339",
       "15533458948259",
       "15533410287779",
       "15533442891939",
@@ -2664,6 +2666,7 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
+      "10564313219156",
       "8063603605588",
       "10170361905236",
       "10170166575188",
