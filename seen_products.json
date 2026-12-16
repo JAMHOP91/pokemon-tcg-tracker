@@ -47,6 +47,9 @@
     "seen_ids": [
       "9011807486101",
       "7330101624981",
+      "7330099200149",
+      "7439084388501",
+      "7330101002389",
       "7439107129493",
       "7330101330069",
       "7330088353941",
@@ -404,8 +407,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -495,9 +498,9 @@
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/48258"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-16T18:41:17.050112+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2452,6 +2455,9 @@
       "15401415344277",
       "9152299892885",
       "15497208692885",
+      "15401415344277",
+      "15605217788053",
+      "15497059926165",
       "9345801978005",
       "15497059926165",
       "9285822251157",
@@ -2931,7 +2937,7 @@
       "9577428353301",
       "9690402259221",
       "9667703275797",
-      "9690403602709"
+      "9577428353301"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3146,8 +3152,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
       "9149560815734",
+      "9143106863222",
       "8231326056566"
     ],
     "zero_streak": 0,
