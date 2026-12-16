@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Drowzee 043/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/drowzee-043-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_abc259eb-e623-47d9-8569-4b8c079723f5.jpg?v=1794541449",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Magmortar 107/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/magmortar-107-103-me06-delta-reign-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+    "price": "NZ$65.00",
+    "timestamp": "2026-12-16T14:11:18.679595+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460503/Untitled+design+_1_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
