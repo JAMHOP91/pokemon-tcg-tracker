@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Zinnia's Trust 103/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/zinnias-trust-103-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Frillish 027/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/frillish-027-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "https://www.jbhifi.co.nz/cdn/shop/files/488386-Product-0-I-639307268405364604.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130408&amp;width=1200",
     "limit": "Limit 1 per order",
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.00",
+    "timestamp": "2026-12-16T18:10:59.034883+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
