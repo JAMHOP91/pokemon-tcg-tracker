@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sandshrew 049/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/sandshrew-049-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Zinnia's Trust 103/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/zinnias-trust-103-103-me06-delta-reign-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Scarlet-Violet-Surging-Sparks-Booster-3.png?v=1793675926",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Blister",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+    "price": "$9.50",
+    "timestamp": "2026-12-16T17:17:25.461506+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488386-Product-0-I-639307268405364604.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130408&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
