@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Tate and Liza's Training 102/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/tate-and-lizas-training-102-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_d8630f48-6bc2-461e-946b-d1688888cf15.jpg?v=1794541450",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Zinnia's Trust 131/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/zinnias-trust-131-103-me06-delta-reign-holofoil",
     "price": "$0.00",
@@ -11996,6 +11984,18 @@
     "priority": true,
     "image": "https://assets.bigcartel.com/product_images/435460587/Untitled+design+_3_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Booster Bundle",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$60",
+    "timestamp": "2026-12-16T08:16:26.510019+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488389-Product-0-I-639307274406517851.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130826&amp;width=1200",
+    "limit": "Limit 1 per order",
     "seen_count": 2,
     "msrp_ratio": null
   }
