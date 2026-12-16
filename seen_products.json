@@ -495,9 +495,9 @@
       "https://hobbymaster.co.nz/products/product/48258",
       "https://hobbymaster.co.nz/products/product/45463"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-16T17:41:15.428289+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2293,8 +2293,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3147,8 +3147,8 @@
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
       "9149560815734",
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3194,6 +3194,11 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
+      "15375120236914",
+      "15286962225522",
+      "15375120433522",
+      "15426383839602",
+      "15374854095218",
       "15375120269682",
       "15426383839602",
       "15173465637234",
