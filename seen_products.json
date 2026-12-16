@@ -2,6 +2,7 @@
   "JB Hi-Fi NZ": {
     "seen_ids": [
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
@@ -2448,6 +2449,12 @@
   "OCARE NZ - Pokemon TCG": {
     "seen_ids": [
       "15401415344277",
+      "15497132540053",
+      "15488902693013",
+      "15605217788053",
+      "9152299892885",
+      "15401330835605",
+      "15497093546133",
       "9285822251157",
       "9210168803477",
       "15497208692885",
@@ -3148,9 +3155,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
       "9149560815734",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
