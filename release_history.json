@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Frillish 027/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/frillish-027-103-me06-delta-reign",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Legendary Summit (Left) 096/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/legendary-summit-left-096-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - White Flare Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-white-flare-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-16T18:50:49.396633+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
