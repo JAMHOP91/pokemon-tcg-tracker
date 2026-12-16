@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pincurchin 036/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/pincurchin-036-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Zorua 066/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/zorua-066-103-me06-delta-reign",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": 1.24
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$330.00",
+    "timestamp": "2026-12-16T22:40:48.702557+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
