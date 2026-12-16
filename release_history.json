@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Magmortar 107/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/magmortar-107-103-me06-delta-reign-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_d4f482ec-83c3-40db-b649-156aa3db91a5.jpg?v=1794541449",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Carvanha 061/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/carvanha-061-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435460503/Untitled+design+_1_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Pitch Black Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-16T15:20:52.936895+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
