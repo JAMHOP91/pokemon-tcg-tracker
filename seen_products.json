@@ -21,6 +21,9 @@
     "seen_ids": [
       "https://www.coolshit.co.nz/product/POKEMONDAY",
       "https://www.coolshit.co.nz/product/MegaRayquaza",
+      "https://www.coolshit.co.nz/product/POKEMONDAY",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
@@ -323,11 +326,11 @@
   "Cardtopia NZ": {
     "seen_ids": [
       "10218488725744",
-      "10070962241776",
       "10399800885488",
       "10383916269808",
       "10119290454256",
       "10393464865008",
+      "10070962241776",
       "10393465880816"
     ],
     "zero_streak": 0,
@@ -404,8 +407,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3123,6 +3126,8 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
+      "7037120610376",
+      "7139898785864",
       "7050592714824",
       "7037120610376",
       "7050593370184",
