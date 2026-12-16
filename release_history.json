@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Zinnia's Trust 131/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/zinnias-trust-131-103-me06-delta-reign-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_3d6cebec-8e58-4812-9d46-650de5150a7a.jpg?v=1794541450",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Thundurus 035/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/thundurus-035-103-me06-delta-reign",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "https://www.jbhifi.co.nz/cdn/shop/files/488389-Product-0-I-639307274406517851.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130826&amp;width=1200",
     "limit": "Limit 1 per order",
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
+    "price": "$40.00",
+    "timestamp": "2026-12-16T12:46:10.374397+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
