@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Giratina 045/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/giratina-045-103-me06-delta-reign-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_8ebfe531-b450-48ae-ac47-c14d8f9a362a.jpg?v=1794541451",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Aarune 139/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/aarune-139-103-me06-delta-reign-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG - Scarlet & Violet - Black Bolt & White Flare - Unova Heavy Hitters Premium Collection",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-scarlet-violet-black-bolt-white-flare-unova-heavy-hitters-premium-collection",
+    "price": "$220.00",
+    "timestamp": "2026-12-16T03:01:09.552116+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/668632_in_1000x1000_a8ac0b0c-5a66-4a41-9bb6-5cbf4a86e575.jpg?v=1797389699",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
