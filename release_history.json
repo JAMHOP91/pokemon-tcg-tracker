@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dragapult 089/195 (SWSH12: Silver Tempest)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/dragapult-089-195-swsh12-silver-tempest-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/45efd703-b4c3-4aa7-b4d7-b466161e7a16_20251017_large_1fe1871b-d436-4d93-a938-100cd76e86cb.jpg?v=1794542549",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Ariados 004/195 (SWSH12: Silver Tempest)  - Holofoil",
     "url": "https://cardbot.co.nz/products/ariados-004-195-swsh12-silver-tempest-holofoil",
     "price": "$0.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-17T05:16:33.627433+00:00",
     "priority": true,
     "image": "https://www.jbhifi.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130466&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2014 Delta Reign Blister",
+    "url": "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
+    "price": "$9.50",
+    "timestamp": "2026-12-17T05:20:56.852450+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/483598-Product-0-I-639228694804719669.jpg?height=630&amp;pad_color=ffffff&amp;v=1787272746&amp;width=1200",
     "limit": "Limit 1 per order",
     "seen_count": 1,
     "msrp_ratio": null
