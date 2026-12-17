@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Chi-Yu 059/084 (ME05: Pitch Black)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/chi-yu-059-084-me05-pitch-black-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Silvally 070/084 (ME05: Pitch Black)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/silvally-070-084-me05-pitch-black-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T03:45:58.870480+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Computer Search CLC 020/034 (Trading Card Game Classic)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/computer-search-clc-020-034-trading-card-game-classic-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260203_large_6be41eee-7735-4a62-96a1-4cfb30561cc3.jpg?v=1794542560",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Computer Search CLB 020/034 (Trading Card Game Classic)  - Holofoil",
     "url": "https://cardbot.co.nz/products/computer-search-clb-020-034-trading-card-game-classic-holofoil",
     "price": "$0.00",
@@ -11995,6 +11959,42 @@
     "timestamp": "2026-12-17T00:35:38.563795+00:00",
     "priority": false,
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG 30th Celebration Mini Tin",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-30th-celebration-mini-tin",
+    "price": "$29.99",
+    "timestamp": "2026-12-17T02:04:53.739713+00:00",
+    "priority": true,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/PokemonTCG30thCelebrationMiniTin.webp?v=1790741697",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$189.99",
+    "timestamp": "2026-12-17T02:04:53.739713+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonunovaheavyhitters.webp?v=1796772490",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Mega Forces Tin",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-forces-tin-pre-order",
+    "price": "$69.99",
+    "timestamp": "2026-12-17T02:04:53.739713+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": null
