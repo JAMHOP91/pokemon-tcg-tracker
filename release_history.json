@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Computer Search CLB 020/034 (Trading Card Game Classic)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/computer-search-clb-020-034-trading-card-game-classic-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/c9a69c88-b605-4325-aceb-0bb3ab8e6089_20240718_large_4b63e440-f4d3-46d9-ac9e-f2552e1625c4.jpg?v=1794542559",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Drops in the Ocean 021/034 (Trading Card Game Classic)  - Holofoil",
     "url": "https://cardbot.co.nz/products/drops-in-the-ocean-021-034-trading-card-game-classic-holofoil",
     "price": "$0.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-17T02:04:53.739713+00:00",
     "priority": false,
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Ascended Heroes Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-ascended-heroes-booster-pack",
+    "price": "$21.99",
+    "timestamp": "2026-12-17T02:20:48.151966+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_12.jpg?v=1794797509",
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": null
