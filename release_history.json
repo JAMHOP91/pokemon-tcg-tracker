@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Reuniclus 078/195 (SWSH12: Silver Tempest)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/reuniclus-078-195-swsh12-silver-tempest-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/b401f545-71e7-463b-9c44-c4d411e92e1c_20250207_large_54a5034d-2b74-4919-a877-5d02275fb5ec.jpg?v=1794542544",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dusknoir 062/172 (SWSH09: Brilliant Stars)  - Holofoil",
     "url": "https://cardbot.co.nz/products/dusknoir-062-172-swsh09-brilliant-stars-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "Pok\u00e9mon TCG Mega Forces Tin",
+    "url": "https://cardmasters.co.nz/products/pokemon-tcg-mega-forces-tin",
+    "price": "$55.00",
+    "timestamp": "2026-12-17T10:50:49.136073+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Forces-Tin_1444x630.webp?v=1796885266",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
