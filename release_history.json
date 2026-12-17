@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Professor Oak CLB 025/034 (Trading Card Game Classic)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/professor-oak-clb-025-034-trading-card-game-classic-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/c78df3f4-0185-47d1-9790-3c22ba414a25_20240718_large_d339f812-51d9-4a6c-affb-73877581698d.jpg?v=1794542557",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Scorching Charcoal 026/034 (Trading Card Game Classic)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/scorching-charcoal-026-034-trading-card-game-classic-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/6333c729-364c-4417-81d7-dae837d3f57c_20251031_large_ac6d8279-3488-40c8-bfaf-c47d85e9427b.jpg?v=1794542556",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Professor Oak CLV 024/034 (Trading Card Game Classic)  - Holofoil",
     "url": "https://cardbot.co.nz/products/professor-oak-clv-024-034-trading-card-game-classic-holofoil",
     "price": "$0.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": 1.24
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$189.99",
+    "timestamp": "2026-12-17T03:40:47.315362+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonunovaheavyhitters.webp?v=1796772490",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pok\u00e9mon TCG Mega Evolution Pitch Black ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-etb-preorder-ship-on-july-17-2026",
+    "price": "$125.00",
+    "timestamp": "2026-12-17T03:40:47.315362+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Elite_Trainer_Box.jpg?v=1777873130",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
   }
 ]
