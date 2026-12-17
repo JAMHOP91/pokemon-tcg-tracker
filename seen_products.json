@@ -326,6 +326,8 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10393465880816",
+      "10218488725744",
       "10070962241776",
       "10399800885488",
       "10383916269808",
@@ -408,8 +410,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2500,9 +2502,9 @@
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
       "8888685723671",
-      "9029914296343",
       "9041950081047",
-      "9141361606679"
+      "9141361606679",
+      "9029914296343"
     ],
     "zero_streak": 0,
     "warned": false,
