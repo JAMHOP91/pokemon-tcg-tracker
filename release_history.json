@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Drops in the Ocean 021/034 (Trading Card Game Classic)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/drops-in-the-ocean-021-034-trading-card-game-classic-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/e71d1cb9-fa2c-40be-9b3d-e9524f56a104_20251031_large_7eddee87-9717-4fd1-8e30-293a2dd5e70b.jpg?v=1794542558",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Professor Oak CLB 025/034 (Trading Card Game Classic)  - Holofoil",
     "url": "https://cardbot.co.nz/products/professor-oak-clb-025-034-trading-card-game-classic-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Delta Reign Booster Pack",
+    "url": "https://goblingames.nz/products/delta-reign-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-17T02:41:19.772927+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/712099.jpg?v=1790976400",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": 1.24
   }
 ]
