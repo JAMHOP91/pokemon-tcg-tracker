@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Masquerain 104/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/masquerain-104-103-me06-delta-reign-holofoil",
-    "price": "$7.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_d6a1e807-2706-4051-951f-206358af3822.jpg?v=1794541484",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Inkay 068/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/inkay-068-103-me06-delta-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster - x36 Boosters SEALED BOX",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-x36-boosters-sealed-box",
+    "price": "$368.00",
+    "timestamp": "2026-12-17T14:34:58.705546+00:00",
+    "priority": true,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/DeltaReignBooster-5.jpg?v=1793951856",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
