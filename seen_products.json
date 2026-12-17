@@ -363,6 +363,7 @@
   },
   "WP Games - Pokemon TCG": {
     "seen_ids": [
+      "9640491909359",
       "9811361923311",
       "9328351772911",
       "9811362316527",
@@ -408,8 +409,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
