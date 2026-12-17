@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Wimpod 010/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/wimpod-010-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_fde21a0f-7591-40e6-aac3-743b9f54b915.jpg?v=1794541481",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Jangmo-o 073/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/jangmo-o-073-103-me06-delta-reign",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 7,
     "msrp_ratio": 1.24
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-17T21:01:17.307597+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": 1.16
   }
 ]
