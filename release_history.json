@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dusknoir 062/172 (SWSH09: Brilliant Stars)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/dusknoir-062-172-swsh09-brilliant-stars-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/546633c8-a47f-49c9-8dbf-5da7edbc9aef_20250207_large_920db04c-fa63-4f14-82ea-278fb9802ded.jpg?v=1794542315",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Umbreon VMAX TG23/TG30 (SWSH09: Brilliant Stars Trainer Gallery)  - Holofoil",
     "url": "https://cardbot.co.nz/products/umbreon-vmax-tg23-tg30-swsh09-brilliant-stars-trainer-gallery-holofoil",
     "price": "$193.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Forces-Tin_1444x630.webp?v=1796885266",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Pitch Black Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-17T12:50:58.078092+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
