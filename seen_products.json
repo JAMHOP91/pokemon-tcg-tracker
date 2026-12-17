@@ -408,8 +408,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2143,6 +2143,13 @@
       "15421342253352",
       "10364438642984",
       "15522820981032",
+      "15522821046568",
+      "10364438642984",
+      "10365187621160",
+      "15421342122280",
+      "15421342187816",
+      "15522820915496",
+      "15421342253352",
       "10302410391848",
       "10132850377000",
       "15522821046568",
@@ -2297,8 +2304,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2316,6 +2323,8 @@
   },
   "Toy Time - Pokemon TCG": {
     "seen_ids": [
+      "9267015024838",
+      "8909649739974",
       "9266891882694",
       "9113204097222",
       "9210561986758",
@@ -2449,6 +2458,9 @@
   },
   "OCARE NZ - Pokemon TCG": {
     "seen_ids": [
+      "15605217788053",
+      "9152299892885",
+      "15488902693013",
       "15497093546133",
       "9345801978005",
       "15401415344277",
