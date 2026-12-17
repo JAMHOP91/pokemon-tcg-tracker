@@ -156,7 +156,9 @@
       "9231080751267",
       "9227332059299",
       "8850541740195",
-      "7409030103203"
+      "9032850505891",
+      "8856349376675",
+      "8668035317923"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -408,8 +410,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2434,8 +2436,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2893,6 +2895,7 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
+      "9173828796670",
       "9381118279934",
       "9173828796670",
       "9233032642814",
@@ -3120,6 +3123,8 @@
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
       "7050593370184",
+      "7050592714824",
+      "7139898785864",
       "7037120610376",
       "7037120020552",
       "7050592714824",
@@ -3144,9 +3149,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9149560815734",
       "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9149560815734"
     ],
     "zero_streak": 0,
     "warned": false,
