@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Shaymin 008/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/shaymin-008-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_d71e28f7-0e6f-4f03-8388-e2afbacd831a.jpg?v=1794541480",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Cyclizar 076/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/cyclizar-076-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_74bf666c-911f-4d7a-b352-28db41206b2a.jpg?v=1794541480",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Tauros 077/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/tauros-077-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_de761111-7d3d-4da3-8eb4-4e0d597caed7.jpg?v=1794541479",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pawmo 038/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/pawmo-038-103-me06-delta-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11962,41 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": 1.02
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2014 Delta Reign Blister 3 Pack",
+    "url": "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister-3-pack",
+    "price": "$30",
+    "timestamp": "2026-12-17T22:31:22.191138+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/483599-Product-0-I-639228685206142794.jpg?height=630&amp;pad_color=ffffff&amp;v=1787271908&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2014 Delta Reign Booster Bundle",
+    "url": "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-booster-bundle",
+    "price": "$57",
+    "timestamp": "2026-12-17T22:31:22.191138+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/483600-Product-0-I-639228686405404147.jpg?height=630&amp;pad_color=ffffff&amp;v=1787271906&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 0,
+    "msrp_ratio": 0.98
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
+    "price": "$315.00",
+    "timestamp": "2026-12-17T22:31:22.191138+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Delta_Reign_booster_box.jpg?v=1796892999",
+    "limit": null,
+    "seen_count": 12,
+    "msrp_ratio": 0.9
   }
 ]
