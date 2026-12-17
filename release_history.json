@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sun Seed 027/034 (Trading Card Game Classic)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/sun-seed-027-034-trading-card-game-classic-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260306_large_49eed70f-006d-4452-823e-28e5d8534e07.jpg?v=1794542552",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dragapult 089/195 (SWSH12: Silver Tempest)  - Holofoil",
     "url": "https://cardbot.co.nz/products/dragapult-089-195-swsh12-silver-tempest-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": "Maximum 6 per person",
     "seen_count": 7,
     "msrp_ratio": 1.03
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Three-Booster Blister",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32",
+    "timestamp": "2026-12-17T05:11:17.037670+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130466&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 1,
+    "msrp_ratio": null
   }
 ]
