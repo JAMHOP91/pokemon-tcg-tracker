@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Medicham 073/195 (SWSH12: Silver Tempest)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/medicham-073-195-swsh12-silver-tempest-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/122a82b8-30a4-49da-845b-2372719c2825_20250207_large_196f5501-8ffe-4a19-abb4-492ae9d3e679.jpg?v=1794542546",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Serena Secret 207/195 (SWSH12: Silver Tempest)  - Holofoil",
     "url": "https://cardbot.co.nz/products/serena-secret-207-195-swsh12-silver-tempest-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
+    "price": "$315.00",
+    "timestamp": "2026-12-17T09:34:58.543162+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Delta_Reign_booster_box.jpg?v=1796892999",
+    "limit": null,
+    "seen_count": 11,
+    "msrp_ratio": 0.9
   }
 ]
