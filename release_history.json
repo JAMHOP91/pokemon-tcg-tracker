@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Metagross 119/195 (SWSH12: Silver Tempest)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/metagross-119-195-swsh12-silver-tempest-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/4eaf1f9b-2090-488a-8421-39c4b8111423_20250207_large_3d088429-89b0-4652-bfd1-71e3f5df5c90.jpg?v=1794542547",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Radiant Tsareena 016/195 (SWSH12: Silver Tempest)  - Holofoil",
     "url": "https://cardbot.co.nz/products/radiant-tsareena-016-195-swsh12-silver-tempest-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 8,
     "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
+    "price": "$315.00",
+    "timestamp": "2026-12-17T07:35:06.960354+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Delta_Reign_booster_box.jpg?v=1796892999",
+    "limit": null,
+    "seen_count": 10,
+    "msrp_ratio": 0.9
   }
 ]
