@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dolliv 016/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/dolliv-016-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_3bf24ec2-0887-4165-b78b-581cb1851e33.jpg?v=1794541482",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Masquerain 003/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/masquerain-003-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "100 Pokemon Cards + Bonus",
+    "url": "https://cardmasters.co.nz/products/100-pokemon-cards",
+    "price": "$10.00",
+    "timestamp": "2026-12-17T19:11:01.900310+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
