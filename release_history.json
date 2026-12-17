@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Ariados 004/195 (SWSH12: Silver Tempest)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/ariados-004-195-swsh12-silver-tempest-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/679a5475-36d5-420c-a927-0c2cfbf5e36f_20250207_large_5091f2ad-2488-44bc-9d23-cd9e52e42db7.jpg?v=1794542550",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Metagross 119/195 (SWSH12: Silver Tempest)  - Holofoil",
     "url": "https://cardbot.co.nz/products/metagross-119-195-swsh12-silver-tempest-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "https://www.jbhifi.co.nz/cdn/shop/files/483598-Product-0-I-639228694804719669.jpg?height=630&amp;pad_color=ffffff&amp;v=1787272746&amp;width=1200",
     "limit": "Limit 1 per order",
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-17T06:11:06.460121+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
