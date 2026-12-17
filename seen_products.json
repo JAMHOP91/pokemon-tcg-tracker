@@ -501,7 +501,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-17T18:21:38.672118+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2297,8 +2297,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2894,6 +2894,7 @@
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
       "9381118279934",
+      "9233032642814",
       "9190592971006",
       "9233032642814",
       "9173828796670"
@@ -3144,9 +3145,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "9143106863222",
       "9149560815734",
-      "8231326056566",
-      "9143106863222"
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
