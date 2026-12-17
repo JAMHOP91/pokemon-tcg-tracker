@@ -3,6 +3,7 @@
     "seen_ids": [
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister"
     ],
@@ -443,9 +444,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8479841648836",
       "8584002666692",
-      "8693048377540",
-      "8479841648836"
+      "8693048377540"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -544,6 +545,9 @@
       "8118256566333",
       "8118255878205",
       "8129906802749",
+      "8118256566333",
+      "8118255878205",
+      "8130015068221",
       "8129992425533",
       "8130015068221",
       "8118257647677",
@@ -2222,6 +2226,7 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533436666019",
       "15533442891939",
       "15533436666019",
       "15533419954339",
@@ -2295,8 +2300,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2449,6 +2454,8 @@
     "seen_ids": [
       "9345801978005",
       "9285822251157",
+      "15497208692885",
+      "15605217788053",
       "15401415344277",
       "9152299892885",
       "15488902693013",
@@ -2671,7 +2678,8 @@
       "7853389774932",
       "10564313219156",
       "8063603605588",
-      "10170375307348"
+      "10564313219156",
+      "7853389774932"
     ],
     "zero_streak": 0,
     "warned": false,
