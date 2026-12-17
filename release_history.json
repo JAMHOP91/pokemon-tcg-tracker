@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Purrloin 064/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/purrloin-064-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_8d49108c-6b47-456a-ae9a-75e5163057fe.jpg?v=1794541481",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Pokemon Catcher 129/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/pokemon-catcher-129-103-me06-delta-reign-holofoil",
-    "price": "$7.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_d0e059bf-2b0d-4ab4-8236-0042d64f565f.jpg?v=1794541481",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Wimpod 010/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/wimpod-010-103-me06-delta-reign",
     "price": "$1.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Pitch Black Booster Pack",
+    "url": "https://goblingames.nz/products/pitch-black-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-17T20:40:46.119801+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Delta Reign Booster Pack",
+    "url": "https://goblingames.nz/products/delta-reign-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-17T20:40:46.119801+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/712099.jpg?v=1790976400",
+    "limit": null,
+    "seen_count": 7,
+    "msrp_ratio": 1.24
   }
 ]
