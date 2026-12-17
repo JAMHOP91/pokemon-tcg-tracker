@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Radiant Tsareena 016/195 (SWSH12: Silver Tempest)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/radiant-tsareena-016-195-swsh12-silver-tempest-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20c45081-6a56-4f25-85b7-4c11b3745ae6_20251031_large_b4ec7420-79cb-4e8e-84e9-9b032b3f215b.jpg?v=1794542547",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Medicham 073/195 (SWSH12: Silver Tempest)  - Holofoil",
     "url": "https://cardbot.co.nz/products/medicham-073-195-swsh12-silver-tempest-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 10,
     "msrp_ratio": 0.9
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "TEAL MASK OGERPON ex SPECIAL ILLUSTRATION - PSA 10",
+    "url": "https://cardmasters.co.nz/products/teal-mask-ogerpon-ex-special-illustration-psa-10",
+    "price": "$165.00",
+    "timestamp": "2026-12-17T07:50:52.891598+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/brMPHClcJEmAMAX7Z1OBMQ_1200x2008.jpg?v=1787651731",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
   }
 ]
