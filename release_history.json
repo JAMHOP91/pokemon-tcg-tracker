@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Serena Secret 207/195 (SWSH12: Silver Tempest)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/serena-secret-207-195-swsh12-silver-tempest-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/16790f47-2a18-4e41-b1fd-c7675a4bf9b3_20221110_large_556502e4-803c-40ff-9206-e7351b164536.jpg?v=1794542544",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Reuniclus 078/195 (SWSH12: Silver Tempest)  - Holofoil",
     "url": "https://cardbot.co.nz/products/reuniclus-078-195-swsh12-silver-tempest-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 11,
     "msrp_ratio": 0.9
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME05 Pitch Black Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-box-preorder-ship-on-july-17-2026",
+    "price": "$310.00",
+    "timestamp": "2026-12-17T10:46:45.967158+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
   }
 ]
