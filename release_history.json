@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Jangmo-o 073/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/jangmo-o-073-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_66fa695e-dd33-435d-965b-b69b8c59bb37.jpg?v=1794541480",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Shaymin 008/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/shaymin-008-103-me06-delta-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": 1.16
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign - Booster Pack",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-booster-pack",
+    "price": "$9.90",
+    "timestamp": "2026-12-17T21:40:43.813447+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/Screenshot2026-12-05130036.png?v=1796428864",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": 1.02
   }
 ]
