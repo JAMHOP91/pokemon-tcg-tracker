@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pawmo 038/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/pawmo-038-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_87268d18-a553-4c01-9116-88d558b7103d.jpg?v=1794541479",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Eevee 078/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/eevee-078-103-me06-delta-reign",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 12,
     "msrp_ratio": 0.9
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Three-Booster Blister",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32",
+    "timestamp": "2026-12-17T22:41:12.513636+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130466&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 2,
+    "msrp_ratio": null
   }
 ]
