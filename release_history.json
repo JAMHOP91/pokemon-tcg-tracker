@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Professor Oak CLV 024/034 (Trading Card Game Classic)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/professor-oak-clv-024-034-trading-card-game-classic-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/8f863ca7-3f24-4eb8-b4ff-8f43019fd272_20240718_large_117dbc7d-6349-490a-aaf2-3558e3b772a4.jpg?v=1794542555",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Pokemon Fan Club CLV 022/034 (Trading Card Game Classic)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/pokemon-fan-club-clv-022-034-trading-card-game-classic-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/dfad4f4a-0ad4-4d95-9821-115ea4ff8f6e_20240718_large_a01e12a1-457d-4446-81ac-5cda05a46daa.jpg?v=1794542554",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sun Seed 027/034 (Trading Card Game Classic)  - Holofoil",
     "url": "https://cardbot.co.nz/products/sun-seed-027-034-trading-card-game-classic-holofoil",
     "price": "$0.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Perfect Order Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-17T04:40:52.865700+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/PerfectOrder_BoosterBox.png?v=1774704201",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-17T04:40:52.865700+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
+    "limit": "Maximum 6 per person",
+    "seen_count": 7,
+    "msrp_ratio": 1.03
   }
 ]
