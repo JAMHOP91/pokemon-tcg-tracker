@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Magmar 020/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/magmar-020-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Inkay 068/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/inkay-068-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://static.wixstatic.com/media/6f86e7_d1ffc6f9841249b8aa3fecaef3cb95d0~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Pack | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-pack-pokemon-tcg",
+    "price": "$10.00",
+    "timestamp": "2026-12-18T22:10:47.388795+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
