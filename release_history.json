@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Miraidon 042/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/miraidon-042-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_08c84fe5-a7ef-4ac3-834c-7250e252413e.jpg?v=1794541473",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Cyclizar 076/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/cyclizar-076-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.00",
+    "timestamp": "2026-12-18T16:30:54.997630+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
