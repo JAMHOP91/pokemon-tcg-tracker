@@ -368,6 +368,7 @@
   "WP Games - Pokemon TCG": {
     "seen_ids": [
       "9811361923311",
+      "9640491909359",
       "9328351772911",
       "9640491909359",
       "9811362414831",
@@ -503,9 +504,9 @@
       "https://hobbymaster.co.nz/products/product/47232",
       "https://hobbymaster.co.nz/products/product/47972"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-18T12:11:07.765306+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2297,8 +2298,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3127,6 +3128,7 @@
     "seen_ids": [
       "7139898785864",
       "7037120610376",
+      "7050593370184",
       "7050592714824",
       "7050593370184",
       "7037120020552"
