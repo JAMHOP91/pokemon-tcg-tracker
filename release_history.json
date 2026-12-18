@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Electabuzz 030/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/electabuzz-030-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_109cdd3f-7f25-469d-826d-79e89080392b.jpg?v=1794541476",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Hypno 044/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/hypno-044-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_e5d7ce9d-ac9f-4e18-981b-9c2b71a01084.jpg?v=1794541475",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Delibird 079/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/delibird-079-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Pitch Black Single Pack",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-pitch-black-single-pack",
+    "price": "$9.90",
+    "timestamp": "2026-12-18T06:10:54.437216+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/2318353445.jpg?v=1784500677",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Kayou My Little Pony Trading Card Game: Hearth's Warming Eve Foil Booster Pack",
+    "url": "https://toytime.co.nz/products/kayou-my-little-pony-trading-card-game-hearths-warming-eve-foil-booster-pack",
+    "price": "$7.20",
+    "timestamp": "2026-12-18T06:10:54.437216+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/mlp.png?v=1796946880",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
