@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Delibird 079/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/delibird-079-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_93509dfc-9d70-4f23-ab60-76ec22e8031c.jpg?v=1794541475",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Smoliv 015/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/smoliv-015-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_755a3a8f-9985-4eb7-8423-10f802cc6d04.jpg?v=1794541474",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pawmi 037/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/pawmi-037-103-me06-delta-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "http://toytime.co.nz/cdn/shop/files/mlp.png?v=1796946880",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME05 Pitch Black Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-box-preorder-ship-on-july-17-2026",
+    "price": "$310.00",
+    "timestamp": "2026-12-18T07:01:27.884838+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
+    "price": "$340.00",
+    "timestamp": "2026-12-18T07:01:27.884838+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
