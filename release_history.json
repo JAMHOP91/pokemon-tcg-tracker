@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Jolteon 032/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/jolteon-032-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pincurchin 036/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/pincurchin-036-103-me06-delta-reign",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-18T20:40:48.758591+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
+    "limit": "Maximum 6 per person",
+    "seen_count": 8,
+    "msrp_ratio": 1.03
   }
 ]
