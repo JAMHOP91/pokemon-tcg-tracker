@@ -412,8 +412,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3123,6 +3123,7 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
+      "7139898785864",
       "7037120020552",
       "7050592714824",
       "7037120610376",
@@ -3149,8 +3150,8 @@
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
       "8231326056566",
-      "9149560815734",
-      "9143106863222"
+      "9143106863222",
+      "9149560815734"
     ],
     "zero_streak": 0,
     "warned": false,
