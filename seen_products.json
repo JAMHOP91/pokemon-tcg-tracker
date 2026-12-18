@@ -331,6 +331,9 @@
   "Cardtopia NZ": {
     "seen_ids": [
       "10393464865008",
+      "10218488725744",
+      "10383916269808",
+      "10070962241776",
       "10393465880816",
       "10218488725744",
       "10119290454256",
@@ -503,9 +506,9 @@
       "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/46975"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-18T13:46:42.554291+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2297,8 +2300,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3151,8 +3154,8 @@
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
       "9143106863222",
-      "8231326056566",
-      "9149560815734"
+      "9149560815734",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
