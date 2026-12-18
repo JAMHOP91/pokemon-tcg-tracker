@@ -412,8 +412,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -449,9 +449,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8584002666692",
       "8693048377540",
-      "8479841648836"
+      "8479841648836",
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -503,9 +503,9 @@
       "https://hobbymaster.co.nz/products/product/46975",
       "https://hobbymaster.co.nz/products/product/48238"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-18T09:41:01.385648+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2592,6 +2592,16 @@
       "15471048098099",
       "10112184385776",
       "15563163631923",
+      "10171547386096",
+      "15471516385587",
+      "10112184385776",
+      "15471048098099",
+      "15563214782771",
+      "10171578286320",
+      "9982539989232",
+      "10171572912368",
+      "10112141295856",
+      "15563206132019",
       "10112186188016",
       "10112141295856",
       "15472579871027",
@@ -2677,6 +2687,8 @@
       "8063603605588",
       "10564313219156",
       "10170361905236",
+      "10564313219156",
+      "8063603605588",
       "10170166575188"
     ],
     "zero_streak": 0,
