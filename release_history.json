@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Hypno 044/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/hypno-044-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_4d35d9be-a020-4c54-ab1a-475e5fe7770c.jpg?v=1794541474",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Mantine 025/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/mantine-025-103-me06-delta-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 7,
     "msrp_ratio": 1.03
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$199.99",
+    "timestamp": "2026-12-18T12:04:42.268904+00:00",
+    "priority": false,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Unova-Heavy-Hitters-Premium-Collection.webp?v=1795672474",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
   }
 ]
