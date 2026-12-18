@@ -410,8 +410,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -448,8 +448,8 @@
   "TCG Collector NZ": {
     "seen_ids": [
       "8479841648836",
-      "8693048377540",
-      "8584002666692"
+      "8584002666692",
+      "8693048377540"
     ],
     "zero_streak": 0,
     "warned": false,
