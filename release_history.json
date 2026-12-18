@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Ariados 059/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/ariados-059-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_fc459f72-47c8-45dc-a7ce-5d7794ddc248.jpg?v=1794541473",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Hypno 044/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/hypno-044-103-me06-delta-reign",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 9,
     "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-18T10:10:44.537726+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
+    "limit": null,
+    "seen_count": 7,
+    "msrp_ratio": 1.03
   }
 ]
