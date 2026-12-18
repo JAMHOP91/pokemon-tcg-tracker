@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Kyogre 026/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/kyogre-026-103-me06-delta-reign-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_e72a6a18-556d-4cd5-82ae-c4597b0e526b.jpg?v=1794541476",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Pawmot 039/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/pawmot-039-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_bc602c9c-c7e6-4add-be99-1166874b5684.jpg?v=1794541476",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Tornadus 085/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/tornadus-085-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_dc3c524c-ec99-4556-a135-cffe6eed347e.jpg?v=1794541475",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Combee 006/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/combee-006-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11961,42 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Forces Tin - Mega Dragonite ex",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-mega-forces-tin-mega-dragonite-ex",
+    "price": "$58.00",
+    "timestamp": "2026-12-18T05:10:46.653704+00:00",
+    "priority": false,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/Pokemon_TCG__Mega_Forces_Tin-1.jpg?v=1797569599",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Forces Tin - Mega Zeraora ex",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-mega-zeraora-ex",
+    "price": "$58.00",
+    "timestamp": "2026-12-18T05:10:46.653704+00:00",
+    "priority": false,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/Pokemon_TCG__Mega_Forces_Tin.jpg?v=1797569953",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Forces Tin - Mega Darkrai ex",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-mega-forces-tin-mega-darkrai-ex",
+    "price": "$58.00",
+    "timestamp": "2026-12-18T05:10:46.653704+00:00",
+    "priority": false,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/Pokemon_TCG__Mega_Forces_Tin-2.jpg?v=1797570172",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
