@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pawmi 037/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/pawmi-037-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_72a045a8-b00c-4ce4-b488-52195ed7b3d2.jpg?v=1794541475",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Vespiquen 007/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/vespiquen-007-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_b5fc42aa-cfab-47d6-941c-42a2ae0cd39a.jpg?v=1794541474",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Sandslash 050/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/sandslash-050-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_5c23db59-a565-429d-b48f-4f06e122874d.jpg?v=1794541474",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Swablu 081/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/swablu-081-103-me06-delta-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11995,6 +11959,42 @@
     "timestamp": "2026-12-18T07:05:09.100418+00:00",
     "priority": false,
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG Collector NZ",
+    "title": "Pokemon TCG: Mega Evolution: Pitch Black Booster Box *Sealed*",
+    "url": "https://tcgcollectornz.com/products/pokemon-tcg-pitch-black-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-18T07:16:47.460311+00:00",
+    "priority": false,
+    "image": "http://tcgcollectornz.com/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Display_EN-750x1024.jpg?v=1777783295",
+    "limit": "LIMITED TO 1 PER HOUSEHOLD",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-18T07:16:47.460311+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
+    "limit": null,
+    "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - White Flare Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-white-flare-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-18T07:16:47.460311+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": null
