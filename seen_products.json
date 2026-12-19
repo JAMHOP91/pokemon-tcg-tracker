@@ -447,8 +447,8 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8584002666692",
       "8693048377540",
+      "8584002666692",
       "8479841648836"
     ],
     "zero_streak": 0,
@@ -2674,9 +2674,9 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
+      "10170166575188",
       "10170361905236",
-      "8063603605588",
-      "10170166575188"
+      "8063603605588"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3056,7 +3056,8 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-booster-blister-pack",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-sylveon-ex-box",
-      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack"
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3152,9 +3153,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
+      "9149560815734",
       "8231326056566",
-      "9149560815734"
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
