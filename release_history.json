@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Nidoqueen 057/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/nidoqueen-057-103-me06-delta-reign-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Legendary Pyroduct (Left) 094/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/legendary-pyroduct-left-094-103-me06-delta-reign",
     "price": "$4.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - Black Bolt Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-black-bolt-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-19T03:20:43.836361+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
