@@ -23,6 +23,9 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/POKEMONDAY",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
       "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
@@ -410,8 +413,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -503,7 +506,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-19T05:16:33.818032+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2295,8 +2298,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2594,7 +2597,17 @@
       "15563214782771",
       "10099042582768",
       "10171547386096",
-      "15472603496755"
+      "9982539989232",
+      "10099042582768",
+      "15471516385587",
+      "10171572912368",
+      "9599898976496",
+      "10112179831024",
+      "10111551209712",
+      "15471093776691",
+      "15563206132019",
+      "15471458222387",
+      "15472579871027"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2895,6 +2908,7 @@
     "seen_ids": [
       "9190592971006",
       "9173828796670",
+      "9190592971006",
       "9381118279934",
       "9233032642814"
     ],
