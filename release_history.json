@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Azurill 115/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/azurill-115-103-me06-delta-reign-holofoil",
-    "price": "$16.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sableye 060/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/sableye-060-103-me06-delta-reign",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": 0.97
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Blister Booster Pack",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
+    "price": "$15.00",
+    "timestamp": "2026-12-19T23:10:50.833369+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/beffc4_7022311f8cad4a2dad2d385cf557b316~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
   }
 ]
