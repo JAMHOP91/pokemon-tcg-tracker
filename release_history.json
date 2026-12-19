@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Arcanine 019/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/arcanine-019-103-me06-delta-reign-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Floragato 013/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/floragato-013-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435460587/Untitled+design+_3_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Kpop Demon Hunters Series 2 Classic Edition Gold Booster Pack",
+    "url": "https://toytime.co.nz/products/kpop-demon-hunters-series-2-classic-edition-gold-booster-pack",
+    "price": "$4.95",
+    "timestamp": "2026-12-19T12:40:48.433037+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/kkpop.png?v=1796950676",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
