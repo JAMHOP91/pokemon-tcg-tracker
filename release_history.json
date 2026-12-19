@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Floragato 013/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/floragato-013-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Wimpod 010/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/wimpod-010-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Zinnia's Trust 103/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/zinnias-trust-103-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Lumiose City Mini Tin",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-lumiose-city-mini-tin",
+    "price": "$22.99",
+    "timestamp": "2026-12-19T12:01:04.699708+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://otakumart.co.nz/products/pokemon-tcg-valentine-s-box",
+    "price": "$36.00",
+    "timestamp": "2026-12-19T12:01:04.699708+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
