@@ -1,6 +1,8 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister-3-pack",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
@@ -410,8 +412,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2455,7 +2457,9 @@
       "15497059926165",
       "15558399131797",
       "9152299892885",
-      "15401330835605",
+      "15401415344277",
+      "9285822251157",
+      "15497059926165",
       "15605217788053",
       "15488902693013",
       "15401415344277",
@@ -2676,7 +2680,6 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "10170361905236",
       "10564313219156",
       "10170166575188",
       "8063603605588"
@@ -3204,6 +3207,10 @@
       "15375120433522",
       "15375120302450",
       "15375120466290",
+      "15375120302450",
+      "15374854095218",
+      "15173465637234",
+      "15375120433522",
       "15375120236914",
       "15173465637234",
       "15375120269682",
