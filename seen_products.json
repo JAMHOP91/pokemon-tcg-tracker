@@ -1,6 +1,8 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
+      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister-3-pack",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister-3-pack",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
@@ -370,7 +372,10 @@
       "9328351772911",
       "9388711182575",
       "9811362414831",
-      "9640491909359"
+      "9811362316527",
+      "9811361923311",
+      "9328351772911",
+      "9388711182575"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -501,9 +506,9 @@
       "https://hobbymaster.co.nz/products/product/46975",
       "https://hobbymaster.co.nz/products/product/46974"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-19T11:46:31.297457+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -550,7 +555,8 @@
       "8118255878205",
       "8118257647677",
       "8130032828477",
-      "8118256566333",
+      "8130015068221",
+      "8129906802749",
       "8129992425533",
       "8130001633341"
     ],
@@ -2222,6 +2228,8 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533442891939",
+      "15533419954339",
       "15533410287779",
       "15533442891939",
       "15533436666019",
@@ -2672,9 +2680,9 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "10170166575188",
       "10170361905236",
-      "8063603605588"
+      "8063603605588",
+      "10170166575188"
     ],
     "zero_streak": 0,
     "warned": false,
