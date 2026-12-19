@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Talonflame ex 088/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/talonflame-ex-088-103-me06-delta-reign-holofoil",
-    "price": "$15.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Azurill 115/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/azurill-115-103-me06-delta-reign-holofoil",
     "price": "$16.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 11,
     "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Delta Reign Booster Box",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box-pre-order-copy",
+    "price": "$337.50",
+    "timestamp": "2026-12-19T22:01:19.602421+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/images_1_83b2d140-e02d-46a3-8df2-137eaf016a47.jpg?v=1792032128",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": 0.97
   }
 ]
