@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Liepard 065/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/liepard-065-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Cacnea 004/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/cacnea-004-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Nidoqueen 057/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/nidoqueen-057-103-me06-delta-reign-reverse-holofoil",
     "price": "$2.00",
@@ -11997,6 +11973,30 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "#31 Cleffa - Pok\u00e9mon League (February 2001) - WotC Black Star Promo",
+    "url": "https://thegametree.co.nz/products/cleffa-pokemon-league-february-2001-wotc-black-star-promo",
+    "price": "$36.98",
+    "timestamp": "2026-12-19T02:41:09.303468+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/products/31.png?v=1649200906",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME05 Pitch Black Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-box-preorder-ship-on-july-17-2026",
+    "price": "$310.00",
+    "timestamp": "2026-12-19T02:41:09.303468+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
