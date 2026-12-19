@@ -2676,10 +2676,10 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "10564313219156",
-      "10170361905236",
       "10170166575188",
-      "8063603605588"
+      "10564313219156",
+      "8063603605588",
+      "10170361905236"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2966,6 +2966,9 @@
       "8069235998838",
       "9206471262326",
       "8069235933302",
+      "7962983399542",
+      "8069235998838",
+      "7977004859510",
       "7852324159606",
       "8026242416758",
       "8004611539062",
@@ -3038,6 +3041,7 @@
   "Big Potato Collectibles - Pokemon Sealed": {
     "seen_ids": [
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-sealed-booster-box-36",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-booster-pack",
