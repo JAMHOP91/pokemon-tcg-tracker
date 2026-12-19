@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Purrloin 064/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/purrloin-064-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Mega Golurk ex 047/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/mega-golurk-ex-047-103-me06-delta-reign-holofoil",
-    "price": "$4.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Heatmor 024/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/heatmor-024-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/jRu988owoUSgu55vLsce2A_4de7d673-71c0-4be4-8ee4-d90c42f5c5ed_1200x2021.jpg?v=1792811920",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2014 Delta Reign Blister 3 Pack",
+    "url": "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister-3-pack",
+    "price": "$30",
+    "timestamp": "2026-12-19T17:10:43.198955+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/483599-Product-0-I-639228685206142794.jpg?height=630&amp;pad_color=ffffff&amp;v=1787271908&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Display (Box)",
+    "url": "https://goblingames.nz/products/perfect-order-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-19T17:10:43.198955+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
