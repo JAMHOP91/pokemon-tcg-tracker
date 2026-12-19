@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Grisham 093/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/grisham-093-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Jellicent 028/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/jellicent-028-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
     "limit": null,
     "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Ascended Heroes Focused Fighters Premium Collection",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-ascended-heroes-focused-fighters-premium-collection",
+    "price": "$225.00",
+    "timestamp": "2026-12-19T05:41:19.796192+00:00",
+    "priority": false,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/AscendedHeroesFocusedFightersPremiumCollection.jpg?v=1794007388",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
