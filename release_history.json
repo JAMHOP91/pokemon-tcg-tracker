@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Fletchinder 087/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/fletchinder-087-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Tate and Liza's Training 102/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/tate-and-lizas-training-102-103-me06-delta-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-19T04:46:12.277021+00:00",
     "priority": false,
     "image": "http://sealedandslabbed.co.nz/cdn/shop/files/ObsidianFlamesBooster1webp.webp?v=1755044394",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pokemon: Scarlet & Violet: Paldea Evolved: Sealed Booster Pack (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-scarlet-violet-paldea-evolved-sealed-booster-pack-english-1",
+    "price": "$27.99",
+    "timestamp": "2026-12-19T04:50:55.207655+00:00",
+    "priority": false,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/Paldea_Evolved_Booster_Pack_1_avif.avif?v=1797655857",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
