@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Heatmor 024/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/heatmor-024-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Legendary Trench (Right) 099/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/legendary-trench-right-099-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Custom Vest 091/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/custom-vest-091-103-me06-delta-reign",
     "price": "$1.00",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-19T17:10:43.198955+00:00",
     "priority": false,
     "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-19T17:40:51.338418+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
+    "limit": null,
+    "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Chaos Rising Booster Pack",
+    "url": "https://goblingames.nz/products/chaos-rising-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-19T17:40:51.338418+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": null
