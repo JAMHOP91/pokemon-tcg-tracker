@@ -410,8 +410,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -501,9 +501,9 @@
       "https://hobbymaster.co.nz/products/product/47974",
       "https://hobbymaster.co.nz/products/product/46976"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-19T01:46:26.920687+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -549,6 +549,9 @@
       "8129906802749",
       "8129992425533",
       "8130001633341",
+      "8118257647677",
+      "8118255878205",
+      "8118256566333",
       "8130015068221",
       "8130032828477",
       "8118255878205",
@@ -2899,10 +2902,10 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9173828796670",
-      "9190592971006",
       "9233032642814",
-      "9381118279934"
+      "9381118279934",
+      "9190592971006",
+      "9173828796670"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3151,8 +3154,8 @@
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
       "9149560815734",
-      "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
