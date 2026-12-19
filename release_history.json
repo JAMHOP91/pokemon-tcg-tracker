@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Floragato 013/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/floragato-013-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Pincurchin 109/103 (ME06: Delta Reign)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/pincurchin-109-103-me06-delta-reign-holofoil",
-    "price": "$7.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Darkrai 063/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/darkrai-063-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "http://toytime.co.nz/cdn/shop/files/kkpop.png?v=1796950676",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Pok\u00e9mon Day 2027 Collection | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/pokemon-day-2027-collection-pokemon-tcg",
+    "price": "$36.00",
+    "timestamp": "2026-12-19T14:41:08.092788+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.00",
+    "timestamp": "2026-12-19T14:41:08.092788+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
+    "limit": null,
+    "seen_count": 10,
     "msrp_ratio": null
   }
 ]
