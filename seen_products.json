@@ -5,7 +5,7 @@
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister-3-pack"
+      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -332,6 +332,7 @@
       "10399800885488",
       "10383916269808",
       "10393465880816",
+      "10399800885488",
       "10218488725744",
       "10393464865008",
       "10070962241776"
@@ -365,6 +366,9 @@
   },
   "WP Games - Pokemon TCG": {
     "seen_ids": [
+      "9811362316527",
+      "9811362414831",
+      "9811361923311",
       "9328351772911",
       "9811362316527",
       "9811361923311",
@@ -2432,8 +2436,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3129,7 +3133,7 @@
       "7050592714824",
       "7139898785864",
       "7050593370184",
-      "7037120610376"
+      "7139898785864"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3150,9 +3154,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9149560815734",
       "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9149560815734"
     ],
     "zero_streak": 0,
     "warned": false,
