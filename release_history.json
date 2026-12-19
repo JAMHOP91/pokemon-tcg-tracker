@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Custom Vest 091/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/custom-vest-091-103-me06-delta-reign",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sharpedo 062/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/sharpedo-062-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Blister",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+    "price": "$9.50",
+    "timestamp": "2026-12-19T18:40:51.402035+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488386-Product-0-I-639307268405364604.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130408&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
