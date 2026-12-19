@@ -51,6 +51,10 @@
     "seen_ids": [
       "7330101330069",
       "7330100445333",
+      "7330101330069",
+      "7330099200149",
+      "7330088353941",
+      "7439107129493",
       "7439125512341",
       "7330088353941",
       "7330099200149",
@@ -447,6 +451,7 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8693048377540",
       "8584002666692",
       "8693048377540",
       "8479841648836"
@@ -501,9 +506,9 @@
       "https://hobbymaster.co.nz/products/product/47431",
       "https://hobbymaster.co.nz/products/product/47975"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-19T10:40:57.220799+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2222,6 +2227,7 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533458948259",
       "15533436666019",
       "15533458948259",
       "15533419954339",
@@ -2891,7 +2897,6 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9381118279934",
       "9190592971006",
       "9173828796670",
       "9233032642814"
