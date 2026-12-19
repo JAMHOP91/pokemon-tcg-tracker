@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Legendary Pyroduct (Left) 094/103 (ME06: Delta Reign)",
-    "url": "https://cardbot.co.nz/products/legendary-pyroduct-left-094-103-me06-delta-reign",
-    "price": "$4.00",
-    "timestamp": "2026-11-13T04:01:26.345802+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Fletchinder 087/103 (ME06: Delta Reign)",
     "url": "https://cardbot.co.nz/products/fletchinder-087-103-me06-delta-reign",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pokemon: Scarlet & Violet: Obsidian Flames: Sealed Booster Pack (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-scarlet-violet-obsidian-flames-sealed-booster-pack-english",
+    "price": "$23.99",
+    "timestamp": "2026-12-19T04:46:12.277021+00:00",
+    "priority": false,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/ObsidianFlamesBooster1webp.webp?v=1755044394",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
