@@ -410,8 +410,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2499,7 +2499,10 @@
       "8888685723671",
       "9029914296343",
       "9141376155671",
-      "9041950081047"
+      "9141361606679",
+      "9041950081047",
+      "8888685723671",
+      "9029914296343"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2893,6 +2896,7 @@
     "seen_ids": [
       "9173828796670",
       "9233032642814",
+      "9190592971006",
       "9381118279934",
       "9190592971006"
     ],
@@ -3198,6 +3202,9 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
+      "15375120302450",
+      "15375120433522",
+      "15375120236914",
       "15286962356594",
       "15375120302450",
       "15374854095218",
