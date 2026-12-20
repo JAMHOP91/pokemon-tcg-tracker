@@ -256,8 +256,8 @@
   },
   "TCG NZ": {
     "seen_ids": [
-      "https://www.tcgnz.co.nz/product-page/pre-order-pokemon-tcg-sv-unova-mini-tin-sealed-box-8-tins",
-      "https://www.tcgnz.co.nz/product-page/pre-order-pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-enhanced-booster-box",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-chaos-rising-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-binder-collection",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-phantasmal-flames-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-2-pack-blister",
@@ -2495,6 +2495,7 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
+      "9041950081047",
       "9141376155671",
       "9041950081047",
       "8888685723671",
@@ -2933,7 +2934,7 @@
       "9530379600149",
       "9690402259221",
       "9577428353301",
-      "9690403602709"
+      "9530379600149"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3131,10 +3132,10 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7050592714824",
-      "7050593370184",
       "7139898785864",
+      "7050592714824",
       "7037120020552",
+      "7050593370184",
       "7037120610376"
     ],
     "zero_streak": 0,
@@ -3156,6 +3157,7 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "8231326056566",
       "9143106863222",
       "8231326056566",
       "9149560815734"
