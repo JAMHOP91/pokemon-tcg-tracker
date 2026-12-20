@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dragapult ex 165/131 (SV: Prismatic Evolutions)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/dragapult-ex-165-131-sv-prismatic-evolutions-holofoil",
-    "price": "$175.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/d66154f3-d9dd-4555-9cc2-3579730375cd_20250807_large_ecf10979-38a7-4606-a3ab-76be8e4e9ebf.jpg?v=1794542661",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Bloodmoon Ursaluna 054/131 (SV: Prismatic Evolutions)  - Holofoil",
     "url": "https://cardbot.co.nz/products/bloodmoon-ursaluna-054-131-sv-prismatic-evolutions-holofoil",
     "price": "$2.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-20T10:21:09.277888+00:00",
     "priority": false,
     "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: 30th Celebration Binder Collection Box",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-binder-collection-box",
+    "price": "$180.00",
+    "timestamp": "2026-12-20T11:21:58.517030+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/beffc4_f519452fd3304186be1c2647bc6cb519~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
