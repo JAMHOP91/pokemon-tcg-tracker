@@ -499,9 +499,9 @@
       "https://hobbymaster.co.nz/products/product/47431",
       "https://hobbymaster.co.nz/products/product/47438"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-20T03:46:26.759192+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -546,7 +546,6 @@
       "8130015068221",
       "8118257647677",
       "8118255878205",
-      "8130001633341",
       "8129992425533",
       "8118256566333",
       "8129906802749",
@@ -2670,8 +2669,8 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "8063603605588",
       "10170361905236",
+      "8063603605588",
       "10170166575188"
     ],
     "zero_streak": 0,
@@ -3200,6 +3199,7 @@
       "15374854095218",
       "15375120236914",
       "15286962356594",
+      "15286962225522",
       "15375120302450",
       "15426383839602",
       "15286962225522",
