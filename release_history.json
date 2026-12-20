@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dialga 020/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/dialga-020-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260225_large_48a6ba22-9bc1-42ff-a3ae-d55c84aaf2d4.jpg?v=1794543432",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Palkia 004/025 (Celebrations)  - Holofoil",
     "url": "https://cardbot.co.nz/products/palkia-004-025-celebrations-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Three-Booster Blister",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32",
+    "timestamp": "2026-12-20T05:10:46.163806+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130466&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
