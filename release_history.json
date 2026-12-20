@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Professors Research Professor Magnolia 62/73 (Champion's Path)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/professors-research-professor-magnolia-62-73-champions-path-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/988adaa0-1fa9-47fc-a8c3-788d20183d8f_20240726_large_26c2a2c6-d9a4-4cdb-979c-7a7054304a16.jpg?v=1794543970",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Centiskorch 10/73 (Champion's Path)  - Holofoil",
     "url": "https://cardbot.co.nz/products/centiskorch-10-73-champions-path-holofoil",
     "price": "$2.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-20T20:36:59.797137+00:00",
     "priority": true,
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-30th-celebration-mini-tin-lapras.jpg?v=1795916256",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "My Little Pony Friendship Eternal Fun Moments Collector Cards Series 4 - Assorted",
+    "url": "https://toytime.co.nz/products/my-little-pony-friendship-eternal-fun-moments-collector-cards-series-4-assorted",
+    "price": "$4.95",
+    "timestamp": "2026-12-20T21:20:48.968693+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/mlp3.png?v=1796947320",
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
