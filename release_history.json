@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Cosmog 013/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/cosmog-013-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/d29955ae-80b0-4f67-b1e3-18f3062de558_20251031_large_2bf172d5-75bb-4a21-8c13-09484c268423.jpg?v=1794543428",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Ho-Oh 001/025 (Celebrations)  - Holofoil",
     "url": "https://cardbot.co.nz/products/ho-oh-001-025-celebrations-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Booster",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolutions-4-chaos-rising-booster",
+    "price": "$9.99",
+    "timestamp": "2026-12-20T07:21:10.571389+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
