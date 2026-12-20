@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Lugia 022/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/lugia-022-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260302_large_2902b76b-97fe-4a38-b36a-180b7bd73987.jpg?v=1794543434",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Professors Research Professor Oak 023/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/professors-research-professor-oak-023-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/15031bf4-4299-4865-85da-9cd2a308a262_20251031_large_35b90c70-d06c-46ea-9fd0-ff9dec1e7937.jpg?v=1794543432",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Yveltal 019/025 (Celebrations)  - Holofoil",
     "url": "https://cardbot.co.nz/products/yveltal-019-025-celebrations-holofoil",
     "price": "$0.00",
@@ -11997,6 +11973,30 @@
     "image": "https://static.wixstatic.com/media/6f86e7_d1ffc6f9841249b8aa3fecaef3cb95d0~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$330.00",
+    "timestamp": "2026-12-20T01:34:25.650233+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution: Pitch Black - Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-20T01:34:25.650233+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
