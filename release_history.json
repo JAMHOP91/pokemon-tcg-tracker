@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pawmot 034/094 (ME02: Phantasmal Flames)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/pawmot-034-094-me02-phantasmal-flames-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260310_large_d94b2203-d778-4ab5-97f6-d7511112f1a1.jpg?v=1794542861",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dragapult ex 165/131 (SV: Prismatic Evolutions)  - Holofoil",
     "url": "https://cardbot.co.nz/products/dragapult-ex-165-131-sv-prismatic-evolutions-holofoil",
     "price": "$175.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 7,
     "msrp_ratio": 1.16
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Elite Trainer Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-elite-trainer-box-pokemon-tcg",
+    "price": "$120.00",
+    "timestamp": "2026-12-20T10:21:09.277888+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
