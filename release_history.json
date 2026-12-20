@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Scrafty 42/73 (Champion's Path)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/scrafty-42-73-champions-path-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/139b2113-eedc-4172-b033-935a7e6e2f67_20240726_large_67025b48-50c0-4fea-91d5-0991f3355266.jpg?v=1794543972",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Zygarde 28/73 (Champion's Path)  - Holofoil",
     "url": "https://cardbot.co.nz/products/zygarde-28-73-champions-path-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
+    "price": "$340.00",
+    "timestamp": "2026-12-20T20:24:10.670550+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
