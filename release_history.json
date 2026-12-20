@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Bloodmoon Ursaluna 054/131 (SV: Prismatic Evolutions)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/bloodmoon-ursaluna-054-131-sv-prismatic-evolutions-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/f5402492-47df-40e2-812e-3ec8290535eb_20250116_large_5b52eb01-36ac-491b-9722-ef6b7e035309.jpg?v=1794542657",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Archaludon 070/131 (SV: Prismatic Evolutions)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/archaludon-070-131-sv-prismatic-evolutions-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/0ed24085-f807-4343-9f33-98fb7a64f9f0_20250223_large_aeba9abc-b843-4131-bd19-26c205cffbb2.jpg?v=1794542657",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Leafeon ex 144/131 (SV: Prismatic Evolutions)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/leafeon-ex-144-131-sv-prismatic-evolutions-holofoil",
-    "price": "$595.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/648df5f0-bd6c-4775-b90b-ac7809b13956_20250807_large_74611cb3-325c-41e6-aa80-fdf3a235d009.jpg?v=1794542656",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Whimsicott 008/131 (SV: Prismatic Evolutions)  - Holofoil",
     "url": "https://cardbot.co.nz/products/whimsicott-008-131-sv-prismatic-evolutions-holofoil",
     "price": "$2.00",
@@ -11997,6 +11961,42 @@
     "image": "https://static.wixstatic.com/media/beffc4_f519452fd3304186be1c2647bc6cb519~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-20T11:34:30.276006+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
+    "limit": null,
+    "seen_count": 11,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - White Flare Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-white-flare-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-20T11:34:30.276006+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
+    "limit": null,
+    "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution-Pitch Black Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
+    "price": "$9.95",
+    "timestamp": "2026-12-20T11:34:30.276006+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
+    "limit": null,
+    "seen_count": 11,
     "msrp_ratio": null
   }
 ]
