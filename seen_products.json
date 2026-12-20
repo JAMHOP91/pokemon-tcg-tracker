@@ -410,8 +410,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -483,6 +483,14 @@
       "https://hobbymaster.co.nz/products/product/48238",
       "https://hobbymaster.co.nz/products/product/46971",
       "https://hobbymaster.co.nz/products/product/47236",
+      "https://hobbymaster.co.nz/products/product/47438",
+      "https://hobbymaster.co.nz/products/product/47431",
+      "https://hobbymaster.co.nz/products/product/47232",
+      "https://hobbymaster.co.nz/products/product/48260",
+      "https://hobbymaster.co.nz/products/product/48259",
+      "https://hobbymaster.co.nz/products/product/47223",
+      "https://hobbymaster.co.nz/products/product/47973",
+      "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/45463",
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/47974",
@@ -2141,6 +2149,11 @@
   "MetaLife - Pokemon TCG": {
     "seen_ids": [
       "15402635297064",
+      "15522820981032",
+      "10365187621160",
+      "10364438642984",
+      "15522820915496",
+      "15432829272360",
       "15522821046568",
       "15522820981032",
       "10364438642984",
@@ -2495,10 +2508,10 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
       "9141361606679",
-      "9029914296343",
       "9141376155671",
+      "8888685723671",
+      "9029914296343",
       "9041950081047"
     ],
     "zero_streak": 0,
@@ -2894,6 +2907,7 @@
       "9381118279934",
       "9173828796670",
       "9190592971006",
+      "9173828796670",
       "9233032642814"
     ],
     "zero_streak": 0,
