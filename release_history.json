@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Friends in Galar 140/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/friends-in-galar-140-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776402035198_66dd341a-b1b0-4fcd-ad04-3711a163b137_1776402035198.webp?v=1794545190",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Nosepass 073/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/nosepass-073-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776400844338_2c9ccc0c-5191-4dc8-a6ec-d93a8f0257f2_1776400844338.webp?v=1794545189",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Klang 103/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/klang-103-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11973,30 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-20T23:44:37.617459+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
+    "limit": "Maximum 6 per person",
+    "seen_count": 9,
+    "msrp_ratio": 1.04
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "Pokemon TCG - Single Cards",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-single-cards-1",
+    "price": "$3.00",
+    "timestamp": "2026-12-20T23:44:37.617459+00:00",
+    "priority": false,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/high_146a164c-dfb2-45cd-bbee-e9c4ada78fe4.png?v=1795830250",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
