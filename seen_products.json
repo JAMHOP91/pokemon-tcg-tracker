@@ -153,6 +153,8 @@
       "8856349376675",
       "8668035317923",
       "9231080751267",
+      "7545847873699",
+      "7409030103203",
       "15460958896291",
       "9231224963235",
       "15593381888163",
@@ -270,6 +272,10 @@
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-perfect-order-booster-box",
       "https://www.tcgnz.co.nz/product-page/pokemon-tcg-team-rocket-tin",
       "https://www.tcgnz.co.nz/product-page/pre-order-pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-heroes-mini-tin",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-three-booster-blister",
+      "https://www.tcgnz.co.nz/product-page/pokemon-tcg-team-rocket-tin",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-enhanced-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-binder-collection",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-checklane-blister",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-heroes-mini-tin",
@@ -445,9 +451,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8584002666692",
       "8693048377540",
-      "8479841648836"
+      "8479841648836",
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2922,6 +2928,7 @@
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
       "9667703275797",
+      "9690402259221",
       "9530379600149",
       "9577428353301",
       "9690403602709",
