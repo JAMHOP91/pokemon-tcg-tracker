@@ -410,8 +410,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -501,9 +501,9 @@
       "https://hobbymaster.co.nz/products/product/48260",
       "https://hobbymaster.co.nz/products/product/47975"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-20T02:01:21.032409+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -550,6 +550,9 @@
       "8118257647677",
       "8129992425533",
       "8118256566333",
+      "8118255878205",
+      "8130032828477",
+      "8130015068221",
       "8130001633341",
       "8130032828477",
       "8129906802749"
@@ -2295,8 +2298,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3198,6 +3201,8 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
+      "15375120302450",
+      "15375120236914",
       "15286962225522",
       "15375120269682",
       "15286962356594",
