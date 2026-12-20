@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Centiskorch 10/73 (Champion's Path)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/centiskorch-10-73-champions-path-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/dac7fccd-6acf-41da-a529-cacb8b64f669_20240726_large_e03b33b4-e583-4a10-a2b8-f382908b1a6d.jpg?v=1794543968",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Landorus 110/191 (SV08: Surging Sparks)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/landorus-110-191-sv08-surging-sparks-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/3f24257d-559f-43ab-b9e0-76e308de2628_20241107_large_b68bbb4e-1cb1-4438-af65-e5a05dd28692.jpg?v=1794543710",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon Center TCG: Fusion Strike Elite Trainer Box",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-center-tcg-fusion-strike-elite-trainer-box",
-    "price": "$990.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_c98074ce6da545c4933fad6a4f770f23~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 6,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Friends in Galar 140/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/friends-in-galar-140-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11961,42 @@
     "image": "http://toytime.co.nz/cdn/shop/files/mlp3.png?v=1796947320",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG NZ",
+    "title": "Pokemon TCG: Mega Charizard X ex Ultra-Premium Collection",
+    "url": "https://www.tcgnz.co.nz/product-page/pre-order-pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection",
+    "price": "$420.00",
+    "timestamp": "2026-12-20T22:40:43.477282+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/f9a8f0_adf10d1241fb45658ad9175e27997b48~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG NZ",
+    "title": "Pokemon TCG SV: Unova Mini Tin Sealed Box (8 Tins)",
+    "url": "https://www.tcgnz.co.nz/product-page/pre-order-pokemon-tcg-sv-unova-mini-tin-sealed-box-8-tins",
+    "price": "$240.00",
+    "timestamp": "2026-12-20T22:40:43.477282+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/f9a8f0_a551f70f3ac644ab8a30e551617a376f~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": "limited to 1 per household",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - White Flare Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-white-flare-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-20T22:40:43.477282+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
