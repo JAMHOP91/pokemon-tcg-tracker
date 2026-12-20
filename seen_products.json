@@ -332,6 +332,8 @@
       "10070962241776",
       "10393464865008",
       "10399800885488",
+      "10393464865008",
+      "10070962241776",
       "10218488725744"
     ],
     "zero_streak": 0,
@@ -364,6 +366,9 @@
   "WP Games - Pokemon TCG": {
     "seen_ids": [
       "9811362316527",
+      "9388711182575",
+      "9640491909359",
+      "9811362414831",
       "9328351772911",
       "9388711182575",
       "9811361923311",
@@ -499,9 +504,9 @@
       "https://hobbymaster.co.nz/products/product/45463",
       "https://hobbymaster.co.nz/products/product/48259"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-20T10:11:06.115237+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -546,7 +551,6 @@
       "8118257647677",
       "8130015068221",
       "8130032828477",
-      "8130001633341",
       "8118255878205",
       "8129992425533",
       "8118256566333",
@@ -764,6 +768,7 @@
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-three-booster-blister-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-case-of-boxes-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-complete-set-of-products-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-flowing-fists-elite-trainer-box-sealed-case-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-pok\u00e9mon-day-2027-collection-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
@@ -2293,8 +2298,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2497,6 +2502,9 @@
       "8888685723671",
       "9141376155671",
       "9041950081047",
+      "8888685723671",
+      "9141361606679",
+      "9141376155671",
       "9029914296343"
     ],
     "zero_streak": 0,
