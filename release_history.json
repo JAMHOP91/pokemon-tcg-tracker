@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Cosmoem 014/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/cosmoem-014-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/3ec9eb35-cc8f-48b5-85a3-ee7258e5c88f_20251031_large_7a24b5c5-7267-419f-92d8-e3b21ef75beb.jpg?v=1794543428",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Genesect 008/094 (ME02: Phantasmal Flames)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/genesect-008-094-me02-phantasmal-flames-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260309_large_f9b9c269-6ba7-4078-8f8d-6b599ad919f3.jpg?v=1794542862",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Ambipom 079/094 (ME02: Phantasmal Flames)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/ambipom-079-094-me02-phantasmal-flames-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260205_large_7a9135ef-ad2a-45ac-a186-217d91a62975.jpg?v=1794542862",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pawmot 034/094 (ME02: Phantasmal Flames)  - Holofoil",
     "url": "https://cardbot.co.nz/products/pawmot-034-094-me02-phantasmal-flames-holofoil",
     "price": "$2.00",
@@ -11998,5 +11962,41 @@
     "limit": null,
     "seen_count": 9,
     "msrp_ratio": 1.24
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG Mega Forces Tin (All 3)",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-forces-tin",
+    "price": "$150.00",
+    "timestamp": "2026-12-20T10:06:25.929032+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Forces_Tin.jpg?v=1797239097",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
+    "price": "$315.00",
+    "timestamp": "2026-12-20T10:06:25.929032+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Delta_Reign_booster_box.jpg?v=1796892999",
+    "limit": null,
+    "seen_count": 13,
+    "msrp_ratio": 0.91
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-20T10:06:25.929032+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
+    "limit": null,
+    "seen_count": 7,
+    "msrp_ratio": 1.16
   }
 ]
