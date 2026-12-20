@@ -1,10 +1,10 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
+      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -368,7 +368,10 @@
       "9328351772911",
       "9811361923311",
       "9388711182575",
-      "9640491909359"
+      "9811361923311",
+      "9640491909359",
+      "9328351772911",
+      "9811362316527"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -499,9 +502,9 @@
       "https://hobbymaster.co.nz/products/product/46971",
       "https://hobbymaster.co.nz/products/product/47051"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-20T08:31:08.279782+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2450,6 +2453,7 @@
       "9285822251157",
       "15497093546133",
       "15497059926165",
+      "15401330835605",
       "15488902693013",
       "15401415344277",
       "15401330835605",
@@ -2670,8 +2674,8 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "8063603605588",
       "10170361905236",
+      "8063603605588",
       "10170166575188"
     ],
     "zero_streak": 0,
@@ -2889,6 +2893,7 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
+      "9173828796670",
       "9381118279934",
       "9233032642814",
       "9173828796670",
@@ -3148,6 +3153,7 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "8231326056566",
       "9143106863222",
       "8231326056566",
       "9149560815734"
