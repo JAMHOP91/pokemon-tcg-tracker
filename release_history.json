@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Lycanroc 30/73 (Champion's Path)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/lycanroc-30-73-champions-path-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260217_large_5b75945d-ddc2-496d-a7d2-7a8ffb18c86e.jpg?v=1794543975",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Galarian Obstagoon 37/73 (Champion's Path)  - Holofoil",
     "url": "https://cardbot.co.nz/products/galarian-obstagoon-37-73-champions-path-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/4_2Ot1hWAUC43Vw3io7lUA_1200x2008.jpg?v=1792809038",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$350.00",
+    "timestamp": "2026-12-20T16:04:32.700072+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
