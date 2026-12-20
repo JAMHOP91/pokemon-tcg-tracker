@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Mega Gardevoir ex 178/132 (ME01: Mega Evolution)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/mega-gardevoir-ex-178-132-me01-mega-evolution-holofoil",
-    "price": "$367.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260206_large_f52dce5b-0ec5-45a3-aaa1-4459825292d3.jpg?v=1794544039",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Lycanroc 30/73 (Champion's Path)  - Holofoil",
     "url": "https://cardbot.co.nz/products/lycanroc-30-73-champions-path-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "PONCHO PIKACHU RAYQUAZA - PSA 9 - (PICK UP ONLY)",
+    "url": "https://cardmasters.co.nz/products/poncho-pikachu-rayquaza-psa-9",
+    "price": "$15000.00",
+    "timestamp": "2026-12-20T14:40:43.578244+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/4_2Ot1hWAUC43Vw3io7lUA_1200x2008.jpg?v=1792809038",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
