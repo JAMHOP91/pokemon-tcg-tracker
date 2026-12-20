@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Groudon 017/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/groudon-017-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/430418c1-8cbd-47ac-8028-59ec8f8977a0_20251031_large_e13dab92-c953-4635-9fa2-d6160ebafb38.jpg?v=1794543433",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Solgaleo 021/025 (Celebrations)  - Holofoil",
     "url": "https://cardbot.co.nz/products/solgaleo-021-025-celebrations-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435460287/Untitled+design.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Pack",
+    "url": "https://goblingames.nz/products/perfect-order-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-20T03:40:46.293735+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
