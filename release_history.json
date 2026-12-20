@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Yveltal 019/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/yveltal-019-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20251129_large_a0a9524f-de32-4aaa-b05c-be8192e3e45a.jpg?v=1794543433",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Groudon 017/025 (Celebrations)  - Holofoil",
     "url": "https://cardbot.co.nz/products/groudon-017-025-celebrations-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
+    "price": "NZ$360.00",
+    "timestamp": "2026-12-20T02:40:43.371865+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460287/Untitled+design.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
