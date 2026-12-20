@@ -408,8 +408,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2889,7 +2889,6 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9233032642814",
       "9173828796670",
       "9381118279934",
       "9190592971006"
@@ -3148,9 +3147,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "9143106863222",
       "9149560815734",
-      "8231326056566",
-      "9143106863222"
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
