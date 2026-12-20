@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Xerneas 012/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/xerneas-012-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/68e6e4d4-1237-4bad-af0c-f362c8ca022c_20251031_large_b6720b49-6346-47a5-8219-d05cbbd9ca35.jpg?v=1794543431",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Kyogre 003/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/kyogre-003-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260306_large_24b837ce-53a4-4cf5-bef7-596a197711bc.jpg?v=1794543430",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Zekrom 010/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/zekrom-010-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260225_large_09988dfe-6ef1-4d2b-9e56-4f363cc73a7f.jpg?v=1794543430",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Reshiram 002/025 (Celebrations)  - Holofoil",
     "url": "https://cardbot.co.nz/products/reshiram-002-025-celebrations-holofoil",
     "price": "$0.00",
@@ -11998,5 +11962,41 @@
     "limit": null,
     "seen_count": 7,
     "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2014 Delta Reign Blister",
+    "url": "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
+    "price": "$9.50",
+    "timestamp": "2026-12-20T06:01:01.758236+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/483598-Product-0-I-639228694804719669.jpg?height=630&amp;pad_color=ffffff&amp;v=1787272746&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG 2PK Blisters - Zarude",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-2pk-blisters-zarude",
+    "price": "$29.90",
+    "timestamp": "2026-12-20T06:01:01.758236+00:00",
+    "priority": false,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/PokemonTCG2PKBlisters-Zarude-1.jpg?v=1794005706",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: 30th Celebration Booster Bundle",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box-1",
+    "price": "$180.00",
+    "timestamp": "2026-12-20T06:01:01.758236+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/beffc4_9db19f8b01fa46d7b97b5b6865546d24~mv2.avif/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": 3.11
   }
 ]
