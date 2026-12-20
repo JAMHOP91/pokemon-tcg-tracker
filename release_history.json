@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Scrafty 42/73 (Champion's Path)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/scrafty-42-73-champions-path-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/139b2113-eedc-4172-b033-935a7e6e2f67_20240726_large_67025b48-50c0-4fea-91d5-0991f3355266.jpg?v=1794543972",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Zygarde 28/73 (Champion's Path)  - Holofoil",
     "url": "https://cardbot.co.nz/products/zygarde-28-73-champions-path-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-20T20:18:43.929765+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
+    "limit": null,
+    "seen_count": 12,
     "msrp_ratio": null
   }
 ]
