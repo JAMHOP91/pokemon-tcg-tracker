@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Solgaleo 021/025 (Celebrations)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/solgaleo-021-025-celebrations-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:15:58.074378+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/80136a2b-bbdd-43d3-af7b-3100347f0cd5_20251031_large_ebb112c6-c24e-41af-aa99-6718cee0db7f.jpg?v=1794543431",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dialga 020/025 (Celebrations)  - Holofoil",
     "url": "https://cardbot.co.nz/products/dialga-020-025-celebrations-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Elite Trainer Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-elite-trainer-box-pokemon-tcg",
+    "price": "$120.00",
+    "timestamp": "2026-12-20T04:04:28.675235+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
