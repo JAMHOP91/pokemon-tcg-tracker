@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Zygarde 28/73 (Champion's Path)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/zygarde-28-73-champions-path-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/f10d6780-c1ee-4df0-941b-0e874dfd532f_20240726_large_84a5c1ca-e970-41be-b9b7-c2d67d0f429e.jpg?v=1794543971",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Professors Research Professor Magnolia 62/73 (Champion's Path)  - Holofoil",
     "url": "https://cardbot.co.nz/products/professors-research-professor-magnolia-62-73-champions-path-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration Mini Tin (Lapras)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-mini-tin-lapras",
+    "price": "$42.00",
+    "timestamp": "2026-12-20T20:36:59.797137+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-30th-celebration-mini-tin-lapras.jpg?v=1795916256",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
