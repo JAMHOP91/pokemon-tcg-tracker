@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Galarian Obstagoon 37/73 (Champion's Path)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/galarian-obstagoon-37-73-champions-path-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:31:33.892487+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/dea98866-7bed-4a15-95ea-5d8e4efd63f0_20240726_large_ebf266b3-8f5e-4245-8d29-b67f2fbb5c4d.jpg?v=1794543973",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Scrafty 42/73 (Champion's Path)  - Holofoil",
     "url": "https://cardbot.co.nz/products/scrafty-42-73-champions-path-holofoil",
     "price": "$2.00",
@@ -11993,6 +11981,18 @@
     "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
     "price": "$350.00",
     "timestamp": "2026-12-20T16:04:32.700072+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists 3-Booster Blister | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-3-booster-blister-pokemon-tcg",
+    "price": "$32.00",
+    "timestamp": "2026-12-20T16:10:45.558216+00:00",
     "priority": false,
     "image": null,
     "limit": null,
