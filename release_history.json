@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Staraptor 119/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/staraptor-119-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776401789654_36bbd836-484d-4d86-9c97-881cdc61079b_1776401789654.webp?v=1794545186",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Beartic 043/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/beartic-043-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Moonlit-Tin-Mega-Clefable_EN_grande.jpg?v=1776291366",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$199.99",
+    "timestamp": "2026-12-21T02:16:30.628431+00:00",
+    "priority": false,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Unova-Heavy-Hitters-Premium-Collection.webp?v=1795672474",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
