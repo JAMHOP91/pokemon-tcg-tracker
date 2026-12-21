@@ -1,6 +1,30 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
+    "title": "Beartic 043/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
+    "url": "https://cardbot.co.nz/products/beartic-043-172-swsh09-brilliant-stars-reverse-holofoil",
+    "price": "$0.00",
+    "timestamp": "2026-11-13T04:46:05.041970+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1776400472452_559c0d20-498d-4b75-8add-32065afdee3f_1776400472452.webp?v=1794545185",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Acerola's Premonition 129/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
+    "url": "https://cardbot.co.nz/products/acerolas-premonition-129-172-swsh09-brilliant-stars-reverse-holofoil",
+    "price": "$0.00",
+    "timestamp": "2026-11-13T04:46:05.041970+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1776401887229_0803d168-2e3a-478b-9e0e-1b8b340b5def_1776401887229.webp?v=1794545186",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
     "title": "Barry 130/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/barry-130-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11956,7 +11980,7 @@
     "title": "Pok\u00e9mon TCG Unova Heavy Hitters Premium Collection",
     "url": "https://ocare.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
     "price": "$199.99",
-    "timestamp": "2026-12-21T02:27:14.378911+00:00",
+    "timestamp": "2026-12-21T02:50:19.947239+00:00",
     "priority": false,
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Unova-Heavy-Hitters-Premium-Collection.webp?v=1795672474",
     "limit": null,
@@ -11964,39 +11988,15 @@
     "msrp_ratio": null
   },
   {
-    "site": "JB Hi-Fi NZ",
-    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Three-Booster Blister",
-    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-    "price": "$32",
-    "timestamp": "2026-12-21T02:35:13.672419+00:00",
-    "priority": true,
-    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130466&amp;width=1200",
-    "limit": "Limit 1 per order",
-    "seen_count": 5,
-    "msrp_ratio": null
-  },
-  {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
-    "price": "$359.99",
-    "timestamp": "2026-12-21T02:35:13.672419+00:00",
-    "priority": true,
-    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
-    "limit": "Maximum 6 per person",
-    "seen_count": 10,
-    "msrp_ratio": 1.04
-  },
-  {
-    "site": "Cool Shit - Pokemon",
-    "title": "View Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection (PRE-ORDER)",
-    "url": "https://www.coolshit.co.nz/product/POKEMONDAY",
-    "price": "NZ$45.00",
-    "timestamp": "2026-12-21T02:40:48.794808+00:00",
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Moonlight Tin (Single, Assorted)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-moonlight-tin-single-assorted",
+    "price": "$49.99",
+    "timestamp": "2026-12-21T02:50:19.947239+00:00",
     "priority": false,
-    "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Moonlit-Tin-Mega-Clefable_EN_grande.jpg?v=1776291366",
     "limit": null,
-    "seen_count": 4,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
