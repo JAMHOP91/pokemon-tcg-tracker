@@ -326,6 +326,8 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10383916269808",
+      "10218488725744",
       "10393465880816",
       "10070962241776",
       "10218488725744",
@@ -490,6 +492,10 @@
       "https://hobbymaster.co.nz/products/product/46976",
       "https://hobbymaster.co.nz/products/product/48238",
       "https://hobbymaster.co.nz/products/product/47972",
+      "https://hobbymaster.co.nz/products/product/47051",
+      "https://hobbymaster.co.nz/products/product/46971",
+      "https://hobbymaster.co.nz/products/product/47975",
+      "https://hobbymaster.co.nz/products/product/47974",
       "https://hobbymaster.co.nz/products/product/48258",
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/47438",
@@ -2319,7 +2325,8 @@
       "9266858164422",
       "9266866847942",
       "9267015024838",
-      "8789885321414"
+      "9266891882694",
+      "9266858164422"
     ],
     "zero_streak": 0,
     "warned": false,
