@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Crushing Gloves 133/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/crushing-gloves-133-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776664592421_244c1fbe-f585-4e54-8db9-0d33b93eb49e_1776664592421.webp?v=1794544663",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Peony 150/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/peony-150-198-swsh06-chilling-reign-reverse-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Station - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Unova Heavy Hitters Premium Collection",
+    "url": "https://hobbystation.co.nz/pokemon-tcg-unova-heavy-hitters-premium-collection/",
+    "price": "$164.35",
+    "timestamp": "2026-12-21T21:51:58.139681+00:00",
+    "priority": false,
+    "image": "https://cdn11.bigcommerce.com/s-afq6npz/products/30732/images/81266/Unova-Heavy-Hitters-Premium-Collection_EN__95120.1796780219.220.220.jpg?c=2",
+    "limit": "Max purchase: 2 units",
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
