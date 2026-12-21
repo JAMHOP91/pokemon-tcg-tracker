@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Marnie's Pride 145/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/marnies-pride-145-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776402122304_08ccb750-0f00-48fe-a979-c6746e5ea5b1_1776402122304.webp?v=1794545187",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Riolu 078/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/riolu-078-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776400942313_866bdcec-2b92-4eb5-baaf-8f81d0dc16eb_1776400942313.webp?v=1794545187",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Choice Belt 135/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/choice-belt-135-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 3,
     "msrp_ratio": 4.66
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$189.99",
+    "timestamp": "2026-12-21T00:46:21.597443+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonunovaheavyhitters.webp?v=1796772490",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Pack",
+    "url": "https://goblingames.nz/products/perfect-order-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-21T00:46:21.597443+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 7,
+    "msrp_ratio": null
   }
 ]
