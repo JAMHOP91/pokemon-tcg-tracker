@@ -408,8 +408,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2143,6 +2143,10 @@
       "15421342253352",
       "15522820915496",
       "10213422137640",
+      "15522820981032",
+      "10365187621160",
+      "15522821046568",
+      "15421342253352",
       "15402635297064",
       "15432829272360",
       "15522821046568",
@@ -2455,7 +2459,12 @@
       "15401330835605",
       "15497093546133",
       "9152299892885",
-      "15497132540053"
+      "15401415344277",
+      "15488902693013",
+      "15497132540053",
+      "15401330835605",
+      "15489103822997",
+      "15558399131797"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3133,7 +3142,10 @@
       "7139898785864",
       "7037120610376",
       "7050593370184",
-      "7050592714824"
+      "7037120020552",
+      "7050592714824",
+      "7139898785864",
+      "7037120610376"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3154,9 +3166,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
       "9149560815734",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
