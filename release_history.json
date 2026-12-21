@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Galarian Chestplate 141/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/galarian-chestplate-141-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776664697592_7c1ca04a-40cb-4956-ab7b-d7896d70eb86_1776664697592.webp?v=1794544663",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Snover 009/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/snover-009-198-swsh06-chilling-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.metalife.co.nz/cdn/shop/files/N0FYJjc6mk9ZYNN0eU9MlmNVuoEZnrmJYtG3ztBQ.jpg?v=1768788602",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "[PRE-ORDER] Pokemon TCG - Mega Evolution 7 Flowing Fists Elite Trainer Box",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-7-flowing-fists-elite-trainer-box",
+    "price": "$136.00",
+    "timestamp": "2026-12-21T22:31:00.134494+00:00",
+    "priority": true,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_E2_80_94Flowing-Fists-Elite-Trainer-Box_EN.jpg?v=1795838848",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
