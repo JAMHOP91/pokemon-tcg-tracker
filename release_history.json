@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Crabrawler 084/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/crabrawler-084-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776664163431_d167b0f4-06ec-4e18-b838-0c4cb36165bb_1776664163431.webp?v=1794544667",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Crabominable 085/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/crabominable-085-198-swsh06-chilling-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pokemon TCG 30th Celebration Ultra Premium Day/Night Collection",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-daynight-collection",
+    "price": "$699.99",
+    "timestamp": "2026-12-21T09:36:59.773282+00:00",
+    "priority": true,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Night-Collection-1.png?v=1793248626",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
