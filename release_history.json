@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Galarian Yamask 082/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/galarian-yamask-082-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776664139757_9b67ff38-f48f-4848-b9c3-a0fefa60f443_1776664139757.webp?v=1794544665",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Whirlipede 106/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/whirlipede-106-198-swsh06-chilling-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/30thboosterpack.jpg?v=1794797395",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Blister",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+    "price": "$9.50",
+    "timestamp": "2026-12-21T13:50:49.496804+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488386-Product-0-I-639307268405364604.jpg?height=630&amp;pad_color=ffffff&amp;v=1795130408&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
