@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Crabominable 085/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/crabominable-085-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776664177930_44148149-b175-4fec-9581-2ee20d6c87e3_1776664177930.webp?v=1794544665",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Siebold 153/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/siebold-153-198-swsh06-chilling-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Night-Collection-1.png?v=1793248626",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
+    "price": "$340.00",
+    "timestamp": "2026-12-21T09:40:46.854684+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
