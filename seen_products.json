@@ -408,8 +408,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -479,6 +479,17 @@
     "seen_ids": [
       "https://hobbymaster.co.nz/products/product/47232",
       "https://hobbymaster.co.nz/products/product/47236",
+      "https://hobbymaster.co.nz/products/product/45463",
+      "https://hobbymaster.co.nz/products/product/47232",
+      "https://hobbymaster.co.nz/products/product/48260",
+      "https://hobbymaster.co.nz/products/product/47051",
+      "https://hobbymaster.co.nz/products/product/47439",
+      "https://hobbymaster.co.nz/products/product/47973",
+      "https://hobbymaster.co.nz/products/product/48258",
+      "https://hobbymaster.co.nz/products/product/46973",
+      "https://hobbymaster.co.nz/products/product/47431",
+      "https://hobbymaster.co.nz/products/product/47223",
+      "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/46976",
       "https://hobbymaster.co.nz/products/product/48260",
       "https://hobbymaster.co.nz/products/product/46975",
@@ -2578,6 +2589,10 @@
       "15472579871027",
       "10171547386096",
       "10171572912368",
+      "15471516385587",
+      "10112179831024",
+      "15472603496755",
+      "15471048098099",
       "9982539989232",
       "10112184385776",
       "15563163631923",
@@ -2897,6 +2912,7 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
+      "9381118279934",
       "9233032642814",
       "9190592971006",
       "9173828796670",
