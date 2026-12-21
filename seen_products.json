@@ -1,7 +1,7 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+      "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
@@ -328,6 +328,7 @@
     "seen_ids": [
       "10399800885488",
       "10119290454256",
+      "10383916269808",
       "10218488725744",
       "10393465880816",
       "10383916269808",
@@ -363,7 +364,6 @@
   },
   "WP Games - Pokemon TCG": {
     "seen_ids": [
-      "9811362316527",
       "9388711182575",
       "9811361923311",
       "9328351772911",
@@ -408,8 +408,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2293,8 +2293,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3207,6 +3207,9 @@
       "15375120269682",
       "15375120433522",
       "15374854095218",
+      "15375120236914",
+      "15375120302450",
+      "15173465637234",
       "15286962225522",
       "15375120236914",
       "15375120466290",
