@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Justified Gloves 143/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/justified-gloves-143-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776664713906_d75f8be4-5d9c-4e4b-9053-26d74b21d2cf_1776664713906.webp?v=1794544664",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Doctor 134/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/doctor-134-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776664604428_c05ac1fb-91ae-45d3-a183-331b89736cc5_1776664604428.webp?v=1794544663",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Golett 065/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/golett-065-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776663935636_b71e79f7-4b5d-485f-a11b-09a7c1152f4b_1776663935636.webp?v=1794544663",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Single Strike Scroll of Piercing 154/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/single-strike-scroll-of-piercing-154-198-swsh06-chilling-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11962,41 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Master - Pokemon",
+    "title": "PITCH BLACK: BOOSTER BOX",
+    "url": "https://hobbymaster.co.nz/products/product/47223",
+    "price": "$430.00",
+    "timestamp": "2026-12-21T21:22:57.165819+00:00",
+    "priority": false,
+    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Master - Pokemon",
+    "title": "CHAOS RISING - MEGA ZYGARDE EX PREMIUM COLLECTION",
+    "url": "https://hobbymaster.co.nz/products/product/46976",
+    "price": "$150.00 $200.00",
+    "timestamp": "2026-12-21T21:22:57.165819+00:00",
+    "priority": false,
+    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
+    "price": "$315.00",
+    "timestamp": "2026-12-21T21:22:57.165819+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Delta_Reign_booster_box.jpg?v=1796892999",
+    "limit": null,
+    "seen_count": 15,
+    "msrp_ratio": 0.91
   }
 ]
