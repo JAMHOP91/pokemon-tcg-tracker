@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Klang 103/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/klang-103-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776401502583_3c4bf5e4-a852-4217-a27e-cd5351ca5c70_1776401502583.webp?v=1794545189",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Professors Research Professor Rowan 147/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/professors-research-professor-rowan-147-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.metalife.co.nz/cdn/shop/files/high_146a164c-dfb2-45cd-bbee-e9c4ada78fe4.png?v=1795830250",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - White Flare Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-white-flare-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-21T00:01:03.025231+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
+    "limit": null,
+    "seen_count": 10,
     "msrp_ratio": null
   }
 ]
