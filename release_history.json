@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Acerola's Premonition 129/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/acerolas-premonition-129-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776401887229_0803d168-2e3a-478b-9e0e-1b8b340b5def_1776401887229.webp?v=1794545186",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Barry 130/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/barry-130-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": "Maximum 6 per person",
     "seen_count": 10,
     "msrp_ratio": 1.04
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/POKEMONDAY",
+    "price": "NZ$45.00",
+    "timestamp": "2026-12-21T02:40:48.794808+00:00",
+    "priority": false,
+    "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
   }
 ]
