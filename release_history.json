@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Professors Research Professor Rowan 147/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/professors-research-professor-rowan-147-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776402158198_e451e2e3-a1ea-4a10-bf72-6caf746bbe43_1776402158198.webp?v=1794545189",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Klink 102/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/klink-102-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Pitch Black Booster Box",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-pitch-black-booster-box-pre-order-17-7-2026",
+    "price": "$324.00",
+    "timestamp": "2026-12-21T00:16:50.465413+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/712845506_122203714544471322_1472360028819368492_n.jpg?v=1780891415",
+    "limit": "LIMIT 1 PER PERSON",
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
