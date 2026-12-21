@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Bombirdier 071/084 (ME05: Pitch Black)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/bombirdier-071-084-me05-pitch-black-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1783704595577_large_ce9df273-9b2b-4f79-bfbe-251658d492a3.jpg?v=1794544965",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Cranidos 044/084 (ME05: Pitch Black)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/cranidos-044-084-me05-pitch-black-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 14,
     "msrp_ratio": 0.91
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2014 Delta Reign Blister",
+    "url": "https://www.jbhifi.co.nz/products/trading-card-game-pokemon-tcg-mega-evolution-delta-reign-blister",
+    "price": "$9.50",
+    "timestamp": "2026-12-21T06:01:14.766488+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/483598-Product-0-I-639228694804719669.jpg?height=630&amp;pad_color=ffffff&amp;v=1787272746&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 4,
+    "msrp_ratio": null
   }
 ]
