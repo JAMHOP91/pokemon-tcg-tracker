@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Cranidos 044/084 (ME05: Pitch Black)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/cranidos-044-084-me05-pitch-black-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1783704593680_large_bd90ff5f-589b-48b1-86e2-d6a085f457a7.jpg?v=1794544966",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Primeape 043/084 (ME05: Pitch Black)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/primeape-043-084-me05-pitch-black-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://www.jbhifi.co.nz/cdn/shop/files/483598-Product-0-I-639228694804719669.jpg?height=630&amp;pad_color=ffffff&amp;v=1787272746&amp;width=1200",
     "limit": "Limit 1 per order",
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pokemon TCG Mega Evolution Ascended Heroes Elite Trainer Box",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$249.99",
+    "timestamp": "2026-12-21T06:40:59.218101+00:00",
+    "priority": true,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Ascended-Heroes-Elite-Trainer-Box.png?v=1771481732",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
