@@ -326,6 +326,7 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
+      "10383916269808",
       "10399800885488",
       "10383916269808",
       "10070962241776",
@@ -499,9 +500,9 @@
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/46974"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-21T10:40:46.864015+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -544,6 +545,7 @@
   "Otakumart - Pre-Orders": {
     "seen_ids": [
       "8129992425533",
+      "8130015068221",
       "8129906802749",
       "8130032828477",
       "8130015068221",
@@ -2675,9 +2677,11 @@
       "10564313219156",
       "8063603605588",
       "10170166575188",
-      "10280790261844",
       "10280809857108",
-      "10170361905236"
+      "10170361905236",
+      "10280790261844",
+      "8063603605588",
+      "10564313219156"
     ],
     "zero_streak": 0,
     "warned": false,
