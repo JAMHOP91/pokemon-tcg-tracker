@@ -27,7 +27,7 @@
       "https://www.coolshit.co.nz/product/MegaRayquaza",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
-      "https://www.coolshit.co.nz/product/POKEMONDAY"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -445,6 +445,7 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8479841648836",
       "8584002666692",
       "8479841648836",
       "8693048377540"
@@ -2926,7 +2927,6 @@
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
       "9667703275797",
-      "9530379600149",
       "9690403602709",
       "9690402259221",
       "9577428353301"
