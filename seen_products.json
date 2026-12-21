@@ -47,6 +47,8 @@
   },
   "The Game Tree NZ": {
     "seen_ids": [
+      "7330101624981",
+      "7330100445333",
       "7439084388501",
       "7330099691669",
       "7330088353941",
@@ -408,8 +410,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -501,7 +503,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-21T07:51:10.074314+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2451,14 +2453,16 @@
       "15497208692885",
       "9285822251157",
       "9067221254293",
+      "15401330835605",
+      "15605217788053",
       "9152299892885",
       "15497059926165",
       "15401330835605",
       "15401415344277"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-21T08:01:21.626800+00:00",
     "prices": {
       "9285795938453": 139.99,
       "9268784496789": 99.99,
@@ -2931,7 +2935,10 @@
       "9690403602709",
       "9577428353301",
       "9530379600149",
-      "9690402259221"
+      "9690402259221",
+      "9690403602709",
+      "9667703275797",
+      "9577428353301"
     ],
     "zero_streak": 0,
     "warned": false,
