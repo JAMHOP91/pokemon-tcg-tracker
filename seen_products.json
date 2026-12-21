@@ -501,7 +501,7 @@
     ],
     "zero_streak": 5,
     "warned": false,
-    "first_failure_at": "2026-12-21T08:22:05.688060+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2897,7 +2897,6 @@
     "seen_ids": [
       "9173828796670",
       "9233032642814",
-      "9190592971006",
       "9381118279934"
     ],
     "zero_streak": 0,
@@ -3154,9 +3153,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "9143106863222",
       "9149560815734",
-      "8231326056566",
-      "9143106863222"
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3211,7 +3210,8 @@
       "15375120466290",
       "15375120433522",
       "15286962356594",
-      "15375120236914"
+      "15375120236914",
+      "15375120433522"
     ],
     "zero_streak": 0,
     "warned": false,
