@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Klink 102/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/klink-102-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776401477973_b84e7553-4bc7-4d21-8eff-f89c19c77a58_1776401477973.webp?v=1794545188",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Marnie's Pride 145/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/marnies-pride-145-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$0.00",
@@ -11998,5 +11986,17 @@
     "limit": "LIMIT 1 PER PERSON",
     "seen_count": 3,
     "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+    "price": "$499.99",
+    "timestamp": "2026-12-21T00:31:16.809955+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.png?v=1794712562",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 4.66
   }
 ]
