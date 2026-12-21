@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Primeape 043/084 (ME05: Pitch Black)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/primeape-043-084-me05-pitch-black-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1783704593617_large_5c7c17ec-d4d4-4c1a-bbb0-91d7b66e3fed.jpg?v=1794544963",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Bounsweet 008/182 (SV04: Paradox Rift)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/bounsweet-008-182-sv04-paradox-rift-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-21T07:10:54.287313+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
+    "limit": null,
+    "seen_count": 8,
+    "msrp_ratio": 1.16
   }
 ]
