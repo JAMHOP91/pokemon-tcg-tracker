@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Snover 009/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/snover-009-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776657341022_8d2f1e3b-09f3-40d5-ab55-f99a533f4732_1776657341022.webp?v=1794544662",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Echoing Horn 136/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/echoing-horn-136-198-swsh06-chilling-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.metalife.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_E2_80_94Flowing-Fists-Elite-Trainer-Box_EN.jpg?v=1795838848",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Evolution\u2014 Ascended Heroes Elite Trainer Box",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$249.99",
+    "timestamp": "2026-12-21T22:42:50.399128+00:00",
+    "priority": true,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-ascending-heros-etb.webp?v=1797889956",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
