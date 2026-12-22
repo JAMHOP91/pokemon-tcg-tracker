@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pawniard 132/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/pawniard-132-198-sv01-scarlet-violet-base-set-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776137929009_fb46332b-7304-4c0b-83b7-32c7695d911c_1776137929009.webp?v=1794544455",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Mankey 107/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/mankey-107-198-sv01-scarlet-violet-base-set-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 3,
     "msrp_ratio": 1.4
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Pack",
+    "url": "https://goblingames.nz/products/perfect-order-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-22T08:21:10.404145+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 9,
+    "msrp_ratio": null
   }
 ]
