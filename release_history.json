@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Zangoose 146/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/zangoose-146-198-sv01-scarlet-violet-base-set-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Clauncher 049/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/clauncher-049-198-sv01-scarlet-violet-base-set-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG Collector NZ",
+    "title": "Pokemon TCG: Mega Evolution: Pitch Black Booster Box *Sealed*",
+    "url": "https://tcgcollectornz.com/products/pokemon-tcg-pitch-black-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-22T11:51:03.123049+00:00",
+    "priority": false,
+    "image": "http://tcgcollectornz.com/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Display_EN-750x1024.jpg?v=1777783295",
+    "limit": "LIMITED TO 1 PER HOUSEHOLD",
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
