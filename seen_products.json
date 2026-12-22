@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -324,7 +324,7 @@
   },
   "Cardtopia NZ": {
     "seen_ids": [
-      "10070962241776",
+      "10393465880816",
       "10399800885488",
       "10383916269808",
       "10119290454256",
@@ -443,6 +443,7 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8584002666692",
       "8479841648836",
       "8584002666692",
       "8693048377540"
@@ -2295,8 +2296,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2318,6 +2319,9 @@
       "9210561986758",
       "9210544128198",
       "9266866847942",
+      "8789885321414",
+      "9210544128198",
+      "9266891882694",
       "9267015024838",
       "8789885321414",
       "9266858164422",
@@ -2503,7 +2507,9 @@
       "8832667877399",
       "9029914296343",
       "8888685723671",
-      "9041950081047"
+      "9041950081047",
+      "9029914296343",
+      "8832667877399"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2898,8 +2904,8 @@
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
       "9190592971006",
-      "9173828796670",
       "9381118279934",
+      "9173828796670",
       "9233032642814"
     ],
     "zero_streak": 0,
@@ -3156,6 +3162,7 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
+      "9149560815734",
       "9143106863222",
       "9149560815734",
       "8231326056566"
