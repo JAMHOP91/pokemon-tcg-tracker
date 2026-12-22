@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Tool Box 168/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/tool-box-168-196-swsh11-lost-origin-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776386737887_42701ae4-5100-488e-b332-1ee2f7ccca2e_1776386737887.webp?v=1794546028",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Goomy 132/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/goomy-132-196-swsh11-lost-origin-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection - PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order",
+    "price": "$189.00",
+    "timestamp": "2026-12-22T20:37:21.506699+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/6f86e7_5c3d9d5e79774b2ea7550c08388eb137~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
