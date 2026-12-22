@@ -497,9 +497,9 @@
       "https://hobbymaster.co.nz/products/product/46973",
       "https://hobbymaster.co.nz/products/product/47975"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-22T14:41:11.929805+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2675,6 +2675,7 @@
   "Game Corner - Pokemon": {
     "seen_ids": [
       "10280790261844",
+      "10170166575188",
       "8063603605588",
       "10170166575188",
       "10170361905236",
@@ -2897,8 +2898,8 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
-      "9233032642814",
       "9381118279934",
+      "9233032642814",
       "9190592971006",
       "9173828796670"
     ],
