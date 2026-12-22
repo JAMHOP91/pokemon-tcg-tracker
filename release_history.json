@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Bisharp 133/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/bisharp-133-198-sv01-scarlet-violet-base-set-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776137950344_4a4569c6-ad49-49ae-9832-4d33d645bfc3_1776137950344.webp?v=1794544458",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pawniard 132/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/pawniard-132-198-sv01-scarlet-violet-base-set-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Evolution Delta Reign Elite Trainer Box",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+    "price": "$150.00",
+    "timestamp": "2026-12-22T08:01:36.750262+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.webp?v=1794007419",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": 1.4
   }
 ]
