@@ -497,7 +497,7 @@
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/48258"
     ],
-    "zero_streak": 0,
+    "zero_streak": 3,
     "warned": false,
     "first_failure_at": null,
     "prices": {
@@ -2315,6 +2315,8 @@
   "Toy Time - Pokemon TCG": {
     "seen_ids": [
       "8909649739974",
+      "9210561986758",
+      "9266891882694",
       "9266866847942",
       "9266858164422",
       "8789885321414",
@@ -3158,9 +3160,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
       "9149560815734",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
