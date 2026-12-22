@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Agatha 129/198 (SWSH06: Chilling Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/agatha-129-198-swsh06-chilling-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776664537735_9aad0ba8-309d-4c28-a5f0-4271bb425ca8_1776664537735.webp?v=1794544660",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Meditite 110/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/meditite-110-198-sv01-scarlet-violet-base-set-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776135476013_f2bbc549-edcc-4c41-85b4-ef6accb7b83d_1776135476013.webp?v=1794544459",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Bisharp 133/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/bisharp-133-198-sv01-scarlet-violet-base-set-reverse-holofoil",
     "price": "$1.00",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-22T06:51:03.992764+00:00",
     "priority": true,
     "image": "http://www.metalife.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_E2_80_94Flowing-Fists-Elite-Trainer-Box_EN.jpg?v=1795838848",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection - PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-pok\u00e9mon-day-2027-collection-pre-order",
+    "price": "$49.00",
+    "timestamp": "2026-12-22T07:40:51.007759+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/6f86e7_c0bda31830ff4c68820764e4369a96b1~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pok\u00e9mon: Mega Evolution: Lumiose City: Mini Tin: Gallade (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-lumiose-city-mini-tin-gallade-english",
+    "price": "$29.99",
+    "timestamp": "2026-12-22T07:40:51.007759+00:00",
+    "priority": true,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/LumioseCityMiniTins_Gallade_1webp.webp?v=1780644524",
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
