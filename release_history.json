@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Rolycoly 31/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/rolycoly-31-73-champions-path-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775791948490_dd364490-244f-4778-b7d7-64e3945d8a62_1775791948490.webp?v=1794545925",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sharpedo 12/73 (Champion's Path)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/sharpedo-12-73-champions-path-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 11,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Mr Tofu Card Store - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Ascended Heroes Booster Pack",
+    "url": "https://mrtofu.store/products/pokemon-tcg-ascended-heroes-booster-pack",
+    "price": "$14.99",
+    "timestamp": "2026-12-22T22:06:30.148623+00:00",
+    "priority": false,
+    "image": "http://mrtofu.store/cdn/shop/files/Ascended_Heroes_Booster_Pack.avif?v=1797976753",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
