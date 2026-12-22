@@ -364,6 +364,8 @@
       "9811362316527",
       "9811361923311",
       "9328351772911",
+      "9811361923311",
+      "9640491909359",
       "9388711182575",
       "9640491909359",
       "9811362414831"
@@ -499,7 +501,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-22T01:46:22.947896+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2388,8 +2390,8 @@
   },
   "Hobby Station - Pokemon TCG": {
     "seen_ids": [
-      "https://hobbystation.co.nz/pokemon-tcg-unova-heavy-hitters-premium-collection/",
-      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/"
+      "https://hobbystation.co.nz/pokemon-tcg-mega-forces-tin/",
+      "https://hobbystation.co.nz/pokemon-tcg-unova-heavy-hitters-premium-collection/"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2682,7 +2684,9 @@
       "10564313219156",
       "10170361905236",
       "10280790261844",
-      "8063603605588"
+      "10170361905236",
+      "8063603605588",
+      "10170166575188"
     ],
     "zero_streak": 0,
     "warned": false,
