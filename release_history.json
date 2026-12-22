@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sharpedo 12/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/sharpedo-12-73-champions-path-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775791852427_956c7165-c36a-4865-a07c-11837b330596_1775791852427.webp?v=1794545924",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Galarian Zigzagoon 35/73 (Champion's Path)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/galarian-zigzagoon-35-73-champions-path-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://mrtofu.store/cdn/shop/files/Ascended_Heroes_Booster_Pack.avif?v=1797976753",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - White Flare Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-white-flare-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-22T23:10:44.417046+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
+    "limit": null,
+    "seen_count": 11,
     "msrp_ratio": null
   }
 ]
