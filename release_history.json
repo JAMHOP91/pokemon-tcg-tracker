@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Abomasnow 043/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/abomasnow-043-196-swsh11-lost-origin-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776326338096_ad23d17f-caa6-4500-866c-73ef5370bcd1_1776326338096.webp?v=1794546029",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Tool Box 168/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/tool-box-168-196-swsh11-lost-origin-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://static.wixstatic.com/media/beffc4_21116df208a1407c98d52bbc18e8c2ed~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Pack",
+    "url": "https://goblingames.nz/products/perfect-order-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-22T20:10:44.886424+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 10,
     "msrp_ratio": null
   }
 ]
