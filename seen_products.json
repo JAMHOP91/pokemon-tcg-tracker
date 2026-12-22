@@ -497,9 +497,9 @@
       "https://hobbymaster.co.nz/products/product/46974",
       "https://hobbymaster.co.nz/products/product/47973"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-22T08:11:15.924945+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2445,6 +2445,7 @@
   },
   "OCARE NZ - Pokemon TCG": {
     "seen_ids": [
+      "9285822251157",
       "9152299892885",
       "15401330835605",
       "9067221254293",
@@ -3132,7 +3133,6 @@
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
       "7050593370184",
-      "7037120020552",
       "7050592714824",
       "7037120610376",
       "7139898785864"
