@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Magnemite 063/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/magnemite-063-198-sv01-scarlet-violet-base-set-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T04:46:05.041970+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Spewpa 009/198 (SV01: Scarlet & Violet Base Set)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/spewpa-009-198-sv01-scarlet-violet-base-set-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://toytime.co.nz/cdn/shop/files/mlp3.png?v=1796947320",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
+    "price": "NZ$360.00",
+    "timestamp": "2026-12-22T14:41:11.929805+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460287/Untitled+design.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
