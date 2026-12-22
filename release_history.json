@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Hyper Potion 54/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/hyper-potion-54-73-champions-path-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775792148183_880d0bad-7db9-4a09-baa1-8edbc1092dad_1775792148183.webp?v=1794545922",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Scrafty 42/73 (Champion's Path)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/scrafty-42-73-champions-path-reverse-holofoil",
     "price": "$2.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-22T23:46:32.228124+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
+    "limit": null,
+    "seen_count": 10,
+    "msrp_ratio": 1.17
   }
 ]
