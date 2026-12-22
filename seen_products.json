@@ -443,9 +443,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8479841648836",
       "8693048377540",
-      "8584002666692",
-      "8479841648836"
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -497,9 +497,9 @@
       "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/47431"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-22T10:16:43.124514+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2136,6 +2136,7 @@
   },
   "MetaLife - Pokemon TCG": {
     "seen_ids": [
+      "10131874021672",
       "15522499854632",
       "15402635297064",
       "15421342253352",
@@ -3213,7 +3214,11 @@
       "15426383839602",
       "15375120433522",
       "15375120466290",
-      "15374854095218"
+      "15173465637234",
+      "15375120269682",
+      "15374854095218",
+      "15375120433522",
+      "15286962356594"
     ],
     "zero_streak": 0,
     "warned": false,
