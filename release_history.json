@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Eelektrik 060/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/eelektrik-060-196-swsh11-lost-origin-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1786759497652_18c8075d-1246-4ee5-b789-a521971e9f27_1786759497652.jpg?v=1794546029",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Abomasnow 043/196 (SWSH11: Lost Origin)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/abomasnow-043-196-swsh11-lost-origin-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
     "limit": null,
     "seen_count": 11,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: 30th Celebration Ultra-Premium Collections Night Umbreon",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
+    "price": "$999.00",
+    "timestamp": "2026-12-22T18:54:11.474389+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/beffc4_21116df208a1407c98d52bbc18e8c2ed~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
