@@ -141,6 +141,7 @@
   },
   "Card Masters NZ": {
     "seen_ids": [
+      "9231080751267",
       "8850541740195",
       "9227332059299",
       "7545847873699",
@@ -507,9 +508,9 @@
       "https://hobbymaster.co.nz/products/product/48238",
       "https://hobbymaster.co.nz/products/product/46976"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-23T21:16:20.409850+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2362,8 +2363,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
