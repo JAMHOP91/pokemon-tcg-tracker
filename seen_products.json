@@ -324,6 +324,7 @@
       "10399800885488",
       "10393464865008",
       "10393465880816",
+      "10070962241776",
       "10119290454256",
       "10383916269808",
       "10218488725744"
@@ -507,9 +508,9 @@
       "https://hobbymaster.co.nz/products/product/47051",
       "https://hobbymaster.co.nz/products/product/48238"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-23T20:16:32.236294+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
