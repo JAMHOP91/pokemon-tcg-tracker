@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Phanpy 091/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/phanpy-091-195-swsh12-silver-tempest-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776322417163_ab72cbe7-45a4-4f5c-8102-a8c36d149693_1776322417163.webp?v=1794545341",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Ferroseed 121/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/ferroseed-121-195-swsh12-silver-tempest-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Moonlight Tin (Single, Assorted)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-moonlight-tin-single-assorted",
+    "price": "$49.99",
+    "timestamp": "2026-12-23T15:40:54.518047+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Moonlit-Tin-Mega-Clefable_EN_grande.jpg?v=1776291366",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
