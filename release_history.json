@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Beldum 117/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/beldum-117-195-swsh12-silver-tempest-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776323008347_d625b43b-a9eb-42d6-ae7d-bf5824b8ea55_1776323008347.webp?v=1794545336",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Rayquaza EX 85/124 (ME: 30th Celebration Classic Collection)  - Holofoil",
     "url": "https://cardbot.co.nz/products/rayquaza-ex-85-124-me-30th-celebration-classic-collection-holofoil",
     "price": "$41.00",
@@ -11997,6 +11985,18 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME05 Pitch Black Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-box-preorder-ship-on-july-17-2026",
+    "price": "$310.00",
+    "timestamp": "2026-12-23T22:34:56.270103+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
