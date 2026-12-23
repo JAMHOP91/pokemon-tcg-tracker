@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Ferroseed 121/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/ferroseed-121-195-swsh12-silver-tempest-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776323086762_14e3a164-f99f-4fa4-8acb-20a95be94227_1776323086762.webp?v=1794545339",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Durant 013/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/durant-013-195-swsh12-silver-tempest-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Moonlit-Tin-Mega-Clefable_EN_grande.jpg?v=1776291366",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Pitch Black Booster Pack",
+    "url": "https://goblingames.nz/products/pitch-black-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-23T16:34:50.310120+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
