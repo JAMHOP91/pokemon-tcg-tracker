@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Duraludon 069/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/duraludon-069-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_ae6e88bf-d55d-4769-9567-469c732bf6bc_1773475072244.jpg?v=1794545481",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Hippopotas 052/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/hippopotas-052-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_0ff965bd-3f23-4338-808b-950486b9604e_1773478181312.jpg?v=1794545479",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Okidogi 057/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/okidogi-057-131-sv-prismatic-evolutions-reverse-holofoil",
     "price": "$2.00",
@@ -11997,6 +11973,30 @@
     "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[RESTOCK] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$65.00",
+    "timestamp": "2026-12-23T11:01:14.539180+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Bundle_EN_fd593242-59a9-477b-8058-ae8a9e991387_1200x1762.jpg?v=1795135283",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[RESTOCK] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
+    "price": "$120.00",
+    "timestamp": "2026-12-23T11:01:14.539180+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Elite-Trainer-Box_EN_1200x1144.jpg?v=1795134766",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
