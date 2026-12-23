@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Scrafty 42/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/scrafty-42-73-champions-path-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775792050755_7c745398-6197-40c8-823e-4c9865a56ca0_1775792050755.webp?v=1794545923",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Rotom Bike 63/73 (Champion's Path)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/rotom-bike-63-73-champions-path-reverse-holofoil",
     "price": "$1.00",
@@ -11993,6 +11981,18 @@
     "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
     "price": "$40.00",
     "timestamp": "2026-12-22T23:52:12.561871+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
+    "price": "$40.00",
+    "timestamp": "2026-12-23T00:16:58.105636+00:00",
     "priority": false,
     "image": null,
     "limit": null,
