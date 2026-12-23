@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Great Ball 52/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/great-ball-52-73-champions-path-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775792130641_265e0a3e-871b-436b-a692-148215264d85_1775792130641.webp?v=1794545920",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Yamask 082/191 (SV08: Surging Sparks)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/yamask-082-191-sv08-surging-sparks-reverse-holofoil",
     "price": "$1.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-23T01:34:43.396344+00:00",
     "priority": false,
     "image": "http://cardbot.co.nz/cdn/shop/files/1789657672510_large_91ad8651-fa6c-4ec2-870d-ace48b9d7dcc.jpg?v=1797989538",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Metagross Delta Species 11/113 (ME: 30th Celebration Classic Collection)  - Holofoil",
+    "url": "https://cardbot.co.nz/products/metagross-delta-species-11-113-me-30th-celebration-classic-collection-holofoil",
+    "price": "$13.00",
+    "timestamp": "2026-12-23T03:01:05.494214+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1789062293210_large_05281c2e-8c74-4bc9-8fe9-93aa99b6a4eb.jpg?v=1794557157",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
