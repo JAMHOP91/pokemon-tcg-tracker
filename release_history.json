@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Rotom Bike 63/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/rotom-bike-63-73-champions-path-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775792217137_9556de73-1606-4fd2-a764-eef05acbd8bb_1775792217137.webp?v=1794545922",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Kabu 55/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/kabu-55-73-champions-path-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775792157187_274a0929-8fcd-429a-a11a-501e8ec5cdfe_1775792157187.webp?v=1794545922",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Malamar 45/73 (Champion's Path)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/malamar-45-73-champions-path-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Sleeved Blister Booster Pack",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack",
+    "price": "$9.99",
+    "timestamp": "2026-12-23T00:50:50.964503+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack-art-1.png?v=1794122726",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": 1.04
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Pitch Black Booster Pack",
+    "url": "https://goblingames.nz/products/pitch-black-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-23T00:50:50.964503+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
