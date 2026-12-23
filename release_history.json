@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Larvitar 047/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/larvitar-047-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_c0bde51a-99d2-4011-be6a-c22660d5fa8a_1773477439395.jpg?v=1794545481",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Rescue Board 126/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/rescue-board-126-131-sv-prismatic-evolutions-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG - Mega Evolutions Pitch Black Booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-evolutions-pitch-black-booster-x1",
+    "price": "$10.99",
+    "timestamp": "2026-12-23T05:50:52.220246+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pitch-black-booster-bundle.png?v=1784072331",
+    "limit": "limit 6 per person",
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
