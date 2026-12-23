@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Rayquaza EX 85/124 (ME: 30th Celebration Classic Collection)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/rayquaza-ex-85-124-me-30th-celebration-classic-collection-holofoil",
-    "price": "$41.00",
-    "timestamp": "2026-11-13T05:31:34.398191+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789062426667_large_d0f74c2b-7eed-4f68-a5bf-f744535d05a5.jpg?v=1794547667",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Erika's Jigglypuff 69/132 (ME: 30th Celebration Classic Collection)  - Holofoil",
     "url": "https://cardbot.co.nz/products/erikas-jigglypuff-69-132-me-30th-celebration-classic-collection-holofoil",
     "price": "$16.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Pitch Black Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-23T23:41:08.997837+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
