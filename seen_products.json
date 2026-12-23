@@ -406,8 +406,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2595,6 +2595,8 @@
       "10112179831024",
       "10171572912368",
       "10112141295856",
+      "10171578286320",
+      "10112186188016",
       "15471458222387",
       "15471516385587",
       "15563214782771",
