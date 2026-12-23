@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Yamask 082/191 (SV08: Surging Sparks)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/yamask-082-191-sv08-surging-sparks-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775713194185_e8104abb-8a08-4c07-95b6-4b8a99cfb8c2_1775713194185.webp?v=1794545701",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sizzlipede 027/191 (SV08: Surging Sparks)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/sizzlipede-027-191-sv08-surging-sparks-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+    "price": "$499.99",
+    "timestamp": "2026-12-23T03:16:54.138855+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.png?v=1794712562",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": 4.68
   }
 ]
