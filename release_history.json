@@ -1,66 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Fezandipiti 045/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/fezandipiti-045-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_1de773d6-0bb5-46ca-956f-0565220dbec5_1773476724619.jpg?v=1794545477",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Archaludon 070/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/archaludon-070-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_130d7be6-5db9-4adf-ab51-b553c4081a79_1773475725831.jpg?v=1794545475",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Dipplin 010/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/dipplin-010-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_835fd4b4-1a61-42ba-9cbf-ce81f18e6f52_1773477818513.jpg?v=1794545475",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Furfrou 088/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/furfrou-088-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_1d4b6ba4-6863-4965-970e-8af29a5ffd36_1773475116835.jpg?v=1794545475",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Black Belt's Training 097/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/black-belts-training-097-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_4143e8db-831c-49cd-8832-ab4d28cc8938_1773477760315.jpg?v=1794545475",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Relicanth 044/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/relicanth-044-195-swsh12-silver-tempest-reverse-holofoil",
     "price": "$1.00",
@@ -11996,6 +11936,66 @@
     "priority": true,
     "image": "http://wpgames.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?v=1798013592",
     "limit": "Maximum 6 per person",
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Pokemon Day 2027 Collection (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-pokemon-day-2027-collection",
+    "price": "$39.99",
+    "timestamp": "2026-12-23T11:50:51.683174+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-pokemon-day-2027-collection.jpg?v=1796866308",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Valentine's Box (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-valentines-box",
+    "price": "$35.99",
+    "timestamp": "2026-12-23T11:50:51.683174+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-valentines-box.jpg?v=1796866307",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pre-Orders",
+    "title": "[SOLD OUT] Pokemon TCG: Mega Rayquaza ex Premium Tournament Collection (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
+    "price": "$119.99",
+    "timestamp": "2026-12-23T11:50:51.683174+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pre-Orders",
+    "title": "Pokemon TCG: Valentine's Box (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-valentines-box",
+    "price": "$35.99",
+    "timestamp": "2026-12-23T11:50:51.683174+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-valentines-box.jpg?v=1796866307",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pre-Orders",
+    "title": "Pokemon TCG: Pokemon Day 2027 Collection (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-pokemon-day-2027-collection",
+    "price": "$39.99",
+    "timestamp": "2026-12-23T11:50:51.683174+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-pokemon-day-2027-collection.jpg?v=1796866308",
+    "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
   }
