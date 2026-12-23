@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Carvanha 042/162 (SV05: Temporal Forces)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/carvanha-042-162-sv05-temporal-forces-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/a165996b-a16c-45e7-9adc-cc27ce1b040a_20240828_large_0d4b2a3b-437a-4197-9e4a-08d3fc7ab9ba.jpg?v=1794545612",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Larvitar 047/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/larvitar-047-131-sv-prismatic-evolutions-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
+    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
+    "price": "$26.99",
+    "timestamp": "2026-12-23T05:41:18.066529+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
