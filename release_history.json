@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sizzlipede 027/191 (SV08: Surging Sparks)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/sizzlipede-027-191-sv08-surging-sparks-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775712538573_28880d8f-dcdf-4820-9c21-b7dec09daab7_1775712538573.webp?v=1794545699",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Cryogonal 047/191 (SV08: Surging Sparks)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/cryogonal-047-191-sv08-surging-sparks-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775712794996_cede631d-390c-473b-b06a-e60b102ab54d_1775712794996.webp?v=1794545698",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Wattrel 066/191 (SV08: Surging Sparks)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/wattrel-066-191-sv08-surging-sparks-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775712940210_f986d696-60f0-4070-8d9f-47e0a8119707_1775712940210.webp?v=1794545696",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dhelmise 019/162 (SV05: Temporal Forces)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/dhelmise-019-162-sv05-temporal-forces-reverse-holofoil",
     "price": "$1.00",
@@ -11998,5 +11962,41 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": 4.68
+  },
+  {
+    "site": "Mr Tofu Card Store - Pokemon TCG",
+    "title": "(Pre-order) Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://mrtofu.store/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$339.99",
+    "timestamp": "2026-12-23T04:01:11.959178+00:00",
+    "priority": true,
+    "image": "http://mrtofu.store/cdn/shop/files/FlowingFistBoosterBox.png?v=1795152343",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Mr Tofu Card Store - Pokemon TCG",
+    "title": "(Pre-order) Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
+    "url": "https://mrtofu.store/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$59.99",
+    "timestamp": "2026-12-23T04:01:11.959178+00:00",
+    "priority": true,
+    "image": "http://mrtofu.store/cdn/shop/files/FlowingFistBoosterBundle.png?v=1795152176",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Mr Tofu Card Store - Pokemon TCG",
+    "title": "(Pre-order) Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Sleeved Booster Pack",
+    "url": "https://mrtofu.store/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-sleeved-booster-pack",
+    "price": "$9.99",
+    "timestamp": "2026-12-23T04:01:11.959178+00:00",
+    "priority": true,
+    "image": "http://mrtofu.store/cdn/shop/files/Flowing_Fists_Sleeved_Booster_Pack.webp?v=1797998003",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
