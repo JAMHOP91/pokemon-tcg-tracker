@@ -147,6 +147,7 @@
       "8668035317923",
       "15593381888163",
       "9231080751267",
+      "8668035317923",
       "9227332059299",
       "7409030103203",
       "15460958896291",
@@ -693,6 +694,9 @@
       "9951353700591",
       "9906036900079",
       "9951353209071",
+      "9951353635055",
+      "9906036834543",
+      "9906036900079",
       "9951353372911",
       "9906036736239",
       "9906036834543",
@@ -2215,6 +2219,7 @@
       "15402635297064",
       "15421342122280",
       "15522821046568",
+      "10131874021672",
       "10364438642984",
       "15421342253352"
     ],
@@ -2293,7 +2298,10 @@
       "15533442891939",
       "15533458948259",
       "15533419954339",
-      "15533410287779"
+      "15533410287779",
+      "15533458948259",
+      "15533436666019",
+      "15533442891939"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2507,8 +2515,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2580,7 +2588,9 @@
       "8888685723671",
       "9029914296343",
       "9177555828759",
-      "9141361606679"
+      "9141361606679",
+      "9041950081047",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2981,8 +2991,8 @@
       "9233032642814",
       "9173828796670",
       "9190592971006",
-      "9135377121534",
-      "9381118279934"
+      "9381118279934",
+      "9135377121534"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3214,6 +3224,7 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
+      "7037120020552",
       "7139898785864",
       "7050592714824",
       "7050593370184",
@@ -3239,9 +3250,9 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
+      "9149560815734",
       "8231326056566",
-      "9149560815734"
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
