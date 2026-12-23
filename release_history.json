@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Poke Ball 59/73 (Champion's Path)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/poke-ball-59-73-champions-path-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1775792187244_a4dc6152-1298-452e-b63c-0fa4769c7ac0_1775792187244.webp?v=1794545922",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Potion 61/73 (Champion's Path)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/potion-61-73-champions-path-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://toytime.co.nz/cdn/shop/files/2318353445.jpg?v=1784500677",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Eevee 116/128 (Blister Exclusives)  - Cosmo Holofoil",
+    "url": "https://cardbot.co.nz/products/eevee-116-128-blister-exclusives-cosmo-holofoil",
+    "price": "$2.00",
+    "timestamp": "2026-12-23T01:30:50.378593+00:00",
+    "priority": false,
+    "image": "http://cardbot.co.nz/cdn/shop/files/1789657672510_large_91ad8651-fa6c-4ec2-870d-ace48b9d7dcc.jpg?v=1797989538",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
