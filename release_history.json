@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Rescue Board 126/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/rescue-board-126-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_f3302dd8-98ea-40b1-b57c-74aaa4526b97_1773477630063.jpg?v=1794545482",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Lacey 114/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/lacey-114-131-sv-prismatic-evolutions-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pitch-black-booster-bundle.png?v=1784072331",
     "limit": "limit 6 per person",
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Ascended Heroes Focused Fighters - Premium Collection",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-ascended-heroes-focused-fighters-premium-collection",
+    "price": "$249.99",
+    "timestamp": "2026-12-23T08:17:09.346754+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/PokemonTCGAscendedHeroesFocusedFighters-PremiumCollection.jpg?v=1793221014",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
