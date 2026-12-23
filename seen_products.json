@@ -416,8 +416,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2362,8 +2362,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3012,6 +3012,7 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9690402259221",
       "9690403602709",
       "9530379600149",
       "9690402259221",
@@ -3215,6 +3216,7 @@
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
       "7037120020552",
+      "7139898785864",
       "7037120610376",
       "7050593370184",
       "7139898785864",
