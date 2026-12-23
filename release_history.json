@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Golbat 104/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/golbat-104-195-swsh12-silver-tempest-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776322561282_9e2bfa64-06eb-42df-8cec-b5fdfaad4241_1776322561282.webp?v=1794545339",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Snorunt 041/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/snorunt-041-195-swsh12-silver-tempest-reverse-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG NZ",
+    "title": "Pok\u00e9mon TCG Perfect Order Booster Box",
+    "url": "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-perfect-order-booster-box",
+    "price": "$359.00",
+    "timestamp": "2026-12-23T21:10:50.980549+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/f9a8f0_8adb4ee09a5747efa435aa83c6a722db~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
