@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Durant 013/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/durant-013-195-swsh12-silver-tempest-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-13T05:02:21.189230+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776312481130_c06a3c7d-9440-4de3-b7eb-4579ee0936ab_1776312481130.webp?v=1794545340",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Golbat 104/195 (SWSH12: Silver Tempest)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/golbat-104-195-swsh12-silver-tempest-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Chaos Rising Booster Pack",
+    "url": "https://goblingames.nz/products/chaos-rising-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-23T16:41:03.134380+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
