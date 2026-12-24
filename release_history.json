@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Onix 051/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/onix-051-103-me06-delta-reign-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-14T03:46:26.703531+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_1d1938db-d38a-46a0-bbf7-adea55cfd097.jpg?v=1794627736",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG ME06 Delta Reign Booster Box",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "UMBREON GX  - PSA 10",
+    "url": "https://cardmasters.co.nz/products/umbreon-gx-psa-10",
+    "price": "$1250.00",
+    "timestamp": "2026-12-24T05:10:39.969800+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/jRu988owoUSgu55vLsce2A_4de7d673-71c0-4be4-8ee4-d90c42f5c5ed_1200x2021.jpg?v=1792811920",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
