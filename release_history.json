@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Crobat G 47/127 (ME: 30th Celebration Classic Collection)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/crobat-g-47-127-me-30th-celebration-classic-collection-holofoil",
-    "price": "$13.00",
-    "timestamp": "2026-11-13T05:31:34.398191+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789062068253_large_1a9ec3d7-81b6-4381-a4b3-a3331648d5aa.jpg?v=1794547664",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon Center TCG: Fusion Strike Elite Trainer Box",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-center-tcg-fusion-strike-elite-trainer-box",
@@ -11997,6 +11985,18 @@
     "image": "http://wpgames.co.nz/cdn/shop/files/PokemonTradingCardGame-MegaEvolutionME04-ChaosRising-BoosterBox.png?v=1779326682",
     "limit": "Maximum 1 per person",
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pre-Orders",
+    "title": "[RESTOCK] Pokemon TCG: Pokemon Day 2027 Collection (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-pokemon-day-2027-collection",
+    "price": "$39.99",
+    "timestamp": "2026-12-24T00:46:37.032392+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-pokemon-day-2027-collection.jpg?v=1796866308",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
