@@ -1,18 +1,6 @@
 [
   {
     "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
-    "price": "$200.99",
-    "timestamp": "2026-11-15T03:16:14.253275+00:00",
-    "priority": true,
-    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.png?v=1794712562",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.93
-  },
-  {
-    "site": "WP Games - Pokemon TCG",
     "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
     "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
     "price": "$369.99",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Perfect Order Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-24T13:11:00.943370+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
