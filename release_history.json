@@ -1,17 +1,5 @@
 [
   {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Bundle",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle",
-    "price": "$69.99",
-    "timestamp": "2026-11-15T03:16:14.253275+00:00",
-    "priority": true,
-    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-bundle.png?v=1794712562",
-    "limit": "Maximum 1 per person",
-    "seen_count": 0,
-    "msrp_ratio": 1.25
-  },
-  {
     "site": "PlayX - Pokemon Pre-Orders",
     "title": "[RESTOCK] Pokemon TCG: Mega Evolution - Ascended Heroes Tin (Limit 3 per Customer)",
     "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-tin-limit-3-per-customer-pre-order",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
     "limit": null,
     "seen_count": 13,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View    Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+    "price": "NZ$29.99",
+    "timestamp": "2026-12-24T14:40:47.080388+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460587/Untitled+design+_3_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
