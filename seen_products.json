@@ -511,7 +511,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-24T10:46:34.478783+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -556,6 +556,8 @@
       "8130001633341",
       "8129906802749",
       "8118256566333",
+      "8118257647677",
+      "8130001633341",
       "8129992425533",
       "8130032828477",
       "8118257647677",
@@ -696,6 +698,8 @@
       "9906036834543",
       "9951353471215",
       "9951353635055",
+      "9951353372911",
+      "9951353209071",
       "9951353700591",
       "9951353209071",
       "9951353536751",
@@ -2290,6 +2294,7 @@
   "Card Masters - Pre-Orders": {
     "seen_ids": [
       "15533419954339",
+      "15533442891939",
       "15533458948259",
       "15533436666019",
       "15533442891939",
@@ -2505,8 +2510,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3231,8 +3236,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3279,6 +3284,8 @@
     "seen_ids": [
       "15426383839602",
       "15286962356594",
+      "15173465637234",
+      "15375120302450",
       "15286962225522",
       "15375120433522",
       "15374854095218",
