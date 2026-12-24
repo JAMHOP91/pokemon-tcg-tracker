@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Masters NZ",
-    "title": "SINISTCHA ex SPECIAL ILLUSTRATION  - PSA 10",
-    "url": "https://cardmasters.co.nz/products/sinistcha-ex-special-illustration-psa-10",
-    "price": "$250.00",
-    "timestamp": "2026-11-14T13:16:01.596786+00:00",
-    "priority": false,
-    "image": "https://cardmasters.co.nz/cdn/shop/files/mcCxfMJKFkendxJyCmArCw_1200x1996.jpg?v=1787625754",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Kidzstuffonline - Pokemon TCG",
     "title": "Pok\u00e9mon TCG Delta Reign booster x1",
     "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "Pokemon TCG: Mega Evolution: Ascended Heroes Booster Pack",
+    "url": "https://cardmasters.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$20.00",
+    "timestamp": "2026-12-24T08:16:19.254234+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Evolution_Ascended_Heroes_Booster_Wrap_ca7cf3f6-5a9c-417f-93a0-8b1768a48d1f_1200x800.webp?v=1771910434",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
