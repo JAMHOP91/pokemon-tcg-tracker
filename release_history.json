@@ -1,17 +1,5 @@
 [
   {
-    "site": "PlayX - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Pokemon TCG: Mega Evolution - Ascended Heroes Tin (Limit 3 per Customer)",
-    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-tin-limit-3-per-customer-pre-order",
-    "price": "$79.99",
-    "timestamp": "2026-11-15T03:16:14.253275+00:00",
-    "priority": true,
-    "image": "http://www.playx.co.nz/cdn/shop/files/ascended-heroes-tins-stacked_530x_f9f27c0c-616c-456b-aeb5-cbb7c4852a47.webp?v=1785231971",
-    "limit": "Limit 3 per Customer",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: 30th Celebration Ultra-Premium Collections Day Espeon",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-day-espeon",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435460587/Untitled+design+_3_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Pack | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-pack-pokemon-tcg",
+    "price": "$10.00",
+    "timestamp": "2026-12-24T15:40:48.242888+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
