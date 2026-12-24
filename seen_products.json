@@ -364,6 +364,7 @@
       "9388711182575",
       "9328351772911",
       "9811362316527",
+      "9951353700591",
       "9951353471215",
       "9951353209071",
       "9811361923311",
@@ -451,9 +452,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8584002666692",
       "8479841648836",
-      "8693048377540",
-      "8584002666692"
+      "8693048377540"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2358,8 +2359,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2788,6 +2789,21 @@
       "10418917703936",
       "10418918162688",
       "10447228436736",
+      "10418914656512",
+      "10418915180800",
+      "10418917540096",
+      "10532062888192",
+      "10418916262144",
+      "10503788200192",
+      "10418915639552",
+      "10418917900544",
+      "10418916753664",
+      "10418915213568",
+      "10333788438784",
+      "10418918031616",
+      "10333789126912",
+      "10469764890880",
+      "10409263464704",
       "10418915508480",
       "10418914918656",
       "10483337953536",
@@ -3124,6 +3140,8 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-day-espeon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-mini-tin-assorted",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-sealed-booster-box-36",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-sylveon-ex-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-sealed-booster-box-36",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
@@ -3273,7 +3291,12 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
+      "15286962356594",
+      "15375120433522",
       "15173465637234",
+      "15286962225522",
+      "15375120302450",
+      "15375120466290",
       "15374854095218",
       "15375120466290",
       "15286962356594",
