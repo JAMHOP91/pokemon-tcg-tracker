@@ -1,17 +1,5 @@
 [
   {
-    "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
-    "price": "$10.99",
-    "timestamp": "2026-11-14T23:46:04.019313+00:00",
-    "priority": false,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
-    "limit": null,
-    "seen_count": 6,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Heracross 001/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/heracross-001-103-me06-delta-reign-reverse-holofoil",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Evolution_Ascended_Heroes_Booster_Wrap_ca7cf3f6-5a9c-417f-93a0-8b1768a48d1f_1200x800.webp?v=1771910434",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Mega Forces Tin",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-forces-tin-pre-order",
+    "price": "$59.99",
+    "timestamp": "2026-12-24T08:56:22.175134+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
