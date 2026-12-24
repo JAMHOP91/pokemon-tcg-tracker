@@ -1,17 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
-    "price": "$340.00",
-    "timestamp": "2026-11-14T10:31:20.129951+00:00",
-    "priority": false,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
-    "limit": null,
-    "seen_count": 5,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Masters NZ",
     "title": "SINISTCHA ex SPECIAL ILLUSTRATION  - PSA 10",
     "url": "https://cardmasters.co.nz/products/sinistcha-ex-special-illustration-psa-10",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435460587/Untitled+design+_3_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Scarlet & Violet - Black Bolt Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-scarlet-violet-black-bolt-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-24T08:10:50.573067+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/630434_in_1000x1000_673ed353-4576-4786-ba7d-dc166765d409.jpg?v=1796777638",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
