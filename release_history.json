@@ -1,17 +1,5 @@
 [
   {
-    "site": "JB Hi-Fi NZ",
-    "title": "Pokemon TCG: Pokemon Day 2027 Collection",
-    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-day-2027-collection",
-    "price": "$36",
-    "timestamp": "2026-11-16T00:31:38.650317+00:00",
-    "priority": false,
-    "image": "http://www.jbhifi.co.nz/cdn/shop/files/488369-Product-0-I-639301248612326285_1024x1024.jpg",
-    "limit": "Limit 1 per order",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Tornadus 085/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/tornadus-085-103-me06-delta-reign-reverse-holofoil",
@@ -11997,6 +11985,18 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists 3-Booster Blister | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-3-booster-blister-pokemon-tcg",
+    "price": "$32.00",
+    "timestamp": "2026-12-24T23:10:51.156405+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
