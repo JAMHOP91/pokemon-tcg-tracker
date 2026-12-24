@@ -1,18 +1,6 @@
 [
   {
     "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: 30th Celebration Ultra-Premium Collections Night Umbreon",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
-    "price": "$1,099.00",
-    "timestamp": "2026-11-15T18:16:08.326361+00:00",
-    "priority": true,
-    "image": "https://static.wixstatic.com/media/beffc4_21116df208a1407c98d52bbc18e8c2ed~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: 30th Celebration Booster Pack",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-booster-pack",
     "price": "$29.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Moonlight Tin (Single, Assorted)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-moonlight-tin-single-assorted",
+    "price": "$49.99",
+    "timestamp": "2026-12-24T17:10:52.856064+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Moonlit-Tin-Mega-Clefable_EN_grande.jpg?v=1776291366",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
