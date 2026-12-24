@@ -150,6 +150,7 @@
       "8850541740195",
       "15460958896291",
       "7545847873699",
+      "8850541740195",
       "9227332059299",
       "9231224963235",
       "7409030103203"
@@ -414,8 +415,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
