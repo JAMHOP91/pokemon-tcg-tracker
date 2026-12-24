@@ -1,29 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon Center TCG: Fusion Strike Elite Trainer Box",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-center-tcg-fusion-strike-elite-trainer-box",
-    "price": "$990.00",
-    "timestamp": "2026-11-13T16:16:13.592006+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_c98074ce6da545c4933fad6a4f770f23~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 7,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Surskit 002/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/surskit-002-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-14T01:01:29.952034+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_bd23c8d9-6685-45a9-9a68-35027c4032bf.jpg?v=1794617853",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Sandslash 050/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/sandslash-050-103-me06-delta-reign-reverse-holofoil",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-24T00:46:37.032392+00:00",
     "priority": false,
     "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-pokemon-day-2027-collection.jpg?v=1796866308",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
+    "price": "NZ$130.00",
+    "timestamp": "2026-12-24T00:50:45.900705+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460545/Untitled+design+_2_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pre-Orders",
+    "title": "[RESTOCK] Pokemon TCG: Mega Evolution - Flowing Fists Booster Bundle (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$65.99",
+    "timestamp": "2026-12-24T00:50:45.900705+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/488389-Product-0-I-639307275006182318.jpg?v=1798013593",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
