@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Heracross 001/103 (ME06: Delta Reign)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/heracross-001-103-me06-delta-reign-reverse-holofoil",
-    "price": "$0.00",
-    "timestamp": "2026-11-15T01:31:20.766986+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1793941823297_large_5b971a6d-61e8-43ca-b064-a68a69d36883.jpg?v=1794706383",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Druddigon 072/103 (ME06: Delta Reign)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/druddigon-072-103-me06-delta-reign-reverse-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Booster",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolutions-4-chaos-rising-booster",
+    "price": "$9.99",
+    "timestamp": "2026-12-24T11:01:12.227278+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
