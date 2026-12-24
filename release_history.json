@@ -1,17 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Sealed Pok\u00e9mon TCG: Poke Ball Tin D21 2021 Cosmic Eclipse Vivid Voltage Rebel",
-    "url": "https://www.bigpotato.co.nz/product-page/sealed-pok\u00e9mon-tcg-poke-ball-tin-d21-2021-cosmic-eclipse-vivid-voltage-rebel",
-    "price": "$990.00",
-    "timestamp": "2026-11-15T20:31:26.344540+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_d4e28d31023c4c41a60921ce6a7482a3~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "limit": null,
-    "seen_count": 5,
-    "msrp_ratio": null
-  },
-  {
     "site": "JB Hi-Fi NZ",
     "title": "Pokemon TCG: Mega Rayquaza ex Premium Tournament Collection",
     "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-24T21:40:46.538418+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
+    "limit": null,
+    "seen_count": 14,
     "msrp_ratio": null
   }
 ]
