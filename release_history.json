@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Erika's Jigglypuff 69/132 (ME: 30th Celebration Classic Collection)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/erikas-jigglypuff-69-132-me-30th-celebration-classic-collection-holofoil",
-    "price": "$16.00",
-    "timestamp": "2026-11-13T05:31:34.398191+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789062140577_large_1dd57caf-fcc1-4e0b-8393-7fed87651df5.jpg?v=1794547666",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Crobat G 47/127 (ME: 30th Celebration Classic Collection)  - Holofoil",
     "url": "https://cardbot.co.nz/products/crobat-g-47-127-me-30th-celebration-classic-collection-holofoil",
     "price": "$13.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Chaos Rising Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolutions-chaos-rising-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-24T00:16:17.389397+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/PokemonTradingCardGame-MegaEvolutionME04-ChaosRising-BoosterBox.png?v=1779326682",
+    "limit": "Maximum 1 per person",
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
