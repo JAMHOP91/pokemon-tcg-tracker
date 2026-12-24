@@ -451,9 +451,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8693048377540",
       "8479841648836",
-      "8584002666692",
-      "8693048377540"
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2288,6 +2288,7 @@
       "15533458948259",
       "15533410287779",
       "15533442891939",
+      "15533410287779",
       "15533419954339",
       "15533436666019"
     ],
@@ -2570,6 +2571,7 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
+      "9041950081047",
       "9141361606679",
       "8888685723671",
       "9041950081047",
@@ -2746,8 +2748,8 @@
       "10170361905236",
       "10170166575188",
       "10564313219156",
-      "8063603605588",
-      "10280790261844"
+      "10170166575188",
+      "8063603605588"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3131,7 +3133,14 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-elite-trainer-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-mini-tin-assorted",
       "https://www.bigpotato.co.nz/product-page/copy-of-pok\u00e9mon-tcg-mega-evolutions-pitch-black-elite-trainer-box",
-      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-greninja-ex-box"
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-sylveon-ex-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-scarlet-violet-surging-sparks-booster-pack",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-greninja-ex-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-feraligatr-tin",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-binder-collection-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-mini-tin-assorted"
     ],
     "zero_streak": 0,
     "warned": false,
