@@ -1,18 +1,6 @@
 [
   {
     "site": "JB Hi-Fi NZ",
-    "title": "Pokemon TCG: Mega Rayquaza ex Premium Tournament Collection",
-    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
-    "price": "$120",
-    "timestamp": "2026-11-16T00:31:38.650317+00:00",
-    "priority": false,
-    "image": "http://www.jbhifi.co.nz/cdn/shop/files/488370-Product-0-I-639301250449717960_1024x1024.jpg",
-    "limit": "Limit 1 per order",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "JB Hi-Fi NZ",
     "title": "Pokemon TCG: Pokemon Day 2027 Collection",
     "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-day-2027-collection",
     "price": "$36",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
     "limit": null,
     "seen_count": 14,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
+    "price": "$10.99",
+    "timestamp": "2026-12-24T22:41:04.258585+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
+    "limit": null,
+    "seen_count": 12,
     "msrp_ratio": null
   }
 ]
