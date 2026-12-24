@@ -1,18 +1,6 @@
 [
   {
     "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: 30th Celebration Ultra-Premium Collections Day Espeon",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-day-espeon",
-    "price": "$999.00",
-    "timestamp": "2026-11-15T18:16:08.326361+00:00",
-    "priority": true,
-    "image": "https://static.wixstatic.com/media/beffc4_b3ecb3dd213f4d758827399d988ee0e3~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: 30th Celebration Ultra-Premium Collections Night Umbreon",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
     "price": "$1,099.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Pitch Black Booster Pack",
+    "url": "https://goblingames.nz/products/pitch-black-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-24T16:40:43.888053+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
