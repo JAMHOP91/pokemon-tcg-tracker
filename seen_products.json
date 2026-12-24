@@ -824,6 +824,8 @@
   },
   "Magic Red Dragon - Pokemon Pre-Orders": {
     "seen_ids": [
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-three-booster-blister-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-three-booster-blister-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order",
@@ -2360,8 +2362,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3005,6 +3007,7 @@
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
       "9690403602709",
+      "9690402259221",
       "9577428353301",
       "9530379600149",
       "9667703275797",
