@@ -1,18 +1,6 @@
 [
   {
     "site": "Cardtopia NZ",
-    "title": "Pokemon Ascended Heroes Booster Pack",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-ascended-heroes-booster-pack",
-    "price": "$21.99",
-    "timestamp": "2026-11-16T03:01:42.112112+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_12.jpg?v=1794797509",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Cardtopia NZ",
     "title": "Pokemon 30th Anniversary Booster Pack",
     "url": "https://www.cardtopia.co.nz/products/pokemon-30th-anniversary-booster-pack",
     "price": "$20.99",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Pitch Black Booster Pack",
+    "url": "https://goblingames.nz/products/pitch-black-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-25T01:10:43.861922+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
