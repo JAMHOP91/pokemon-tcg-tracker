@@ -505,9 +505,9 @@
       "https://hobbymaster.co.nz/products/product/45463",
       "https://hobbymaster.co.nz/products/product/47975"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-25T19:46:31.287721+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2356,8 +2356,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3033,6 +3033,15 @@
   "Sealed & Slabbed - Pokemon Sealed": {
     "seen_ids": [
       "8069235998838",
+      "8026242416758",
+      "8004611539062",
+      "9206378889334",
+      "9145932677238",
+      "7796395933814",
+      "7760824598646",
+      "9189746999414",
+      "9261225377910",
+      "9206464807030",
       "8192198901878",
       "9206464807030",
       "7852324159606",
@@ -3227,8 +3236,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
