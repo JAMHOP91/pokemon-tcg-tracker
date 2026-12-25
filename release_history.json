@@ -1,17 +1,5 @@
 [
   {
-    "site": "Cardtopia NZ",
-    "title": "Pokemon 30th Anniversary Booster Pack",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-30th-anniversary-booster-pack",
-    "price": "$20.99",
-    "timestamp": "2026-11-16T03:01:42.112112+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/30thboosterpack.jpg?v=1794797395",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Toy Time - Pokemon TCG",
     "title": "Pokemon TCG Delta Reign Booster Box",
     "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box-pre-order-copy",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Terastal Gathering  booster pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-terastal-gathering-winner-takes-all",
+    "price": "$23.99",
+    "timestamp": "2026-12-25T02:01:03.911855+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
