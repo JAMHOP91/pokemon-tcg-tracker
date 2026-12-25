@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pikachu 048/128 (ME: 30th Celebration)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/pikachu-048-128-me-30th-celebration-holofoil",
-    "price": "$7.00",
-    "timestamp": "2026-11-16T22:16:05.396809+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789063129257_large_3a5e28eb-2baa-4e93-8bab-818b8faf37d0.jpg?v=1794556932",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Reshiram 014/128 (ME: 30th Celebration)  - Holofoil",
     "url": "https://cardbot.co.nz/products/reshiram-014-128-me-30th-celebration-holofoil",
     "price": "$2.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-25T07:34:58.867315+00:00",
     "priority": false,
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution: Pitch Black - Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-25T07:40:52.431129+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": null
