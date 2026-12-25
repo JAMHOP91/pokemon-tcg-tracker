@@ -1,17 +1,5 @@
 [
   {
-    "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pokemon TCG 30th Celebration Ditto Premium Collection",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-ditto-premium-collection",
-    "price": "$199.99",
-    "timestamp": "2026-11-18T00:08:41.334295+00:00",
-    "priority": true,
-    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Ditto-Premium-Collection.png?v=1794959627",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Toy Time - Pokemon TCG",
     "title": "Pokemon TCG Delta Reign Booster Bundle",
     "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-three-booster-blister-pre-order-copy",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: 30th Celebration Greninja ex Box",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-greninja-ex-box",
+    "price": "$175.00",
+    "timestamp": "2026-12-25T18:20:48.386304+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/beffc4_ade15e75d954486296dfaff926d7ba24~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": 3.73
   }
 ]
