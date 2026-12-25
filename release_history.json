@@ -1,17 +1,5 @@
 [
   {
-    "site": "Mr Tofu Card Store - Pokemon TCG",
-    "title": "(Pre-order) INSTORE PICK UP ONLY Pok\u00e9mon TCG: Unova Heavy Hitters Premium Collection",
-    "url": "https://mrtofu.store/products/pre-order-instore-pick-up-only-pokemon-tcg-unova-heavy-hitters-premium-collection",
-    "price": "$169.99",
-    "timestamp": "2026-11-17T04:46:05.158641+00:00",
-    "priority": false,
-    "image": "http://mrtofu.store/cdn/shop/files/HeavyHitters.png?v=1794877811",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "OCARE NZ - Pokemon TCG",
     "title": "Pok\u00e9mon TCG 30th Celebration Booster Bundle",
     "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-booster-bundle",
@@ -11997,6 +11985,18 @@
     "image": "http://sealedandslabbed.co.nz/cdn/shop/files/AscendedHeroesBoosterPack_1webp.webp?v=1771229486",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
+    "price": "$10.99",
+    "timestamp": "2026-12-25T14:40:58.647084+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
+    "limit": null,
+    "seen_count": 13,
     "msrp_ratio": null
   }
 ]
