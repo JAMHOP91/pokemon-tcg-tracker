@@ -1,18 +1,6 @@
 [
   {
     "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG 30th Celebration Booster Bundle",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-booster-bundle",
-    "price": "$129.99",
-    "timestamp": "2026-11-17T23:09:35.478104+00:00",
-    "priority": true,
-    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Booster-Bundle.jpg?v=1790809472",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 2.31
-  },
-  {
-    "site": "OCARE NZ - Pokemon TCG",
     "title": "Pokemon TCG 30th Celebration Ditto Premium Collection",
     "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-ditto-premium-collection",
     "price": "$199.99",
@@ -11997,6 +11985,18 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
     "limit": null,
     "seen_count": 13,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Flowing Fists Three Booster Blister (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.99",
+    "timestamp": "2026-12-25T18:11:06.976745+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?v=1798013592",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
