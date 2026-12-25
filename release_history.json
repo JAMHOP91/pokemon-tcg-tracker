@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Ho Oh 012/128 (ME: 30th Celebration)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/ho-oh-012-128-me-30th-celebration-holofoil",
-    "price": "$2.00",
-    "timestamp": "2026-11-16T22:16:05.396809+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789143344097_large_0ff03fdf-9b10-426a-8cec-5800673a170a.jpg?v=1794556930",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Pikachu 040/128 (ME: 30th Celebration)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/pikachu-040-128-me-30th-celebration-holofoil",
-    "price": "$7.00",
-    "timestamp": "2026-11-16T22:16:05.396809+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789061878233_large_7866beab-be64-43d8-bfc2-ee230e205b39.jpg?v=1794556930",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Articuno 018/128 (ME: 30th Celebration)  - Holofoil",
     "url": "https://cardbot.co.nz/products/articuno-018-128-me-30th-celebration-holofoil",
     "price": "$1.00",
@@ -11997,6 +11973,30 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pokemon TCG 30th Celebration Ultra Premium Day/Night Collection",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-daynight-collection",
+    "price": "$699.99",
+    "timestamp": "2026-12-25T10:11:13.316032+00:00",
+    "priority": true,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Night-Collection-1.png?v=1793248626",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Ceruledge (Pokemon Day 2024) (Cosmos Holo) (040/091) - Miscellaneous Cards & Products",
+    "url": "https://redlinetrading.co.nz/products/ceruledge-pokemon-day-2024-cosmos-holo-040-091-miscellaneous-cards-products",
+    "price": "$8.00",
+    "timestamp": "2026-12-25T10:11:13.316032+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/img20261129_10115697.jpg?v=1795905554",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
