@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Exeggcute 001/128 (ME: 30th Celebration)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/exeggcute-001-128-me-30th-celebration-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-16T22:16:05.396809+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789143911990_large_7cc31c18-7029-45eb-8a30-64369a0c5aab.jpg?v=1794556933",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Ho Oh 012/128 (ME: 30th Celebration)  - Holofoil",
     "url": "https://cardbot.co.nz/products/ho-oh-012-128-me-30th-celebration-holofoil",
     "price": "$2.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
     "limit": null,
     "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Pitch Black Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
+    "price": "$11.00",
+    "timestamp": "2026-12-25T08:40:45.376002+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
