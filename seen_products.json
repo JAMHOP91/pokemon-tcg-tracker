@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -364,7 +364,6 @@
       "9328351772911",
       "9951353700591",
       "9811362414831",
-      "9811362316527",
       "9388711182575",
       "9951353536751",
       "9951353471215",
@@ -451,9 +450,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8693048377540",
       "8584002666692",
-      "8479841648836"
+      "8479841648836",
+      "8693048377540"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -489,6 +488,15 @@
       "https://hobbymaster.co.nz/products/product/46976",
       "https://hobbymaster.co.nz/products/product/48238",
       "https://hobbymaster.co.nz/products/product/46975",
+      "https://hobbymaster.co.nz/products/product/47972",
+      "https://hobbymaster.co.nz/products/product/46974",
+      "https://hobbymaster.co.nz/products/product/47051",
+      "https://hobbymaster.co.nz/products/product/47438",
+      "https://hobbymaster.co.nz/products/product/46976",
+      "https://hobbymaster.co.nz/products/product/47431",
+      "https://hobbymaster.co.nz/products/product/46971",
+      "https://hobbymaster.co.nz/products/product/47236",
+      "https://hobbymaster.co.nz/products/product/48260",
       "https://hobbymaster.co.nz/products/product/45463",
       "https://hobbymaster.co.nz/products/product/48259",
       "https://hobbymaster.co.nz/products/product/46971",
@@ -550,6 +558,8 @@
   "Otakumart - Pre-Orders": {
     "seen_ids": [
       "8130001633341",
+      "8118255878205",
+      "8130015068221",
       "8130032828477",
       "8129992425533",
       "8129906802749",
@@ -3033,6 +3043,7 @@
       "7852324159606",
       "7962983399542",
       "8026242416758",
+      "9206471262326",
       "8026257686646",
       "7852334612598",
       "9145932677238",
