@@ -1,17 +1,5 @@
 [
   {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Pokemon TCG Delta Reign Booster Bundle",
-    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-three-booster-blister-pre-order-copy",
-    "price": "$75.00",
-    "timestamp": "2026-11-18T00:46:05.592984+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/P11222_10-10439-109_01.jpg?v=1792031749",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.33
-  },
-  {
     "site": "Cool Shit - Pokemon",
     "title": "View Pok\u00e9mon TCG: Unova Heavy Hitters Premium Collection (PRE-ORDER)",
     "url": "https://www.coolshit.co.nz/product/heavyhittersunova",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": 3.73
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 151 Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-151-booster-pack",
+    "price": "$54.99",
+    "timestamp": "2026-12-25T19:20:54.576956+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
+    "limit": null,
+    "seen_count": 11,
+    "msrp_ratio": null
   }
 ]
