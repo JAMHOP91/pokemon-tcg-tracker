@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Galarian Meowth 101/128 (ME: 30th Celebration)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/galarian-meowth-101-128-me-30th-celebration-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-16T22:16:05.396809+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789143351310_large_852dce73-d21a-47ae-9a8f-9e6e23550c30.jpg?v=1794556936",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Poke Pad 126/128 (ME: 30th Celebration)  - Holofoil",
     "url": "https://cardbot.co.nz/products/poke-pad-126-128-me-30th-celebration-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-30th-celebration-mini-tin-lapras.jpg?v=1795916256",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG - Mega Evolutions Pitch Black Booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-evolutions-pitch-black-booster-x1",
+    "price": "$10.99",
+    "timestamp": "2026-12-25T05:30:55.164912+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pitch-black-booster-bundle.png?v=1784072331",
+    "limit": "limit 6 per person",
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
