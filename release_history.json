@@ -1,18 +1,6 @@
 [
   {
     "site": "Cool Shit - Pokemon",
-    "title": "View Pok\u00e9mon TCG: Mega Evolution Pitch Black Booster (PRE-ORDER)",
-    "url": "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-    "price": "NZ$359.00",
-    "timestamp": "2026-11-18T05:16:04.683812+00:00",
-    "priority": false,
-    "image": "https://assets.bigcartel.com/product_images/425269320/17.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Cool Shit - Pokemon",
     "title": "View          Pok\u00e9mon TCG: Mega Evolution\u2014Delta Reign Booster (PRE-ORDER)",
     "url": "https://www.coolshit.co.nz/product/DELTABOOSTERBOX",
     "price": "NZ$359.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 3,
     "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
+    "price": "$359.99",
+    "timestamp": "2026-12-25T22:51:19.155138+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
+    "limit": "Maximum 6 per person",
+    "seen_count": 10,
+    "msrp_ratio": 1.04
   }
 ]
