@@ -827,6 +827,9 @@
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-valentine-s-box-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-three-booster-blister-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-complete-set-of-products-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-valentine-s-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-pok\u00e9mon-day-2027-collection-pre-order",
@@ -3225,8 +3228,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
