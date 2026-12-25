@@ -1,17 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG ME03 Perfect Order Booster Box",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
-    "price": "$300.00",
-    "timestamp": "2026-11-17T01:46:34.556742+00:00",
-    "priority": false,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": null
-  },
-  {
     "site": "Mr Tofu Card Store - Pokemon TCG",
     "title": "(Pre-order) INSTORE PICK UP ONLY Pok\u00e9mon TCG: Unova Heavy Hitters Premium Collection",
     "url": "https://mrtofu.store/products/pre-order-instore-pick-up-only-pokemon-tcg-unova-heavy-hitters-premium-collection",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 10,
     "msrp_ratio": 1.17
+  },
+  {
+    "site": "Sealed & Slabbed - Pokemon Sealed",
+    "title": "Pokemon: Mega Evolution: Ascended Heroes: Sealed Booster Pack (English)",
+    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-ascended-heroes-sealed-booster-pack-english",
+    "price": "$19.99",
+    "timestamp": "2026-12-25T14:11:16.799452+00:00",
+    "priority": true,
+    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/AscendedHeroesBoosterPack_1webp.webp?v=1771229486",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
   }
 ]
