@@ -1,18 +1,6 @@
 [
   {
     "site": "Razor Leaf - Pokemon TCG",
-    "title": "Pokemon TCG - Paldea Evolved Elite Trainer Box",
-    "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-paldea-evolved-elite-trainer-box",
-    "price": "$370.00",
-    "timestamp": "2026-11-16T03:16:11.314574+00:00",
-    "priority": false,
-    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG-2107.webp?v=1786436851",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Razor Leaf - Pokemon TCG",
     "title": "Pokemon TCG - Shining Fates Elite Trainer Box",
     "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-shining-fates-elite-trainer-box",
     "price": "$299.99",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME03 Perfect Order Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
+    "price": "$300.00",
+    "timestamp": "2026-12-25T03:10:51.989605+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
+    "limit": null,
+    "seen_count": 12,
     "msrp_ratio": null
   }
 ]
