@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Poke Pad 126/128 (ME: 30th Celebration)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/poke-pad-126-128-me-30th-celebration-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-16T22:16:05.396809+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1789143355207_large_d4d2d38a-751a-4405-bc8b-ce67b04d731a.jpg?v=1794556933",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Victini 013/128 (ME: 30th Celebration)  - Holofoil",
     "url": "https://cardbot.co.nz/products/victini-013-128-me-30th-celebration-holofoil",
     "price": "$1.00",
@@ -11997,6 +11985,18 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pitch-black-booster-bundle.png?v=1784072331",
     "limit": "limit 6 per person",
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Mega Forces Tin",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-forces-tin-pre-order",
+    "price": "$59.99",
+    "timestamp": "2026-12-25T06:10:56.762146+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
