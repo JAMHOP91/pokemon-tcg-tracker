@@ -1,18 +1,6 @@
 [
   {
     "site": "Cool Shit - Pokemon",
-    "title": "View Pok\u00e9mon TCG: Unova Heavy Hitters Premium Collection (PRE-ORDER)",
-    "url": "https://www.coolshit.co.nz/product/heavyhittersunova",
-    "price": "NZ$199.00",
-    "timestamp": "2026-11-18T05:16:04.683812+00:00",
-    "priority": false,
-    "image": "https://assets.bigcartel.com/product_images/435025116/Cool+Shit+Product+Images+_1_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Cool Shit - Pokemon",
     "title": "View Pok\u00e9mon TCG: Mega Evolution Pitch Black Booster (PRE-ORDER)",
     "url": "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
     "price": "NZ$359.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
     "limit": null,
     "seen_count": 11,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014 Ascended Heroes Elite Trainer Box",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$114.99",
+    "timestamp": "2026-12-25T19:34:49.878933+00:00",
+    "priority": true,
+    "image": "http://popstop.co.nz/cdn/shop/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976_grande.jpg?v=1771530454",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
