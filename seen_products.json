@@ -412,8 +412,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2413,9 +2413,11 @@
       "9266891882694",
       "9266866847942",
       "8789885321414",
-      "9266858164422",
+      "9210561986758",
+      "9266866847942",
       "9210544128198",
-      "9210561986758"
+      "9266858164422",
+      "9266891882694"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2773,6 +2775,7 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
+      "10618623819860",
       "10170361905236",
       "10280790261844",
       "10564313219156",
@@ -2986,10 +2989,10 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
+      "9381118279934",
       "9190592971006",
-      "9173828796670",
       "9233032642814",
-      "9381118279934"
+      "9173828796670"
     ],
     "zero_streak": 0,
     "warned": false,
