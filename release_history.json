@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Exeggcute 001/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/exeggcute-001-131-sv-prismatic-evolutions-reverse-holofoil",
-    "price": "$1248.00",
-    "timestamp": "2026-11-19T00:24:52.366253+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20260314_adf28ecd-6dbb-4d3b-990c-c062f2e34b57_1773476655059.jpg?v=1795047848",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Cleansing Gloves 136/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/cleansing-gloves-136-172-swsh09-brilliant-stars-reverse-holofoil",
     "price": "$1248.00",
@@ -11997,6 +11985,18 @@
     "image": "https://static.wixstatic.com/media/f9a8f0_e10bb6696427410ab78ce7a2227c6059~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
+    "price": "$15.99",
+    "timestamp": "2026-12-26T06:31:14.863163+00:00",
+    "priority": true,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
+    "limit": null,
+    "seen_count": 15,
     "msrp_ratio": null
   }
 ]
