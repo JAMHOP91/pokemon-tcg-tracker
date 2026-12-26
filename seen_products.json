@@ -412,8 +412,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -505,7 +505,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-26T18:46:26.146247+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -686,6 +686,7 @@
   },
   "WP Games - Pre-Orders": {
     "seen_ids": [
+      "9951353700591",
       "9906036736239",
       "9906036834543",
       "9951353700591",
@@ -763,8 +764,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618623819860",
-      "10618588528724"
+      "10618588528724",
+      "10618623819860"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2685,6 +2686,14 @@
       "10171578286320",
       "15471458222387",
       "15563206132019",
+      "10111551209712",
+      "15563214782771",
+      "15471093776691",
+      "9982539989232",
+      "10171572912368",
+      "15471514386739",
+      "10112184385776",
+      "15471516385587",
       "15471048098099",
       "15472579871027",
       "15471093776691",
