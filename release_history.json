@@ -1,18 +1,6 @@
 [
   {
     "site": "Cool Shit - Pokemon",
-    "title": "View Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection (PRE-ORDER)",
-    "url": "https://www.coolshit.co.nz/product/MegaRayquaza",
-    "price": "NZ$110.00",
-    "timestamp": "2026-11-18T05:31:33.847072+00:00",
-    "priority": false,
-    "image": "https://assets.bigcartel.com/product_images/435024927/1.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Cool Shit - Pokemon",
     "title": "View Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection",
     "url": "https://www.coolshit.co.nz/product/POKEMONDAY",
     "price": "NZ$110.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Evolution Delta Reign Elite Trainer Box",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+    "price": "$150.00",
+    "timestamp": "2026-12-26T00:10:44.219356+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.webp?v=1794007419",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": 1.41
   }
 ]
