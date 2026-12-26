@@ -1,18 +1,6 @@
 [
   {
     "site": "Pop Stop - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution - Perfect Order Booster (Single)",
-    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-single",
-    "price": "$9.99",
-    "timestamp": "2026-11-18T20:40:08.401480+00:00",
-    "priority": false,
-    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Pop Stop - Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution: Pitch Black - Booster (Single)",
     "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-single",
     "price": "$9.99",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 8,
     "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon  - Delta Reign Single Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-live-stream-delta-reign-single-sleeved-booster-pack",
+    "price": "$10.20",
+    "timestamp": "2026-12-26T04:10:43.133744+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/1600_1.jpg?v=1794297147",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": 1.06
   }
 ]
