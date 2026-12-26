@@ -1,18 +1,6 @@
 [
   {
     "site": "Cool Shit - Pokemon",
-    "title": "View Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection",
-    "url": "https://www.coolshit.co.nz/product/POKEMONDAY",
-    "price": "NZ$110.00",
-    "timestamp": "2026-11-18T05:31:33.847072+00:00",
-    "priority": false,
-    "image": "https://assets.bigcartel.com/product_images/435024966/2.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Cool Shit - Pokemon",
     "title": "View Pok\u00e9mon TCG: Valentine\u2019s Box",
     "url": "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-pok%C3%A9mon-day-2027-collection",
     "price": "NZ$36.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 4,
     "msrp_ratio": 1.41
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "My Little Pony Friendship Eternal Fun Moments Collector Cards Series 4 - Assorted",
+    "url": "https://toytime.co.nz/products/my-little-pony-friendship-eternal-fun-moments-collector-cards-series-4-assorted",
+    "price": "$4.95",
+    "timestamp": "2026-12-26T02:30:54.101706+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/mlp3.png?v=1796947320",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
   }
 ]
