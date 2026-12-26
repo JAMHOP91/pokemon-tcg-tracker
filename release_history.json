@@ -1,18 +1,6 @@
 [
   {
     "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pok\u00e9mon: Mega Evolution: Lumiose City: Mini Tin: Feraligatr (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-lumiose-city-mini-tin-feraligatr-english",
-    "price": "$29.99",
-    "timestamp": "2026-11-20T05:04:32.845000+00:00",
-    "priority": true,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/LumioseCityMiniTins_Feraligatr_1webp.webp?v=1780644387",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pok\u00e9mon: Mega Evolution: Lumiose City: Mini Tin: Salamence (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-lumiose-city-mini-tin-salamence-english",
     "price": "$26.99",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Moonlight Tin (Single, Assorted)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-moonlight-tin-single-assorted",
+    "price": "$49.99",
+    "timestamp": "2026-12-26T23:10:53.935737+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Moonlit-Tin-Mega-Clefable_EN_grande.jpg?v=1776291366",
+    "limit": null,
+    "seen_count": 10,
     "msrp_ratio": null
   }
 ]
