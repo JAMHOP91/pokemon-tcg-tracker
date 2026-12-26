@@ -1,17 +1,5 @@
 [
   {
-    "site": "PlayX - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Pokemon TCG: 30th Celebration Ditto Premium Collection (Limit 2 per Customer) (Pre-Order)",
-    "url": "https://www.playx.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-night-limit-1-per-customer-pre-order-copy",
-    "price": "$169.99",
-    "timestamp": "2026-11-20T02:05:06.655808+00:00",
-    "priority": true,
-    "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Ditto-Premium-Collection_EN_1.jpg?v=1790908172",
-    "limit": "Limit 2 per Customer",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "OCARE NZ - Pokemon TCG",
     "title": "Pokemon TCG 30th Celebration Ultra Premium Day/Night Collection",
     "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-daynight-collection",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 11,
     "msrp_ratio": 1.25
+  },
+  {
+    "site": "WP Games - Pre-Orders",
+    "title": "Pokemon TCG: Mega Evolution - Flowing Fists Three Booster Blister (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.99",
+    "timestamp": "2026-12-26T19:46:21.685603+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?v=1798013592",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
   }
 ]
