@@ -1,17 +1,5 @@
 [
   {
-    "site": "MetaLife - Pokemon TCG",
-    "title": "Pokemon TCG - Mega Evolution 6 Delta Reign Elite Trainer Box",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-6-delta-reign-elite-trainer-box",
-    "price": "$168.00",
-    "timestamp": "2026-11-19T23:20:18.146985+00:00",
-    "priority": true,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/delta-reign-etb-milsims-1.jpg?v=1791853048",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": 1.61
-  },
-  {
     "site": "JB Hi-Fi NZ",
     "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Elite Trainer Box",
     "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
@@ -11997,6 +11985,18 @@
     "image": "http://collectorsguild.co.nz/cdn/shop/files/ffetb.jpg?v=1798267965",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Mega Forces Tin",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-forces-tin-pre-order",
+    "price": "$59.99",
+    "timestamp": "2026-12-26T09:07:03.503485+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
