@@ -1,29 +1,5 @@
 [
   {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Cleansing Gloves 136/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/cleansing-gloves-136-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$1248.00",
-    "timestamp": "2026-11-19T00:39:10.974460+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776401990403_d1becd1e-fb9a-4305-9f7c-726b44d623cd_1776401990403.webp?v=1795047887",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: 30th Celebration Tin Sylveon",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-tin-sylveon",
-    "price": "$99.00",
-    "timestamp": "2026-11-19T02:05:58.356047+00:00",
-    "priority": true,
-    "image": "https://static.wixstatic.com/media/beffc4_3f3c4849b7d441818194ab5c03f28966~mv2.avif/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Cardtopia NZ",
     "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
     "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 15,
     "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Booster Bundle",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$60",
+    "timestamp": "2026-12-26T06:40:44.234358+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488389-Product-0-I-639307275006182318.jpg?height=630&amp;pad_color=ffffff&amp;v=1797559781&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Delta Reign Booster Pack",
+    "url": "https://goblingames.nz/products/delta-reign-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-26T06:40:44.234358+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/712099.jpg?v=1790976400",
+    "limit": null,
+    "seen_count": 10,
+    "msrp_ratio": 1.25
   }
 ]
