@@ -1,29 +1,5 @@
 [
   {
-    "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pokemon TCG Mega Evolutions 2 pack Blister pack",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-evolutions-2-pack-blister-pack",
-    "price": "$31.99",
-    "timestamp": "2026-11-18T21:38:44.187913+00:00",
-    "priority": true,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/PokemonTCG-Megaevolutions2packBlister.jpg?v=1790806747",
-    "limit": null,
-    "seen_count": 5,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Razor Leaf - Pokemon TCG",
-    "title": "[hololive OFFICIAL CARD GAME] hBP07e Diva Fever - Booster Box",
-    "url": "https://www.razorleaf.co.nz/products/hololive-official-card-game-hbp07e-diva-fever-booster-box",
-    "price": "$109.99",
-    "timestamp": "2026-11-18T22:25:19.836731+00:00",
-    "priority": false,
-    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG_4426.webp?v=1795039846",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Exeggcute 001/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/exeggcute-001-131-sv-prismatic-evolutions-reverse-holofoil",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-26T04:40:44.525243+00:00",
     "priority": false,
     "image": "http://animalkingdoms.co.nz/cdn/shop/files/Pokemon_TCG__Perfect_Order_Booster-3.png?v=1785386500",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG NZ",
+    "title": "Pok\u00e9mon TCG Destined Rivals Booster Box",
+    "url": "https://www.tcgnz.co.nz/product-page/pre-order-pok\u00e9mon-tcg-destined-rivals-booster-box",
+    "price": "$1,000.00",
+    "timestamp": "2026-12-26T05:11:07.993307+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/f9a8f0_92a94fd7600944d6b603230fca0cfcb7~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG NZ",
+    "title": "POK\u00c9MON TCG Scarlet & Violet 8.5 Prismatic Evolutions Binder Collection",
+    "url": "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-binder-collection",
+    "price": "$64.00",
+    "timestamp": "2026-12-26T05:11:07.993307+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/f9a8f0_e10bb6696427410ab78ce7a2227c6059~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
