@@ -1,17 +1,5 @@
 [
   {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pokemon: Mega Evolution: Perfect Order: Sealed Booster Pack Blister: Makuhita Art (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-perfect-order-sealed-booster-pack-blister-makuhita-art-english",
-    "price": "$14.99",
-    "timestamp": "2026-11-20T01:47:56.064627+00:00",
-    "priority": false,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/PerfectOrderSingleBlisterMakuhita_1webp.webp?v=1775104439",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "PlayX - Pokemon Pre-Orders",
     "title": "[RESTOCK] Pokemon TCG: 30th Celebration Ditto Premium Collection (Limit 2 per Customer) (Pre-Order)",
     "url": "https://www.playx.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-night-limit-1-per-customer-pre-order-copy",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 13,
     "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Delta Reign Booster Pack",
+    "url": "https://goblingames.nz/products/delta-reign-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-26T19:05:07.670462+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/712099.jpg?v=1790976400",
+    "limit": null,
+    "seen_count": 11,
+    "msrp_ratio": 1.25
   }
 ]
