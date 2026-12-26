@@ -1,53 +1,5 @@
 [
   {
-    "site": "Cardtopia NZ",
-    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
-    "price": "$360.00",
-    "timestamp": "2026-11-19T08:01:35.333034+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.06
-  },
-  {
-    "site": "Cardtopia NZ",
-    "title": "Pokemon  - Delta Reign Single Sleeved Booster Pack",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-live-stream-delta-reign-single-sleeved-booster-pack",
-    "price": "$10.20",
-    "timestamp": "2026-11-19T08:01:35.333034+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/1600_1.jpg?v=1794297147",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.09
-  },
-  {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Flowing Fists 3-Booster Blister | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/flowing-fists-3-booster-blister-pokemon-tcg",
-    "price": "$32.00",
-    "timestamp": "2026-11-19T23:01:32.736490+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Flowing Fists Booster Bundle | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/flowing-fists-booster-bundle-pokemon-tcg",
-    "price": "$60.00",
-    "timestamp": "2026-11-19T23:01:32.736490+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Otakumart - Pre-Orders",
     "title": "[SOLD OUT] Flowing Fists Elite Trainer Box | Pokemon TCG",
     "url": "https://otakumart.co.nz/products/flowing-fists-elite-trainer-box-pokemon-tcg",
@@ -11998,5 +11950,53 @@
     "limit": null,
     "seen_count": 10,
     "msrp_ratio": 1.25
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order-pick-up-only-limit-1",
+    "price": "$65.00",
+    "timestamp": "2026-12-26T07:01:17.914903+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbu.jpg?v=1798268161",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order-pick-up-only-limit-1",
+    "price": "$130.00",
+    "timestamp": "2026-12-26T07:01:17.914903+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffetb.jpg?v=1798267965",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Three Booster Blister Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-three-booster-blister-pre-order-pick-up-only-limit-1",
+    "price": "$35.00",
+    "timestamp": "2026-12-26T07:01:17.914903+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbl.jpg?v=1798267674",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-booster-box-pre-order-pick-up-only-limit-1",
+    "price": "$360.00",
+    "timestamp": "2026-12-26T07:01:17.914903+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffb.jpg?v=1798267098",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
