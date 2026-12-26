@@ -1,18 +1,6 @@
 [
   {
     "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pok\u00e9mon: Mega Evolution: Ascended Heroes: Sealed Booster Bundle (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-ascended-heroes-sealed-booster-bundle-english-1",
-    "price": "$149.99",
-    "timestamp": "2026-11-20T01:47:56.064627+00:00",
-    "priority": true,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/AscendedHeroes-BoosterBundle_1.webp?v=1776939400",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pokemon: Mega Evolution: Perfect Order: Sealed Booster Pack Blister: Makuhita Art (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-perfect-order-sealed-booster-pack-blister-makuhita-art-english",
     "price": "$14.99",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution-Pitch Black Booster Pack",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
+    "price": "$9.95",
+    "timestamp": "2026-12-26T18:30:57.117938+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
+    "limit": null,
+    "seen_count": 13,
     "msrp_ratio": null
   }
 ]
