@@ -54,7 +54,11 @@
       "7330100445333",
       "7439084388501",
       "7439125512341",
-      "7330099691669"
+      "7330101330069",
+      "7330099691669",
+      "7330088353941",
+      "7439084388501",
+      "7439107129493"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -144,6 +148,8 @@
       "8850541740195",
       "15460993990819",
       "9227332059299",
+      "9231224963235",
+      "9231080751267",
       "8668035317923",
       "7409030103203",
       "9231080751267",
@@ -412,8 +418,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -503,9 +509,9 @@
       "https://hobbymaster.co.nz/products/product/48258",
       "https://hobbymaster.co.nz/products/product/48259"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-26T11:31:22.297911+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -850,8 +856,8 @@
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
-      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-valentine-s-box-pre-order",
-      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order"
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-three-booster-blister-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-case-of-boxes-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2303,6 +2309,7 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533442891939",
       "15533458948259",
       "15533436666019",
       "15533410287779",
@@ -2539,6 +2546,12 @@
       "9067221254293",
       "15497208692885",
       "15489103822997",
+      "15497093546133",
+      "15558399131797",
+      "15497132540053",
+      "15488902693013",
+      "15497208692885",
+      "9285822251157",
       "9152299892885",
       "15401330835605",
       "15558399131797",
