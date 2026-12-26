@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Masters - Pre-Orders",
-    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
-    "price": "$120.00",
-    "timestamp": "2026-11-20T00:52:39.585987+00:00",
-    "priority": false,
-    "image": "https://cardmasters.co.nz/cdn/shop/files/Mega-Rayquaza-ex-Premium-Tournament-Collection_EN-removebg-preview_1200x1174.png?v=1795135808",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Masters - Pre-Orders",
-    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-    "price": "$32.00",
-    "timestamp": "2026-11-20T00:52:39.585987+00:00",
-    "priority": true,
-    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Masters - Pre-Orders",
     "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
     "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
     "price": "$65.00",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-26T12:34:53.847126+00:00",
     "priority": true,
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Elite_Trainer_Box.jpg?v=1798287187",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon Pre-Orders",
+    "title": "Pokemon TCG ME07 Flowing Three Booster Bliter Preorder, ship on February 06 2027",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me07-flowing-three-booster-bliter",
+    "price": "$32.00",
+    "timestamp": "2026-12-26T12:46:05.996224+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Three_Booster_Blister.jpg?v=1798287449",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME07 Flowing Three Booster Bliter Preorder, ship on February 06 2027",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me07-flowing-three-booster-bliter",
+    "price": "$32.00",
+    "timestamp": "2026-12-26T12:46:05.996224+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Three_Booster_Blister.jpg?v=1798287449",
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
