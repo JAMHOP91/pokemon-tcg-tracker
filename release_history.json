@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Masters - Pre-Orders",
-    "title": "[RESTOCK] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
-    "price": "$350.00",
-    "timestamp": "2026-11-20T00:52:39.585987+00:00",
-    "priority": true,
-    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Masters - Pre-Orders",
-    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
-    "price": "$120.00",
-    "timestamp": "2026-11-20T00:52:39.585987+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Masters - Pre-Orders",
     "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection",
     "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
     "price": "$120.00",
@@ -11997,6 +11973,30 @@
     "image": "https://static.wixstatic.com/media/6f86e7_5c3d9d5e79774b2ea7550c08388eb137~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon Pre-Orders",
+    "title": "Pokemon TCG ME07 Flowing Fists ETB Preorder, ship on February 06 2027",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me07-flowing-fists-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-26T12:34:53.847126+00:00",
+    "priority": true,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Elite_Trainer_Box.jpg?v=1798287187",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME07 Flowing Fists ETB Preorder, ship on February 06 2027",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me07-flowing-fists-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-26T12:34:53.847126+00:00",
+    "priority": true,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Elite_Trainer_Box.jpg?v=1798287187",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
