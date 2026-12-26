@@ -1,30 +1,6 @@
 [
   {
     "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Flowing Fists Elite Trainer Box | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/flowing-fists-elite-trainer-box-pokemon-tcg",
-    "price": "$120.00",
-    "timestamp": "2026-11-19T23:01:32.736490+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Flowing Fists Booster Pack | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/flowing-fists-booster-pack-pokemon-tcg",
-    "price": "$10.00",
-    "timestamp": "2026-11-19T23:01:32.736490+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Otakumart - Pre-Orders",
     "title": "[SOLD OUT] Flowing Fists Booster Box | Pokemon TCG",
     "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
     "price": "$330.00",
@@ -11997,6 +11973,30 @@
     "image": "http://collectorsguild.co.nz/cdn/shop/files/ffb.jpg?v=1798267098",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$330.00",
+    "timestamp": "2026-12-26T07:16:29.262881+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Ascended Heroes Focused Fighters - Premium Collection",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-ascended-heroes-focused-fighters-premium-collection",
+    "price": "$249.99",
+    "timestamp": "2026-12-26T07:16:29.262881+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/PokemonTCGAscendedHeroesFocusedFighters-PremiumCollection.jpg?v=1793221014",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
