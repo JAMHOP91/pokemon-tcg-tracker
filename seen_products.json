@@ -503,9 +503,9 @@
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/45463"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-26T23:41:10.279410+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2413,6 +2413,8 @@
       "8789885321414",
       "9210544128198",
       "8970824843462",
+      "8789885321414",
+      "9210544128198",
       "9266866847942",
       "9266858164422",
       "9267015024838",
@@ -2468,8 +2470,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3245,8 +3247,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
