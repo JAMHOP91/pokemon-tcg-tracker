@@ -503,9 +503,9 @@
       "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/46971"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-26T08:01:15.748240+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -547,6 +547,8 @@
   },
   "Otakumart - Pre-Orders": {
     "seen_ids": [
+      "8118255878205",
+      "8130032828477",
       "8118256566333",
       "8130001633341",
       "8129992425533",
@@ -2303,6 +2305,8 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533410287779",
+      "15533436666019",
       "15533458948259",
       "15533436666019",
       "15533419954339",
@@ -2586,6 +2590,7 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
+      "8888685723671",
       "9141361606679",
       "8888685723671",
       "9041950081047",
