@@ -412,8 +412,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -503,9 +503,9 @@
       "https://hobbymaster.co.nz/products/product/47438",
       "https://hobbymaster.co.nz/products/product/47974"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-26T19:41:05.402218+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -763,8 +763,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618623819860",
-      "10618588528724"
+      "10618588528724",
+      "10618623819860"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -815,7 +815,7 @@
   },
   "Collectors Guild - Pokemon Pre-Orders": {
     "seen_ids": [
-      "15629769933033",
+      "15629758464233",
       "15629763248361",
       "15629758464233",
       "15629778616553"
@@ -2390,8 +2390,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2410,6 +2410,10 @@
   "Toy Time - Pokemon TCG": {
     "seen_ids": [
       "9266858164422",
+      "9267015024838",
+      "9210544128198",
+      "9266891882694",
+      "9210561986758",
       "8789885321414",
       "9266866847942",
       "9267015024838",
@@ -3020,7 +3024,9 @@
       "9577428353301",
       "9690402259221",
       "9690403602709",
-      "9667703275797"
+      "9530379600149",
+      "9667703275797",
+      "9690402259221"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3145,6 +3151,8 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-night-umbreon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-ascended-heroes-mega-emboar-tin",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-greninja-ex-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-sylveon-ex-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-tin-sylveon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-ultra-premium-collections-day-espeon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-mini-tin-assorted"
