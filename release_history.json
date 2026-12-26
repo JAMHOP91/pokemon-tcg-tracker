@@ -1,30 +1,6 @@
 [
   {
     "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pokemon: Mega Evolution: Chaos Rising: Sealed Booster Box (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-chaos-rising-sealed-booster-box-english",
-    "price": "$339.99",
-    "timestamp": "2026-11-20T01:47:56.064627+00:00",
-    "priority": false,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/ChaosRisingEliteBoosterBox_1webp.webp?v=1776938232",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pokemon: Mega Evolution: Chaos Rising: Sealed Booster Pack Blister: Chikorita Coin (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-chaos-rising-sealed-booster-pack-blister-chikorita-coin-english",
-    "price": "$14.99",
-    "timestamp": "2026-11-20T01:47:56.064627+00:00",
-    "priority": false,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/ChaosRisingChecklaneBlister_1webp.webp?v=1776938722",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pok\u00e9mon: Mega Evolution: Ascended Heroes: Sealed Booster Bundle (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-ascended-heroes-sealed-booster-bundle-english-1",
     "price": "$149.99",
@@ -11997,6 +11973,30 @@
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "JB Hi-Fi NZ",
+    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Booster Bundle",
+    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$60",
+    "timestamp": "2026-12-26T17:20:50.370269+00:00",
+    "priority": true,
+    "image": "https://www.jbhifi.co.nz/cdn/shop/files/488389-Product-0-I-639307275006182318.jpg?height=630&amp;pad_color=ffffff&amp;v=1797559781&amp;width=1200",
+    "limit": "Limit 1 per order",
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Bundle | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-bundle-pokemon-tcg",
+    "price": "$60.00",
+    "timestamp": "2026-12-26T17:20:50.370269+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
