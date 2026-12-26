@@ -412,8 +412,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -547,7 +547,6 @@
   },
   "Otakumart - Pre-Orders": {
     "seen_ids": [
-      "8129906802749",
       "8130001633341",
       "8118255878205",
       "8118257647677",
@@ -3205,6 +3204,7 @@
       "7050593370184",
       "7037120020552",
       "7037120610376",
+      "7050593370184",
       "7139898785864",
       "7050592714824"
     ],
