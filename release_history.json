@@ -1,30 +1,6 @@
 [
   {
     "site": "JB Hi-Fi NZ",
-    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Elite Trainer Box",
-    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
-    "price": "$120",
-    "timestamp": "2026-11-19T23:32:38.250018+00:00",
-    "priority": true,
-    "image": "http://www.jbhifi.co.nz/cdn/shop/files/488388-Product-0-I-639307273213298502_1024x1024.jpg",
-    "limit": "Limit 1 per order",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "JB Hi-Fi NZ",
-    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Blister",
-    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
-    "price": "$9.50",
-    "timestamp": "2026-11-19T23:32:38.250018+00:00",
-    "priority": true,
-    "image": "http://www.jbhifi.co.nz/cdn/shop/files/488386-Product-0-I-639307268405364604_1024x1024.jpg",
-    "limit": "Limit 1 per order",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "JB Hi-Fi NZ",
     "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Three-Booster Blister",
     "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
     "price": "$32",
@@ -11997,6 +11973,30 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemonmegaforcestin.png?v=1796769311",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-26T09:10:44.710655+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
+    "limit": null,
+    "seen_count": 7,
+    "msrp_ratio": 1.04
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Topps Flagship Premier League 2026/27 - Pack",
+    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-27-pack",
+    "price": "$9.00",
+    "timestamp": "2026-12-26T09:10:44.710655+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/sportc.png?v=1795396897",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
