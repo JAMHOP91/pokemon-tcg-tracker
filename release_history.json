@@ -1,17 +1,5 @@
 [
   {
-    "site": "Kidzstuffonline - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
-    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
-    "price": "$10.99",
-    "timestamp": "2026-11-18T06:01:31.503024+00:00",
-    "priority": false,
-    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
-    "limit": null,
-    "seen_count": 7,
-    "msrp_ratio": null
-  },
-  {
     "site": "OCARE NZ - Pokemon TCG",
     "title": "Pokemon TCG 30th Celebration Ditto Premium Collection",
     "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-ditto-premium-collection",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution: Pitch Black - Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-26T03:10:50.190012+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
