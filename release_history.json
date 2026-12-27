@@ -1,29 +1,5 @@
 [
   {
-    "site": "MetaLife - Pokemon TCG",
-    "title": "[PRE-ORDER] Pokemon TCG - Unova Heavy Hitters Premium Collection Box",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection-box",
-    "price": "$228.00",
-    "timestamp": "2026-11-22T11:01:46.312860+00:00",
-    "priority": false,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/71hgB1PlK4L._AC_SL1000_d1ff0274-2259-4675-bcb7-97f7d0006286.jpg?v=1775448458",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Magic Red Dragon - Pokemon Pre-Orders",
-    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Complete set of products PRE- ORDER",
-    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-complete-set-of-products-pre-order",
-    "price": "$709.00",
-    "timestamp": "2026-11-22T21:46:06.000590+00:00",
-    "priority": true,
-    "image": "https://static.wixstatic.com/media/6f86e7_d1ffc6f9841249b8aa3fecaef3cb95d0~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Poke Pad 126/128 (ME: 30th Celebration)  - Holofoil",
     "url": "https://cardbot.co.nz/products/poke-pad-126-128-me-30th-celebration-holofoil",
@@ -11997,6 +11973,30 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Elite_Trainer_Box.jpg?v=1798287187",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+    "price": "NZ$55.00",
+    "timestamp": "2026-12-27T12:40:48.870304+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460503/Untitled+design+_1_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order-pick-up-only-limit-1",
+    "price": "$65.00",
+    "timestamp": "2026-12-27T12:40:48.870304+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbu.jpg?v=1798268161",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
