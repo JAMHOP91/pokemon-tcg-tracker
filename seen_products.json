@@ -19,10 +19,10 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSETB"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -322,6 +322,9 @@
       "10393464865008",
       "10119290454256",
       "10393465880816",
+      "10393464865008",
+      "10119290454256",
+      "10070962241776",
       "10383916269808",
       "10399800885488"
     ],
@@ -409,8 +412,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2412,6 +2415,8 @@
       "9267015024838",
       "9210561986758",
       "9266891882694",
+      "9266866847942",
+      "9267015024838",
       "9317902450886",
       "9210544128198",
       "9266858164422"
@@ -2774,6 +2779,8 @@
       "10564313219156",
       "10170166575188",
       "10170361905236",
+      "8063603605588",
+      "10170166575188",
       "10618588528724",
       "10618623819860",
       "10280790261844"
@@ -3214,6 +3221,7 @@
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
       "7037120020552",
+      "7050592714824",
       "7037120610376",
       "7050593370184",
       "7139898785864",
@@ -3238,8 +3246,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
