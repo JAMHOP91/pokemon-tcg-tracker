@@ -24,7 +24,8 @@
       "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
       "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2390,8 +2391,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2470,8 +2471,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2605,7 +2606,7 @@
       "9041950081047",
       "9029914296343",
       "8888685723671",
-      "9141361606679"
+      "9029914296343"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2776,6 +2777,7 @@
   "Game Corner - Pokemon": {
     "seen_ids": [
       "10170166575188",
+      "8063603605588",
       "10280790261844",
       "10170361905236",
       "8063603605588",
@@ -2980,6 +2982,7 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
+      "9233032642814",
       "9173828796670",
       "9233032642814",
       "9381118279934",
@@ -3012,7 +3015,6 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9530379600149",
       "9690403602709",
       "9577428353301",
       "9690402259221",
@@ -3239,8 +3241,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
