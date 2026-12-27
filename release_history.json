@@ -1,18 +1,6 @@
 [
   {
     "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Espeon [Day] (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-espeon-day-english",
-    "price": "$44.99",
-    "timestamp": "2026-11-20T05:50:28.687267+00:00",
-    "priority": true,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/30thCelebrationMiniTin-Espeonwebp.webp?v=1795153836",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Umbreon [Night] (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-umbreon-night-english",
     "price": "$44.99",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 12,
     "msrp_ratio": 1.25
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG Scarlet & Violet 8 Surging Sparks - x36 Boosters SEALED BOX",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-scarlet-violet-8-surging-sparks-x36-boosters-sealed-box",
+    "price": "$499.90",
+    "timestamp": "2026-12-27T03:16:18.576863+00:00",
+    "priority": false,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/SurgingSparks.jpg?v=1731572014",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
   }
 ]
