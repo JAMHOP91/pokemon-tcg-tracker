@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Claydol 059/172 (SWSH09: Brilliant Stars)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/claydol-059-172-swsh09-brilliant-stars-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-11-22T23:02:00.649269+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1776400689383_f0b19abb-8ef5-4229-91a4-909d6e9aa9a5_1776400689383.webp?v=1795388102",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Cool Shit - Pokemon",
     "title": "View    Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister (PRE-ORDER)",
     "url": "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 13,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 30th Anniversary Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-30th-anniversary-booster-pack",
+    "price": "$20.99",
+    "timestamp": "2026-12-27T17:10:53.142273+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/30thboosterpack.jpg?v=1794797395",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
