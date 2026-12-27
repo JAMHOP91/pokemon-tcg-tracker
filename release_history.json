@@ -1,17 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG ME06 Delta Reign ETB",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
-    "price": "$130.00",
-    "timestamp": "2026-11-23T10:17:50.370400+00:00",
-    "priority": false,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
-    "limit": null,
-    "seen_count": 3,
-    "msrp_ratio": 1.24
-  },
-  {
     "site": "PlayX - Pokemon Pre-Orders",
     "title": "[RESTOCK] Pokemon TCG: 30th Celebration Ditto Premium Collection (Limit 2 per Customer) (Pre-Order)",
     "url": "https://www.playx.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-night-limit-1-per-customer-pre-order-copy",
@@ -11997,6 +11985,18 @@
     "image": "https://assets.bigcartel.com/product_images/435460545/Untitled+design+_2_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Perfect Order Single Pack",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-perfect-order-single-pack",
+    "price": "$9.99",
+    "timestamp": "2026-12-27T23:34:49.710042+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/2026-06-26140207.jpg?v=1782439750",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
