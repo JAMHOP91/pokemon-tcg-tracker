@@ -1,29 +1,5 @@
 [
   {
-    "site": "Razor Leaf - Pokemon TCG",
-    "title": "Pokemon TCG - Delta Reign Booster Box",
-    "url": "https://www.razorleaf.co.nz/products/pokemon-tcg-delta-reign-booster-box",
-    "price": "$359.99",
-    "timestamp": "2026-11-20T22:31:46.731037+00:00",
-    "priority": false,
-    "image": "http://www.razorleaf.co.nz/cdn/shop/files/IMG_4487.jpg?v=1795213597",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.07
-  },
-  {
-    "site": "Animal Kingdoms - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
-    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
-    "price": "$145.00",
-    "timestamp": "2026-11-21T04:31:52.860140+00:00",
-    "priority": true,
-    "image": "http://animalkingdoms.co.nz/cdn/shop/files/PokemonTCG_MegaEvolution-DeltaReignEliteTrainerBox.jpg?v=1793943189",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 1.39
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
     "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
@@ -11997,6 +11973,30 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME07 Flowing Three Booster Bliter Preorder, ship on February 06 2027",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me07-flowing-three-booster-bliter",
+    "price": "$32.00",
+    "timestamp": "2026-12-27T10:50:50.693537+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Three_Booster_Blister.jpg?v=1798287449",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME07 Flowing Fists ETB Preorder, ship on February 06 2027",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me07-flowing-fists-etb",
+    "price": "$120.00",
+    "timestamp": "2026-12-27T10:50:50.693537+00:00",
+    "priority": true,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Elite_Trainer_Box.jpg?v=1798287187",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
