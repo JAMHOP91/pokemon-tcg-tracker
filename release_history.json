@@ -1,17 +1,5 @@
 [
   {
-    "site": "PlayX - Pokemon Pre-Orders",
-    "title": "Pokemon TCG: Unova Heavy Hitters Premium Collection (Pre-Order)",
-    "url": "https://www.playx.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection-pre-order",
-    "price": "$194.99",
-    "timestamp": "2026-11-23T09:46:04.088712+00:00",
-    "priority": false,
-    "image": "http://www.playx.co.nz/cdn/shop/files/Unova-Heavy-Hitters-Premium-Collection_EN.jpg?v=1795426892",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG ME06 Delta Reign ETB",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cool Shit - Pokemon",
+    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (PRE-ORDER)",
+    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
+    "price": "NZ$130.00",
+    "timestamp": "2026-12-27T21:40:50.067489+00:00",
+    "priority": true,
+    "image": "https://assets.bigcartel.com/product_images/435460545/Untitled+design+_2_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
