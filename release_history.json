@@ -1,18 +1,6 @@
 [
   {
     "site": "PlayX - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Pokemon TCG: Mega Evolution - Delta Reign Booster Box (Back Order)",
-    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box-limit-2-per-customer-pre-order",
-    "price": "$394.99",
-    "timestamp": "2026-11-23T09:34:34.402149+00:00",
-    "priority": true,
-    "image": "http://www.playx.co.nz/cdn/shop/files/10-10446-120-Delta-Reign-Boosters-2_1.jpg?v=1791535077",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.17
-  },
-  {
-    "site": "PlayX - Pokemon Pre-Orders",
     "title": "[RESTOCK] Pokemon TCG: Mega Evolution Pitch Black Booster Box (Back Order)",
     "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-limit-2-per-customerpre-order",
     "price": "$369.99",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 6,
     "msrp_ratio": 1.06
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "Pokemon TCG - Pitch Black Single Card",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-pitch-black-single-card",
+    "price": "$286.00",
+    "timestamp": "2026-12-27T21:16:29.750429+00:00",
+    "priority": false,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/pokemon-pitch-black-mega-darkrai-ex-116-084-card.png?v=1790732069",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
   }
 ]
