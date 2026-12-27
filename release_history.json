@@ -1,29 +1,5 @@
 [
   {
-    "site": "Mr Tofu Card Store - Pokemon TCG",
-    "title": "(Pre-order) Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
-    "url": "https://mrtofu.store/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-    "price": "$59.99",
-    "timestamp": "2026-11-20T07:46:04.446324+00:00",
-    "priority": true,
-    "image": "http://mrtofu.store/cdn/shop/files/FlowingFistBoosterBundle.png?v=1795152176",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
-    "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
-    "price": "$259.00",
-    "timestamp": "2026-11-20T08:46:06.703050+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_EN.jpg?v=1795163630",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 2.49
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Custom Vest 127/103 (ME06: Delta Reign)  - Holofoil",
     "url": "https://cardbot.co.nz/products/custom-vest-127-103-me06-delta-reign-holofoil",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": 1.06
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Topps Flagship Premier League 2026/27 - Pack",
+    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-27-pack",
+    "price": "$9.00",
+    "timestamp": "2026-12-27T10:01:20.449601+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/sportc.png?v=1795396897",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Pack",
+    "url": "https://goblingames.nz/products/perfect-order-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-27T10:01:20.449601+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 13,
+    "msrp_ratio": null
   }
 ]
