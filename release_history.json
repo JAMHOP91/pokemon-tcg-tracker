@@ -1,17 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pok\u00e9mon TCG: V Tin Heroes Umbreon (1 Foil Card & 4 Booster Packs)",
-    "url": "https://www.bigpotato.co.nz/product-page/copy-of-pokemon-tcg-sword-shield-evolving-skies-booster-pack",
-    "price": "$299.00",
-    "timestamp": "2026-11-20T05:16:07.391109+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_b3f0763bb14f43d6ae6998546ee1e87e~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Espeon [Day] (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-espeon-day-english",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Delta Reign Booster Pack",
+    "url": "https://goblingames.nz/products/delta-reign-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-27T00:46:14.730516+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/712099.jpg?v=1790976400",
+    "limit": null,
+    "seen_count": 12,
+    "msrp_ratio": 1.25
   }
 ]
