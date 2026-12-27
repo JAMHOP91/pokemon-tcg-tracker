@@ -1,17 +1,5 @@
 [
   {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pok\u00e9mon: Mega Evolution: Lumiose City: Mini Tin: Emboar (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-lumiose-city-mini-tin-emboar-english",
-    "price": "$29.99",
-    "timestamp": "2026-11-20T05:04:32.845000+00:00",
-    "priority": true,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/LumioseCityMiniTins_Emboar_1webp.webp?v=1780644066",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pok\u00e9mon TCG: V Tin Heroes Umbreon (1 Foil Card & 4 Booster Packs)",
     "url": "https://www.bigpotato.co.nz/product-page/copy-of-pokemon-tcg-sword-shield-evolving-skies-booster-pack",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
     "limit": null,
     "seen_count": 11,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "K-Pop Demon Hunters Classic Edition Booster - Series 2",
+    "url": "https://toytime.co.nz/products/k-pop-demon-hunters-classic-edition-booster-series-2",
+    "price": "$110.00",
+    "timestamp": "2026-12-27T00:36:29.046962+00:00",
+    "priority": false,
+    "image": "http://toytime.co.nz/cdn/shop/files/kpopd.png?v=1798331031",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
