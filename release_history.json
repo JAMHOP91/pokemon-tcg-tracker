@@ -1,29 +1,5 @@
 [
   {
-    "site": "PlayX - Pokemon Pre-Orders",
-    "title": "[RESTOCK] Pokemon TCG: 30th Celebration Ditto Premium Collection (Limit 2 per Customer) (Pre-Order)",
-    "url": "https://www.playx.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-night-limit-1-per-customer-pre-order-copy",
-    "price": "$169.99",
-    "timestamp": "2026-11-23T11:03:22.535418+00:00",
-    "priority": true,
-    "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Ditto-Premium-Collection_EN_1.jpg?v=1790908172",
-    "limit": "Limit 2 per Customer",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "MetaLife - Pokemon TCG",
-    "title": "Pokemon TCG - 30th Celebration Ultra Premium Day/Night Collection",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-day-night-collection",
-    "price": "$748.00",
-    "timestamp": "2026-11-24T08:25:08.237817+00:00",
-    "priority": true,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/pokemon-30th-premium-10-10448-120-original.jpg?v=1791851955",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG ME06 Delta Reign Booster Box",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
@@ -11997,6 +11973,30 @@
     "image": "http://toytime.co.nz/cdn/shop/files/2026-06-26140207.jpg?v=1782439750",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "TEAL MASK OGERPON ex SPECIAL ILLUSTRATION - PSA 10",
+    "url": "https://cardmasters.co.nz/products/teal-mask-ogerpon-ex-special-illustration-psa-10",
+    "price": "$165.00",
+    "timestamp": "2026-12-27T23:51:03.920976+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/brMPHClcJEmAMAX7Z1OBMQ_1200x2008.jpg?v=1787651731",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection - PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order",
+    "price": "$189.00",
+    "timestamp": "2026-12-27T23:51:03.920976+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/6f86e7_5c3d9d5e79774b2ea7550c08388eb137~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
