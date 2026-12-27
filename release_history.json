@@ -1,18 +1,6 @@
 [
   {
     "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Mewtwo [Night] (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-mewtwo-night-english",
-    "price": "$44.99",
-    "timestamp": "2026-11-20T05:50:28.687267+00:00",
-    "priority": true,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/30thCelebrationMiniTin-Mewtwowebp.webp?v=1795153607",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Mew [Day] (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-mew-day-english",
     "price": "$44.99",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution: Pitch Black - Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-27T07:01:07.835311+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
