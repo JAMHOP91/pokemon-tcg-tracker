@@ -1,18 +1,6 @@
 [
   {
     "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Umbreon [Night] (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-umbreon-night-english",
-    "price": "$44.99",
-    "timestamp": "2026-11-20T05:50:28.687267+00:00",
-    "priority": true,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/30thCelebrationMiniTin-Umbreonwebp.webp?v=1795153725",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Zapdos [Night] (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-zapdos-night-english",
     "price": "$44.99",
@@ -11997,6 +11985,18 @@
     "image": "http://animalkingdoms.co.nz/cdn/shop/files/SurgingSparks.jpg?v=1731572014",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+    "price": "$139.00",
+    "timestamp": "2026-12-27T03:41:10.101958+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/6f86e7_5e932841682648a493e0d8a0791cae14~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
