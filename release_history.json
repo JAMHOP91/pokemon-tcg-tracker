@@ -1,18 +1,6 @@
 [
   {
     "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Zapdos [Night] (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-zapdos-night-english",
-    "price": "$44.99",
-    "timestamp": "2026-11-20T05:50:28.687267+00:00",
-    "priority": true,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/30thCelebrationMiniTin-Zapdoswebp.webp?v=1795153674",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
     "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Mewtwo [Night] (English)",
     "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-mewtwo-night-english",
     "price": "$44.99",
@@ -11997,6 +11985,18 @@
     "image": "https://static.wixstatic.com/media/6f86e7_5e932841682648a493e0d8a0791cae14~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Booster",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolutions-4-chaos-rising-booster",
+    "price": "$9.99",
+    "timestamp": "2026-12-27T05:10:49.620584+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
