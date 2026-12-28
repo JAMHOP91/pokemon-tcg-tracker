@@ -1,42 +1,6 @@
 [
   {
     "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Binder Collection *PICKUP ONLY*",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-binder-collection",
-    "price": "$129.99",
-    "timestamp": "2026-11-27T22:16:29.869432+00:00",
-    "priority": true,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Binder-Collection_EN.jpg?v=1795815771",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Ditto Premium Collection *PICKUP ONLY*",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-ditto-premium-collection",
-    "price": "$129.99",
-    "timestamp": "2026-11-27T22:16:29.869432+00:00",
-    "priority": true,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Ditto-Premium-Collection_EN.jpg?v=1795559693",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Mini Tin (Assorted)",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-mini-tin-assorted",
-    "price": "$29.99",
-    "timestamp": "2026-11-27T22:16:29.869432+00:00",
-    "priority": true,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon_TCG_30th_Celebration_Mini_Tin_Night_Zapdos.jpg?v=1795134166",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
     "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
     "price": "$15.99",
@@ -11997,6 +11961,42 @@
     "image": "https://static.wixstatic.com/media/6f86e7_5c3d9d5e79774b2ea7550c08388eb137~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+    "price": "$499.99",
+    "timestamp": "2026-12-28T05:05:01.563058+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.png?v=1794712562",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": 4.68
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Pok\u00e9mon Day 2027 Collection | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/pokemon-day-2027-collection-pokemon-tcg",
+    "price": "$36.00",
+    "timestamp": "2026-12-28T05:05:01.563058+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
+    "price": "$65.00",
+    "timestamp": "2026-12-28T05:05:01.563058+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Bundle_EN_fd593242-59a9-477b-8058-ae8a9e991387_1200x1762.jpg?v=1795135283",
+    "limit": null,
+    "seen_count": 16,
     "msrp_ratio": null
   }
 ]
