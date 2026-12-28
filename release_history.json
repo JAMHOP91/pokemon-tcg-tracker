@@ -1,17 +1,5 @@
 [
   {
-    "site": "MetaLife - Pokemon TCG",
-    "title": "[PRE-ORDER] Pokemon TCG - Mega Evolution 7 Flowing Fists Booster",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-7-flowing-fists-booster",
-    "price": "$10.80",
-    "timestamp": "2026-11-28T04:31:23.061863+00:00",
-    "priority": true,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_E2_80_94Flowing-Fists-Booster-Display_EN.jpg?v=1795838839",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Litleo 015/131 (SV: Prismatic Evolutions)  - Reverse Holofoil",
     "url": "https://cardbot.co.nz/products/litleo-015-131-sv-prismatic-evolutions-reverse-holofoil",
@@ -11997,6 +11985,18 @@
     "image": "http://animalkingdoms.co.nz/cdn/shop/files/DeltaReignBooster-5.jpg?v=1793951856",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Perfect Order Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-28T18:53:36.973547+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
