@@ -544,6 +544,9 @@
       "8130015068221",
       "8118257647677",
       "8130001633341",
+      "8130032828477",
+      "8129992425533",
+      "8130015068221",
       "8118255878205",
       "8130032828477",
       "8118256566333"
@@ -682,6 +685,8 @@
       "9951353635055",
       "9906036736239",
       "9906036900079",
+      "9951353635055",
+      "9951353372911",
       "9951353700591",
       "9951353209071",
       "9951353372911",
@@ -848,6 +853,9 @@
   },
   "Magic Red Dragon - Pokemon Pre-Orders": {
     "seen_ids": [
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-valentine-s-box-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-flowing-fists-elite-trainer-box-sealed-case-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-complete-set-of-products-pre-order",
@@ -2407,7 +2415,10 @@
       "8970824843462",
       "8931072311494",
       "9210544128198",
-      "9266891882694"
+      "9210561986758",
+      "9266858164422",
+      "8931072311494",
+      "9317902450886"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2761,6 +2772,9 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
+      "10170361905236",
+      "10618623819860",
+      "10280790261844",
       "10564313219156",
       "10618623819860",
       "10280790261844",
@@ -2971,7 +2985,8 @@
       "9190592971006",
       "9173828796670",
       "9381118279934",
-      "9233032642814"
+      "9173828796670",
+      "9190592971006"
     ],
     "zero_streak": 0,
     "warned": false,
