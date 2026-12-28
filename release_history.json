@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Chaos Rising Elite Trainer Box",
-    "url": "https://cardbot.co.nz/products/pokemon-tcg-chaos-rising-elite-trainer-box",
-    "price": "$159.00",
-    "timestamp": "2026-11-25T05:31:45.863125+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Chaos-Rising-Elite-Trainer-Box_EN-1024x976_780ec5de-f4c3-44d1-9126-32b47380e62d.jpg?v=1795583022",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
     "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
     "price": "$258.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/products/astral-radiance-booster-box-555913_1200x1200.jpg?v=1703484049",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG - Mega Evolutions Pitch Black Booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-mega-evolutions-pitch-black-booster-x1",
+    "price": "$10.99",
+    "timestamp": "2026-12-28T02:20:45.766906+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pitch-black-booster-bundle.png?v=1784072331",
+    "limit": "limit 6 per person",
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
