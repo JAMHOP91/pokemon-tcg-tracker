@@ -486,6 +486,7 @@
       "https://hobbymaster.co.nz/products/product/47232",
       "https://hobbymaster.co.nz/products/product/47974",
       "https://hobbymaster.co.nz/products/product/46975",
+      "https://hobbymaster.co.nz/products/product/47438",
       "https://hobbymaster.co.nz/products/product/47439",
       "https://hobbymaster.co.nz/products/product/46973",
       "https://hobbymaster.co.nz/products/product/47223",
@@ -497,7 +498,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-28T22:17:00.473041+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2380,8 +2381,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2550,6 +2551,13 @@
       "15401330835605",
       "15605217788053",
       "15401415344277",
+      "15558399131797",
+      "15488902693013",
+      "15401330835605",
+      "15497132540053",
+      "9152299892885",
+      "15605217788053",
+      "15489103822997",
       "15497093546133"
     ],
     "zero_streak": 0,
@@ -3281,6 +3289,7 @@
       "15374854095218",
       "15375120269682",
       "15286962225522",
+      "15374854095218",
       "15375120433522",
       "15426383839602",
       "15375120466290"
