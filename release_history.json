@@ -1,18 +1,6 @@
 [
   {
     "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Poster Collection *PICKUP ONLY*",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-poster-collection-pickup-only",
-    "price": "$49.99",
-    "timestamp": "2026-11-27T22:16:29.869432+00:00",
-    "priority": true,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Poster-Collection_EN.jpg?v=1795816086",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Binder Collection *PICKUP ONLY*",
     "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-binder-collection",
     "price": "$129.99",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
     "limit": null,
     "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection - PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order",
+    "price": "$189.00",
+    "timestamp": "2026-12-28T04:01:27.446233+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/6f86e7_5c3d9d5e79774b2ea7550c08388eb137~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
