@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -352,6 +352,8 @@
       "9811361923311",
       "9951353372911",
       "9811362316527",
+      "9951353536751",
+      "9640491909359",
       "9328351772911",
       "9951353471215",
       "9951353209071",
@@ -755,8 +757,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2675,6 +2677,9 @@
       "9982539989232",
       "15471093776691",
       "9599898976496",
+      "15471048098099",
+      "10112184385776",
+      "10112179831024",
       "15563214782771",
       "10171560952048",
       "10112179831024",
@@ -3276,6 +3281,8 @@
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
       "15426383839602",
+      "15375120302450",
+      "15375120433522",
       "15286962356594",
       "15374854095218",
       "15286962225522",
