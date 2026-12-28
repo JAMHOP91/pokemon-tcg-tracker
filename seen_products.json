@@ -497,7 +497,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2026-12-28T22:11:17.323957+00:00",
+    "first_failure_at": "2026-12-28T22:17:00.473041+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -541,6 +541,8 @@
     "seen_ids": [
       "8129906802749",
       "8130015068221",
+      "8118256566333",
+      "8118257647677",
       "8129992425533",
       "8118257647677",
       "8118255878205",
@@ -808,9 +810,9 @@
   "Collectors Guild - Pokemon Pre-Orders": {
     "seen_ids": [
       "15629763248361",
-      "15629778616553",
       "15629769933033",
-      "15629758464233"
+      "15629758464233",
+      "15629778616553"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2380,8 +2382,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
