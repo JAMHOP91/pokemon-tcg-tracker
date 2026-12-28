@@ -1,18 +1,6 @@
 [
   {
     "site": "MetaLife - Pokemon TCG",
-    "title": "Pokemon TCG - Delta Reign Single Card",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-delta-reign-single-card",
-    "price": "$3.00",
-    "timestamp": "2026-11-28T03:31:16.384801+00:00",
-    "priority": false,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/ME06_EN_11.png?v=1795829153",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "MetaLife - Pokemon TCG",
     "title": "[PRE-ORDER] Pokemon TCG - Mega Evolution 7 Flowing Fists Elite Trainer Box",
     "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-7-flowing-fists-elite-trainer-box",
     "price": "$136.00",
@@ -11997,6 +11985,18 @@
     "image": "http://animalkingdoms.co.nz/cdn/shop/files/DeltaReignBooster-1.jpg?v=1793951856",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Perfect Order Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-28T14:41:13.822259+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
