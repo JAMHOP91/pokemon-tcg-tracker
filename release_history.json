@@ -1,29 +1,5 @@
 [
   {
-    "site": "OCARE NZ - Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Unova Heavy Hitters Premium Collection",
-    "url": "https://ocare.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
-    "price": "$269.99",
-    "timestamp": "2026-11-26T06:07:02.846283+00:00",
-    "priority": false,
-    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Unova-Heavy-Hitters-Premium-Collection.webp?v=1795672474",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
-    "price": "$189.99",
-    "timestamp": "2026-11-27T22:16:29.869432+00:00",
-    "priority": true,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_EN.jpg?v=1795816761",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.81
-  },
-  {
     "site": "GetThoseMons - Sealed Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Poster Collection *PICKUP ONLY*",
     "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-poster-collection-pickup-only",
@@ -11997,6 +11973,30 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 11,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution: Pitch Black - Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-28T03:31:17.212239+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
+    "limit": null,
+    "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Pitch Black Booster Pack",
+    "url": "https://goblingames.nz/products/pitch-black-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-28T03:31:17.212239+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/692944.jpg?v=1777926244",
+    "limit": null,
+    "seen_count": 10,
     "msrp_ratio": null
   }
 ]
