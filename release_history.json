@@ -1,17 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG ME06 Delta Reign Booster Box",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
-    "price": "$360.00",
-    "timestamp": "2026-11-24T11:02:00.912599+00:00",
-    "priority": false,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10446-120-Delta-Reign-Boosters-2.jpg?v=1787573121",
-    "limit": null,
-    "seen_count": 8,
-    "msrp_ratio": 1.06
-  },
-  {
     "site": "Toy Time - Pokemon TCG",
     "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
     "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
@@ -11997,6 +11985,18 @@
     "image": "https://static.wixstatic.com/media/6f86e7_5c3d9d5e79774b2ea7550c08388eb137~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Display (Box)",
+    "url": "https://goblingames.nz/products/perfect-order-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-28T00:11:17.716148+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
