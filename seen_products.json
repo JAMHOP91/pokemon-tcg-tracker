@@ -134,7 +134,6 @@
   "Card Masters NZ": {
     "seen_ids": [
       "8668035317923",
-      "7545847873699",
       "15460958896291",
       "15460993990819",
       "9231080751267",
@@ -404,8 +403,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2685,7 +2684,8 @@
       "10112184385776",
       "10171547386096",
       "15471511273779",
-      "15471093776691"
+      "10171578286320",
+      "10171572912368"
     ],
     "zero_streak": 0,
     "warned": false,
