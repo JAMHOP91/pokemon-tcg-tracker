@@ -1,30 +1,6 @@
 [
   {
     "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Mini Tin (Umbreon)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-mini-tin-umbreon",
-    "price": "$42.00",
-    "timestamp": "2026-11-29T01:46:27.447373+00:00",
-    "priority": true,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-30th-celebration-mini-tin-umbreon.jpg?v=1795916262",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Mini Tin (Lapras)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-mini-tin-lapras",
-    "price": "$42.00",
-    "timestamp": "2026-11-29T01:46:27.447373+00:00",
-    "priority": true,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-30th-celebration-mini-tin-lapras.jpg?v=1795916256",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Mini Tin (Mewtwo)",
     "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-mini-tin-mewtwo",
     "price": "$42.00",
@@ -11997,6 +11973,30 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Pack",
+    "url": "https://goblingames.nz/products/perfect-order-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-28T21:10:49.617792+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
+    "limit": null,
+    "seen_count": 14,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Chaos Rising Booster Pack",
+    "url": "https://goblingames.nz/products/chaos-rising-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-28T21:10:49.617792+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
