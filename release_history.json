@@ -1,18 +1,6 @@
 [
   {
     "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Tin (Mega Feraligatr ex)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-tin-mega-feraligatr-ex",
-    "price": "$99.00",
-    "timestamp": "2026-11-29T01:46:27.447373+00:00",
-    "priority": true,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-ascended-heroes-tin-mega-feraligatr-ex.webp?v=1795916230",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: First Partner Illustration Collection (Series 2)",
     "url": "https://redlinetrading.co.nz/products/pokemon-tcg-first-partner-illustration-collection-series-2",
     "price": "$59.00",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "Assorted Official Pokemon Coins",
+    "url": "https://thegametree.co.nz/products/assorted-pokemon-coins",
+    "price": "$1.20",
+    "timestamp": "2026-12-28T23:50:46.138093+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/files/PokemonCoins.png?v=1766912440",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
