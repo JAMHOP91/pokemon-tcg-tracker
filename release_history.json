@@ -1,30 +1,6 @@
 [
   {
     "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Mini Tin (Mewtwo)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-mini-tin-mewtwo",
-    "price": "$42.00",
-    "timestamp": "2026-11-29T01:46:27.447373+00:00",
-    "priority": true,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-30th-celebration-mini-tin-mewtwo.jpg?v=1795916250",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Phantasmal Flames Enhanced 2-Pack Blister (Raikou)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou",
-    "price": "$42.00",
-    "timestamp": "2026-11-29T01:46:27.447373+00:00",
-    "priority": false,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou.jpg?v=1795916239",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Tin (Mega Feraligatr ex)",
     "url": "https://redlinetrading.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-tin-mega-feraligatr-ex",
     "price": "$99.00",
@@ -11997,6 +11973,30 @@
     "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Three Booster Blister Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-three-booster-blister-pre-order-pick-up-only-limit-1",
+    "price": "$35.00",
+    "timestamp": "2026-12-28T22:11:17.323957+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbl.jpg?v=1798267674",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
+    "price": "$120.00",
+    "timestamp": "2026-12-28T22:11:17.323957+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
