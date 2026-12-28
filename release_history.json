@@ -1,17 +1,5 @@
 [
   {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Topps Flagship Premier League 2026/27 - Pack",
-    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-27-pack",
-    "price": "$10.00",
-    "timestamp": "2026-11-24T22:31:49.037932+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/sportc.png?v=1795396897",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Chaos Rising Elite Trainer Box",
     "url": "https://cardbot.co.nz/products/pokemon-tcg-chaos-rising-elite-trainer-box",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "Astral Radiance Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-astral-radiance-booster-box",
+    "price": "$800.00",
+    "timestamp": "2026-12-28T02:05:15.060407+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/products/astral-radiance-booster-box-555913_1200x1200.jpg?v=1703484049",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
