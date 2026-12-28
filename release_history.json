@@ -1,18 +1,6 @@
 [
   {
     "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration ex Tin (Sylveon ex)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-tin-sylveon-ex",
-    "price": "$125.00",
-    "timestamp": "2026-11-29T01:46:27.447373+00:00",
-    "priority": true,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/718674_in_1000x1000_8f860779-a020-43ec-a349-2865e8b4a59a.jpg?v=1793996587",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Mini Tin (Umbreon)",
     "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-mini-tin-umbreon",
     "price": "$42.00",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
+    "price": "$10.99",
+    "timestamp": "2026-12-28T20:20:56.749166+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
+    "limit": null,
+    "seen_count": 12,
     "msrp_ratio": null
   }
 ]
