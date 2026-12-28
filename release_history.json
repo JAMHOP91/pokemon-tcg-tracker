@@ -1,18 +1,6 @@
 [
   {
     "site": "Toy Time - Pokemon TCG",
-    "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
-    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
-    "price": "$29.99",
-    "timestamp": "2026-11-24T22:31:49.037932+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Toy Time - Pokemon TCG",
     "title": "Topps Flagship Premier League 2026/27 - Pack",
     "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-27-pack",
     "price": "$10.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Zygarde ex Premium Collection",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
+    "price": "$99.99",
+    "timestamp": "2026-12-28T01:16:20.101825+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
