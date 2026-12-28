@@ -1,17 +1,5 @@
 [
   {
-    "site": "JB Hi-Fi NZ",
-    "title": "Pok\u00e9mon TCG: Mega Evolution Flowing Fists Booster Bundle",
-    "url": "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-    "price": "$60",
-    "timestamp": "2026-11-27T22:31:17.370630+00:00",
-    "priority": true,
-    "image": "http://www.jbhifi.co.nz/cdn/shop/files/488389-Product-0-I-639307274406517851_1024x1024.jpg",
-    "limit": "Limit 1 per order",
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "MetaLife - Pokemon TCG",
     "title": "Pokemon TCG - Delta Reign Single Card",
     "url": "https://www.metalife.co.nz/products/pokemon-tcg-delta-reign-single-card",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster - Mega Golisopod ex",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-mega-golisopod-ex",
+    "price": "$9.90",
+    "timestamp": "2026-12-28T13:47:01.206859+00:00",
+    "priority": true,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/DeltaReignBooster-1.jpg?v=1793951856",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
