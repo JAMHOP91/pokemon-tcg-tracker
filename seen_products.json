@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -416,8 +416,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -454,8 +454,8 @@
   "TCG Collector NZ": {
     "seen_ids": [
       "8693048377540",
-      "8584002666692",
-      "8479841648836"
+      "8479841648836",
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2332,6 +2332,7 @@
   "Card Masters - Pre-Orders": {
     "seen_ids": [
       "15533458948259",
+      "15533419954339",
       "15533436666019",
       "15533410287779",
       "15533419954339",
@@ -2423,6 +2424,10 @@
   },
   "Toy Time - Pokemon TCG": {
     "seen_ids": [
+      "9267015024838",
+      "8970824843462",
+      "9326736146630",
+      "8931072311494",
       "9317902450886",
       "9210544128198",
       "9326846574790",
@@ -2701,6 +2706,18 @@
   },
   "Animal Kingdoms - Pokemon TCG": {
     "seen_ids": [
+      "9982539989232",
+      "10112141295856",
+      "10112179831024",
+      "15471516385587",
+      "15471048098099",
+      "10171578286320",
+      "15563206132019",
+      "10112184385776",
+      "10171572912368",
+      "15471458222387",
+      "9599898976496",
+      "10112186188016",
       "15471514386739",
       "10112179831024",
       "15471511273779",
@@ -3139,6 +3156,8 @@
       "7977004859510",
       "8069235998838",
       "9261225377910",
+      "8069235933302",
+      "8069213454454",
       "8185012945014",
       "9145932677238",
       "8026242416758",
@@ -3331,8 +3350,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "8231326056566",
-      "9143106863222"
+      "9143106863222",
+      "8231326056566"
     ],
     "zero_streak": 0,
     "warned": false,
