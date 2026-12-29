@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Quagsire 030/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/quagsire-030-147-aquapolis",
-    "price": "$278.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/39b2a2c9-0956-4c55-b8c9-09741d21871b_20221201_large_b1901152-c0eb-490d-8b76-dcddb3f37651.jpg?v=1796188315",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Snorlax  27/64 (Jungle)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/snorlax-27-64-jungle-unlimited",
-    "price": "$58.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1782153366580_large_388cea11-456e-415b-8c79-e6bcf6674bb6.webp?v=1796188312",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Paras 099/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/paras-099-147-aquapolis",
     "price": "$19.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 30th Anniversary Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-30th-anniversary-booster-pack",
+    "price": "$20.99",
+    "timestamp": "2026-12-29T13:40:49.823964+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/30thboosterpack.jpg?v=1794797395",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon  - Delta Reign Single Sleeved Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-live-stream-delta-reign-single-sleeved-booster-pack",
+    "price": "$10.20",
+    "timestamp": "2026-12-29T13:40:49.823964+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/1600_1.jpg?v=1794297147",
+    "limit": null,
+    "seen_count": 7,
+    "msrp_ratio": 1.06
   }
 ]
