@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -46,7 +46,9 @@
       "7330099200149",
       "7330101002389",
       "7330101624981",
-      "7439084388501"
+      "7330099200149",
+      "7330101002389",
+      "9011807486101"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -507,9 +509,9 @@
       "https://hobbymaster.co.nz/products/product/48238",
       "https://hobbymaster.co.nz/products/product/46971"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-29T22:41:08.397006+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -767,8 +769,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2402,8 +2404,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2492,8 +2494,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3098,7 +3100,6 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9667703275797",
       "9690403602709",
       "9530379600149",
       "9690402259221"
