@@ -1,17 +1,5 @@
 [
   {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Mega Forces Tin (Assorted) | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/mega-forces-tin-assorted-pokemon-tcg",
-    "price": "$55.00",
-    "timestamp": "2026-12-02T01:54:20.960425+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "TCG Collector NZ",
     "title": "Pokemon TCG: Mega Evolution - Delta Reign - Booster Box",
     "url": "https://tcgcollectornz.com/products/pokemon-tcg-0100010",
@@ -11997,6 +11985,18 @@
     "image": "http://cardbot.co.nz/cdn/shop/files/20260310_large_1a786a72-5766-4f8b-b21c-06c3a18bfe1f.jpg?v=1796618594",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$350.00",
+    "timestamp": "2026-12-29T04:10:44.490451+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
