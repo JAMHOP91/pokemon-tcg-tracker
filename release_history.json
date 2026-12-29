@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dark Ursaring 021/105 (Neo Destiny)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/dark-ursaring-021-105-neo-destiny-unlimited",
-    "price": "$37.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1669666815163_large_0fe8bf4b-6c73-426a-b48a-06c188e6fc1f.webp?v=1796188316",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Mankey 092/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/mankey-092-147-aquapolis",
     "price": "$81.00",
@@ -11997,6 +11985,18 @@
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolutions-Pitch-Black-Booster.jpg?v=1784019504",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "#36 Igglybuff - Pok\u00e9mon League (May 2001) - WotC Black Star Promo (LP+)",
+    "url": "https://thegametree.co.nz/products/36-igglybuff-pokemon-league-may-2001-wotc-black-star-promo",
+    "price": "$27.98",
+    "timestamp": "2026-12-29T05:40:47.917805+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/products/IgglybuffWizardsPromo36.png?v=1642820331",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
