@@ -416,8 +416,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2492,8 +2492,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3151,6 +3151,14 @@
       "8185012945014",
       "9261225377910",
       "8026257686646",
+      "9206464807030",
+      "9261225377910",
+      "8069213454454",
+      "8004611539062",
+      "7962983399542",
+      "9261253820534",
+      "7760824598646",
+      "9189746999414",
       "9145932677238",
       "8069235310710"
     ],
