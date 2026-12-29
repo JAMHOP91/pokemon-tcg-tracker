@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -819,7 +819,7 @@
   },
   "Collectors Guild - Pokemon Pre-Orders": {
     "seen_ids": [
-      "15629763248361",
+      "15629758464233",
       "15629778616553",
       "15629758464233",
       "15629769933033"
@@ -2604,6 +2604,7 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
+      "9041950081047",
       "8888685723671",
       "9141361606679",
       "9041950081047"
@@ -2776,6 +2777,8 @@
       "10618623819860",
       "10170361905236",
       "8063603605588",
+      "10280790261844",
+      "10618623819860",
       "10564313219156",
       "10170166575188",
       "10280790261844"
@@ -3255,8 +3258,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
