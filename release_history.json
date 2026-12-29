@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Golduck 050b/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/golduck-050b-147-aquapolis",
-    "price": "$47.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/4bdba9c3-5ddc-4758-8766-894d138bc739_20221201_large_87e4b0c0-a5de-4fc6-927a-7ad6c5704cbb.jpg?v=1796188310",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sneasel 110/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/sneasel-110-147-aquapolis",
     "price": "$17.00",
@@ -11997,6 +11985,18 @@
     "image": "http://animalkingdoms.co.nz/cdn/shop/files/AscendedHeroesFocusedFightersPremiumCollection.jpg?v=1794007388",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
+    "price": "$340.00",
+    "timestamp": "2026-12-29T23:41:17.105118+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
+    "limit": null,
+    "seen_count": 11,
     "msrp_ratio": null
   }
 ]
