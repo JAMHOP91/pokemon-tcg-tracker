@@ -453,9 +453,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8693048377540",
       "8584002666692",
-      "8479841648836"
+      "8479841648836",
+      "8693048377540"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -767,8 +767,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2421,6 +2421,11 @@
   },
   "Toy Time - Pokemon TCG": {
     "seen_ids": [
+      "9326736146630",
+      "9326859813062",
+      "9266866847942",
+      "9210561986758",
+      "9326731329734",
       "9326861091014",
       "9326736146630",
       "9326712193222",
@@ -2557,8 +2562,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3139,6 +3144,9 @@
       "7852334612598",
       "8026257686646",
       "8069213454454",
+      "8069235310710",
+      "9206464807030",
+      "7977004859510",
       "8004611539062",
       "8185012945014",
       "7852324159606",
