@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Clefable  17/64 (Jungle)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/clefable-17-64-jungle-unlimited",
-    "price": "$19.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/20251229_large_2d1dda7b-05bc-48e7-ac03-f1580559f273.jpg?v=1796188316",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Mareep 093/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/mareep-093-147-aquapolis",
-    "price": "$28.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/a3170f1c-ecd9-4a9f-8083-dcb0efab25b3_20221201_large_7ddd1ad8-38f2-46db-8e2a-29eb2efc45aa.jpg?v=1796188316",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Hitmontop 082/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/hitmontop-082-147-aquapolis",
     "price": "$32.00",
@@ -11995,6 +11971,30 @@
     "timestamp": "2026-12-29T04:21:09.443029+00:00",
     "priority": false,
     "image": "http://cardbot.co.nz/cdn/shop/files/20251121_large_c39b28ae-e1ce-4a5e-9d8a-b78ceeeb26da.jpg?v=1798517913",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection (Pick up in-store only, Pre-Order)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-pokemon-day-2027-collection-pre-order",
+    "price": "$40.00",
+    "timestamp": "2026-12-29T04:30:57.149039+00:00",
+    "priority": false,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/pad.jpg?v=1798518177",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Valentine\u2019s Box  (Pick up in-store only, Pre-Order)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-valentine-s-box-pre-order",
+    "price": "$36.00",
+    "timestamp": "2026-12-29T04:30:57.149039+00:00",
+    "priority": false,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/val.jpg?v=1798517752",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
