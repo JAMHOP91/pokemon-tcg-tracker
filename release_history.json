@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Kangaskhan 088/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/kangaskhan-088-147-aquapolis",
-    "price": "$33.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/2b04df7a-4676-480a-9a76-36479b529119_20221201_large_f0ba052b-6683-487d-87f1-ee2181f7de41.jpg?v=1796188313",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Bellsprout 045/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/bellsprout-045-147-aquapolis",
-    "price": "$46.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/9928eed5-73f2-4e11-8dbb-25ac92964661_20221130_large_e0cadb51-b24f-4855-9953-189e008cff17.jpg?v=1796188313",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Spinarak  111/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/spinarak-111-147-aquapolis",
     "price": "$7.00",
@@ -11998,5 +11974,29 @@
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Delta Reign booster x1",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-delta-reign-booster",
+    "price": "$10.99",
+    "timestamp": "2026-12-29T16:16:39.394790+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/pokemon-Delta-Reign-Boosters.webp?v=1793677171",
+    "limit": null,
+    "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Evolution Delta Reign Elite Trainer Box",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+    "price": "$150.00",
+    "timestamp": "2026-12-29T16:16:39.394790+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.webp?v=1794007419",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": 1.4
   }
 ]
