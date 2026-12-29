@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Azumarill 004/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/azumarill-004-147-aquapolis",
-    "price": "$78.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/f2770377-96fd-4eff-9250-13a483d7638d_20221130_large_794af95a-9e94-4a79-8b5f-97a947c828ff.jpg?v=1796188312",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Golduck 050b/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/golduck-050b-147-aquapolis",
     "price": "$47.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/672434_in_1000x1000_3b9bb8d5-44ee-4736-a533-4e093a2c90d7.jpg?v=1796779534",
     "limit": null,
     "seen_count": 15,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Ascended Heroes Focused Fighters Premium Collection",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-ascended-heroes-focused-fighters-premium-collection",
+    "price": "$225.00",
+    "timestamp": "2026-12-29T23:16:26.172230+00:00",
+    "priority": false,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/AscendedHeroesFocusedFightersPremiumCollection.jpg?v=1794007388",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
