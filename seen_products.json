@@ -370,6 +370,11 @@
       "9951353471215",
       "9388711182575",
       "9811361923311",
+      "9640491909359",
+      "9951353209071",
+      "9811362316527",
+      "9951353536751",
+      "9388711182575",
       "9951353700591",
       "9328351772911"
     ],
@@ -416,8 +421,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2258,6 +2263,9 @@
       "15522499854632",
       "15522821013800",
       "10365187621160",
+      "15522820915496",
+      "10302410391848",
+      "15522821013800",
       "15522821046568",
       "15421342122280"
     ],
@@ -2492,8 +2500,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2797,6 +2805,7 @@
     "seen_ids": [
       "8063603605588",
       "10564313219156",
+      "10618623819860",
       "10170361905236",
       "10170166575188",
       "10618623819860",
@@ -3327,8 +3336,8 @@
   },
   "Razor Leaf - Pokemon TCG": {
     "seen_ids": [
-      "9143106863222",
-      "8231326056566"
+      "8231326056566",
+      "9143106863222"
     ],
     "zero_streak": 0,
     "warned": false,
