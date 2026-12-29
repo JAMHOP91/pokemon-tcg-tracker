@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Mankey 092/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/mankey-092-147-aquapolis",
-    "price": "$81.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/c1b40cf4-800a-4d60-a630-85b46ccfef5e_20221201_large_beb436ab-bbf5-4c9b-9ea1-b381823db2ae.jpg?v=1796188316",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Venomoth  29/64 (Jungle)  - Unlimited",
     "url": "https://cardbot.co.nz/products/venomoth-29-64-jungle-unlimited",
     "price": "$16.00",
@@ -11997,6 +11985,18 @@
     "image": "http://thegametree.co.nz/cdn/shop/products/IgglybuffWizardsPromo36.png?v=1642820331",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution: Pitch Black - Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-29T06:10:45.278496+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
+    "limit": null,
+    "seen_count": 11,
     "msrp_ratio": null
   }
 ]
