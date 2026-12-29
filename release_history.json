@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Muk  28/62 (Fossil)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/muk-28-62-fossil-unlimited",
-    "price": "$12.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1729140298420_large_a46913e4-08cf-4daf-97df-14350cde6f6a.webp?v=1796188313",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Kangaskhan 088/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/kangaskhan-088-147-aquapolis",
     "price": "$33.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 15,
+    "msrp_ratio": null
+  },
+  {
+    "site": "MetaLife - Pokemon TCG",
+    "title": "Pokemon TCG - Mega Evolution 6 Delta Reign Booster",
+    "url": "https://www.metalife.co.nz/products/pokemon-tcg-mega-evolution-6-delta-reign-booster",
+    "price": "$10.80",
+    "timestamp": "2026-12-29T15:01:15.519531+00:00",
+    "priority": true,
+    "image": "http://www.metalife.co.nz/cdn/shop/files/delta-reign-booster-target-2.jpg?v=1791861436",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
