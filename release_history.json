@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Hitmontop 082/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/hitmontop-082-147-aquapolis",
-    "price": "$32.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/48df7e36-1075-4054-9bcc-063bba3ffc37_20221201_large_9054840d-3fe7-4edf-84c1-81777bc58082.jpg?v=1796188316",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dark Ursaring 021/105 (Neo Destiny)  - Unlimited",
     "url": "https://cardbot.co.nz/products/dark-ursaring-021-105-neo-destiny-unlimited",
     "price": "$37.00",
@@ -11997,6 +11985,18 @@
     "image": "http://collectorsguild.co.nz/cdn/shop/files/val.jpg?v=1798517752",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pokemon TCG Mega Evolutions Pitch Black Booster",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-evolutions-pitch-black-booster",
+    "price": "$10.99",
+    "timestamp": "2026-12-29T05:34:44.937148+00:00",
+    "priority": false,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolutions-Pitch-Black-Booster.jpg?v=1784019504",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
