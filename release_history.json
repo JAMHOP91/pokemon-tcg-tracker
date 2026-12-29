@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Venomoth  29/64 (Jungle)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/venomoth-29-64-jungle-unlimited",
-    "price": "$16.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1769702664557_large_25884bb8-cb4d-4254-9fac-30572c8b0bcb.webp?v=1796188314",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Furret 048/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/furret-048-147-aquapolis",
-    "price": "$164.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/2bd917f8-7e72-4934-b412-bbce0dd644ae_20221130_large_06c1db53-14f4-4c80-af92-bfd809d7d7c8.jpg?v=1796188315",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Magnemite  091/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/magnemite-091-147-aquapolis",
-    "price": "$17.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/2f8dcee7-d168-42dc-a0f0-72ca4f120b37_20221201_large_eb28e2b6-a271-49dc-b594-4ce28ae88769.jpg?v=1796188315",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Primeape 029/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/primeape-029-147-aquapolis",
     "price": "$199.00",
@@ -11997,6 +11961,42 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Pitch-Black-Booster-Wrap-Mega-Zeraora_EN-560x1024_grande.jpg?v=1784586191",
     "limit": null,
     "seen_count": 11,
+    "msrp_ratio": null
+  },
+  {
+    "site": "TCG NZ",
+    "title": "Pok\u00e9mon TCG Perfect Order Booster Box",
+    "url": "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-perfect-order-booster-box",
+    "price": "$359.00",
+    "timestamp": "2026-12-29T08:50:59.791818+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/f9a8f0_8adb4ee09a5747efa435aa83c6a722db~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Three Booster Blister Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-three-booster-blister-pre-order-pick-up-only-limit-1",
+    "price": "$35.00",
+    "timestamp": "2026-12-29T08:50:59.791818+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbl.jpg?v=1798267674",
+    "limit": null,
+    "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Kidzstuffonline - Pokemon TCG",
+    "title": "Pokemon TCG Ascended Heroes Focused Fighters - Premium Collection",
+    "url": "https://kidzstuffonline.co.nz/products/pokemon-tcg-ascended-heroes-focused-fighters-premium-collection",
+    "price": "$249.99",
+    "timestamp": "2026-12-29T08:50:59.791818+00:00",
+    "priority": false,
+    "image": "http://kidzstuffonline.co.nz/cdn/shop/files/PokemonTCGAscendedHeroesFocusedFighters-PremiumCollection.jpg?v=1793221014",
+    "limit": null,
+    "seen_count": 6,
     "msrp_ratio": null
   }
 ]
