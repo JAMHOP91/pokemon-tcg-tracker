@@ -315,6 +315,7 @@
       "10393464865008",
       "10119290454256",
       "10218488725744",
+      "10070962241776",
       "10383916269808",
       "10070962241776",
       "10399800885488",
@@ -495,9 +496,9 @@
       "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/47431"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-29T01:31:20.529840+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -541,6 +542,7 @@
     "seen_ids": [
       "8130001633341",
       "8118257647677",
+      "8130032828477",
       "8118256566333",
       "8130032828477",
       "8118255878205",
@@ -2380,8 +2382,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2460,8 +2462,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15722866082042",
-      "15543634755834"
+      "15543634755834",
+      "15722866082042"
     ],
     "zero_streak": 0,
     "warned": false,
