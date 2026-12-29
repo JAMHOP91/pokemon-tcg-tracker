@@ -1,18 +1,6 @@
 [
   {
     "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: First Partner Illustration Collection (Series 2)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-first-partner-illustration-collection-series-2",
-    "price": "$59.00",
-    "timestamp": "2026-11-29T01:46:27.447373+00:00",
-    "priority": false,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-first-partner-illustration-collection-series-2.jpg?v=1795916224",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Booster Pack",
     "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-booster-pack",
     "price": "$19.00",
@@ -11997,6 +11985,18 @@
     "image": "http://thegametree.co.nz/cdn/shop/files/PokemonCoins.png?v=1766912440",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Mega Evolutions 7 TEST",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-booster-box-pre-order-copy-1",
+    "price": "$360.00",
+    "timestamp": "2026-12-29T00:16:28.870831+00:00",
+    "priority": true,
+    "image": "http://toytime.co.nz/cdn/shop/files/logo_transparent_aa1500fd-9f68-4014-a035-576cd56a9efe.png?v=1630447660",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
