@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
-    "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
-    "price": "$260.00",
-    "timestamp": "2026-11-29T02:01:33.228880+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_EN.jpg?v=1795163630",
-    "limit": null,
-    "seen_count": 3,
-    "msrp_ratio": 2.48
-  },
-  {
-    "site": "Sealed & Slabbed - Pokemon Sealed",
-    "title": "Pok\u00e9mon: Mega Evolution: 30th Celebration: Mini Tin: Moltres [Day] (English)",
-    "url": "https://sealedandslabbed.co.nz/products/pokemon-mega-evolution-30th-celebration-mini-tin-moltres-day-english",
-    "price": "$44.99",
-    "timestamp": "2026-11-29T06:31:34.521806+00:00",
-    "priority": true,
-    "image": "http://sealedandslabbed.co.nz/cdn/shop/files/30thCelebrationMiniTin-Moltresswebp.webp?v=1795153961",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Pidgeot EX 104/108 (XY - Evolutions)  - Holofoil",
-    "url": "https://cardbot.co.nz/products/pidgeot-ex-104-108-xy-evolutions-holofoil",
-    "price": "$24.00",
-    "timestamp": "2026-11-30T01:46:28.911061+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/fbd532e5-a88f-4d96-a767-930d0cab5e1b_20221215_large_8671902d-b207-41b6-8baa-d4a8b304f45e.jpg?v=1796003007",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Chien-Pao ex Holiday Calendar 061/193 (Miscellaneous Cards & Products)  - Holofoil",
     "url": "https://cardbot.co.nz/products/chien-pao-ex-holiday-calendar-061-193-miscellaneous-cards-products-holofoil",
     "price": "$4.00",
@@ -11995,6 +11959,42 @@
     "timestamp": "2026-12-29T02:10:49.452014+00:00",
     "priority": false,
     "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "HILDA ULTRA RARE - PSA 10",
+    "url": "https://cardmasters.co.nz/products/hilda-ultra-rare-psa-10",
+    "price": "$85.00",
+    "timestamp": "2026-12-29T02:46:36.780699+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/1QqRAkHUCUekHexV6wZz7A_1200x2015.jpg?v=1787651627",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "GRENINJA ex ULTRA RARE - PSA 10",
+    "url": "https://cardmasters.co.nz/products/greninja-ex-ultra-rare-psa-10",
+    "price": "$290.00",
+    "timestamp": "2026-12-29T02:46:36.780699+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/5rrTqli3dU-rCEPSMYrA_g_1200x2012.jpg?v=1787651162",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "1999 POKEMON JUNGLE #15 VILEPLUME-HOLO 1ST EDITION - PSA 9",
+    "url": "https://cardmasters.co.nz/products/1999-pokemon-jungle-15-vileplume-holo-1st-edition-psa-9",
+    "price": "$540.00",
+    "timestamp": "2026-12-29T02:46:36.780699+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Safeimagekit-resized-img_3_1204x630.png?v=1703800421",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
