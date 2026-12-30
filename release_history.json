@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Lickitung 090/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/lickitung-090-147-aquapolis",
-    "price": "$80.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/d0e70ce1-747e-48e1-999e-3ec4a01d7036_20221201_large_88ea0894-08e3-4dc9-bb68-efe5a6592cc5.jpg?v=1796188306",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Voltorb 115/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/voltorb-115-147-aquapolis",
-    "price": "$13.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1c75f118-aac7-421e-9f47-c38db65897ea_20221201_large_1d95330c-aee8-4a49-bc12-390d57dd3c6c.jpg?v=1796188305",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Victreebel 042/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/victreebel-042-147-aquapolis",
     "price": "$35.00",
@@ -11997,6 +11973,30 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Forces_Tin.jpg?v=1797239097",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Unova Heavy Hitters Premium Collection",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+    "price": "$199.99",
+    "timestamp": "2026-12-30T17:41:09.041835+00:00",
+    "priority": false,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Unova-Heavy-Hitters-Premium-Collection.webp?v=1795672474",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG 30th Celebration Tin",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-30th-celebration-tin",
+    "price": "$99.99",
+    "timestamp": "2026-12-30T17:41:09.041835+00:00",
+    "priority": true,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Tin-1.jpg?v=1793678370",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
