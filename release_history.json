@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Tyrogue 063/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/tyrogue-063-147-aquapolis",
-    "price": "$72.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/187fd78b-3809-46e5-8ec0-a4da0bbe3009_20221201_large_46ce2ead-81eb-43b4-a46d-dbd6f3df2486.jpg?v=1796188309",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Ditto 18/62 (Fossil)  - Unlimited",
     "url": "https://cardbot.co.nz/products/ditto-18-62-fossil-unlimited",
     "price": "$37.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-30T04:46:14.492795+00:00",
     "priority": true,
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Elite_Trainer_Box.jpg?v=1798287187",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
+    "price": "$40.00",
+    "timestamp": "2026-12-30T05:10:56.426152+00:00",
+    "priority": false,
+    "image": null,
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
