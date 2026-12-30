@@ -416,8 +416,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -767,8 +767,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618623819860",
-      "10618588528724"
+      "10618588528724",
+      "10618623819860"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3063,6 +3063,7 @@
       "9190592971006",
       "9135377121534",
       "9233032642814",
+      "9173828796670",
       "9381118279934",
       "9173828796670"
     ],
@@ -3294,7 +3295,6 @@
   },
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
-      "7037120610376",
       "7037120020552",
       "7139898785864",
       "7050592714824",
