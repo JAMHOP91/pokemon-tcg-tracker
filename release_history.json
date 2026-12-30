@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Sentret 107/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/sentret-107-147-aquapolis",
-    "price": "$22.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/eecb9ddc-f9da-4aa4-bfff-364dba26b259_20221201_large_930f09b0-a009-440f-b7fb-dae110914b36.jpg?v=1796188309",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Tyrogue 063/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/tyrogue-063-147-aquapolis",
     "price": "$72.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-30T02:34:43.259156+00:00",
     "priority": true,
     "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795128079",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon Pre-Orders",
+    "title": "[RESTOCK] Pokemon TCG ME07 Flowing Fists ETB Preorder, ship on February 06 2027",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me07-flowing-fists-etb",
+    "price": "$120.00",
+    "timestamp": "2026-12-30T04:46:14.492795+00:00",
+    "priority": true,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Elite_Trainer_Box.jpg?v=1798287187",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
