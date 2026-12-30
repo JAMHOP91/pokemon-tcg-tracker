@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Victreebel 042/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/victreebel-042-147-aquapolis",
-    "price": "$35.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/15831ab5-7359-4da5-8843-6e3ee4b6193c_20221201_large_b5aa64b6-b7c8-4cdd-bce3-8b6ce07e98c9.jpg?v=1796188305",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Wooper 066/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/wooper-066-147-aquapolis",
     "price": "$215.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-30T17:47:06.812236+00:00",
     "priority": true,
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Tin-1.jpg?v=1793678370",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Bundle | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-bundle-pokemon-tcg",
+    "price": "$60.00",
+    "timestamp": "2026-12-30T19:11:14.288440+00:00",
+    "priority": false,
+    "image": null,
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
