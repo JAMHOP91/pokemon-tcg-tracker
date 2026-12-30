@@ -418,8 +418,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2335,6 +2335,9 @@
       "15533410287779",
       "15533436666019",
       "15533458948259",
+      "15533410287779",
+      "15533442891939",
+      "15533436666019",
       "15533419954339"
     ],
     "zero_streak": 0,
@@ -2404,8 +2407,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3068,6 +3071,7 @@
     "seen_ids": [
       "9381118279934",
       "9190592971006",
+      "9381118279934",
       "9233032642814",
       "9173828796670",
       "9135377121534"
@@ -3304,6 +3308,7 @@
       "7050593370184",
       "7037120020552",
       "7050592714824",
+      "7037120610376",
       "7139898785864"
     ],
     "zero_streak": 0,
