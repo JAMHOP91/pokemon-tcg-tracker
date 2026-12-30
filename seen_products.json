@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -103,8 +103,8 @@
   },
   "Otakumart - Pokemon TCG": {
     "seen_ids": [
-      "8129906802749",
-      "8129992425533"
+      "8129992425533",
+      "8129906802749"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -507,9 +507,9 @@
       "https://hobbymaster.co.nz/products/product/47051",
       "https://hobbymaster.co.nz/products/product/47975"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-30T10:46:39.832159+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -558,6 +558,11 @@
       "8118257647677",
       "8118256566333",
       "8130032828477",
+      "8118255878205",
+      "8129906802749",
+      "8130001633341",
+      "8118256566333",
+      "8118257647677",
       "8130015068221"
     ],
     "zero_streak": 0,
@@ -3363,9 +3368,6 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
-      "15286962225522",
-      "15286962356594",
-      "15375120302450",
       "15374854095218",
       "15426383839602",
       "15173465637234",
