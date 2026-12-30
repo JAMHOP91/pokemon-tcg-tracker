@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Flareon 19/64 (Jungle)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/flareon-19-64-jungle-unlimited",
-    "price": "$41.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1782239664097_large_ffee0774-b560-459a-a79a-c3dee8ccb8aa.webp?v=1796188306",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Scyther 057/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/scyther-057-147-aquapolis",
     "price": "$84.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-30T13:51:15.417524+00:00",
     "priority": false,
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/565604.jpg?v=1795916353",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters NZ",
+    "title": "100 Pokemon Cards + Bonus",
+    "url": "https://cardmasters.co.nz/products/100-pokemon-cards-bonus-copy",
+    "price": "$10.00",
+    "timestamp": "2026-12-30T14:40:50.705324+00:00",
+    "priority": false,
+    "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
