@@ -327,6 +327,8 @@
   "Cardtopia NZ": {
     "seen_ids": [
       "10399800885488",
+      "10393464865008",
+      "10218488725744",
       "10119290454256",
       "10393464865008",
       "10393465880816",
@@ -507,9 +509,9 @@
       "https://hobbymaster.co.nz/products/product/47236",
       "https://hobbymaster.co.nz/products/product/48259"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-30T06:11:13.702481+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -767,8 +769,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618623819860",
-      "10618588528724"
+      "10618588528724",
+      "10618623819860"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2490,8 +2492,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2553,8 +2555,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2703,6 +2705,15 @@
       "9982539989232",
       "9599898976496",
       "15471048098099",
+      "10171572912368",
+      "15563206132019",
+      "15471514386739",
+      "9982539989232",
+      "10111551209712",
+      "15471458222387",
+      "15471516385587",
+      "15471511273779",
+      "10112186188016",
       "10112184385776",
       "15471516385587",
       "10112179831024",
