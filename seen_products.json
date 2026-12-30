@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -416,8 +416,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -507,9 +507,9 @@
       "https://hobbymaster.co.nz/products/product/45463",
       "https://hobbymaster.co.nz/products/product/47431"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-30T14:46:35.821059+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -551,6 +551,7 @@
   },
   "Otakumart - Pre-Orders": {
     "seen_ids": [
+      "8129992425533",
       "8118256566333",
       "8130015068221",
       "8130032828477",
@@ -821,6 +822,7 @@
     "seen_ids": [
       "15629763248361",
       "15640413700329",
+      "15629778616553",
       "15629758464233",
       "15629769933033",
       "15629778616553"
@@ -2490,8 +2492,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3365,6 +3367,9 @@
       "15426383839602",
       "15173465637234",
       "15374854095218",
+      "15173465637234",
+      "15286962225522",
+      "15426383839602",
       "15286962356594",
       "15286962225522",
       "15375120269682"
