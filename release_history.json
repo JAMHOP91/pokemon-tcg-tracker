@@ -1,30 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Houndour 087/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/houndour-087-147-aquapolis",
-    "price": "$37.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/017f1373-36c4-4709-afca-775757f91fbb_20221201_large_55185e13-7ab6-4a9b-934a-58235083e143.jpg?v=1796188308",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Mr. Mime 095b/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/mr-mime-095b-147-aquapolis",
-    "price": "$20.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/a55572e5-8547-4890-b99e-d67bf10d4f27_20221201_large_9bae9093-8575-40d9-b7f0-31d3687acc2d.jpg?v=1796188308",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Smoochum 061/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/smoochum-061-147-aquapolis",
     "price": "$58.00",
@@ -11997,6 +11973,30 @@
     "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795128079",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME06 Delta Reign ETB",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-etb",
+    "price": "$125.00",
+    "timestamp": "2026-12-30T08:41:15.256500+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10438-111-Delta-Reign-ETB-1.jpg?v=1787572761",
+    "limit": null,
+    "seen_count": 10,
+    "msrp_ratio": 1.17
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME03 Perfect Order Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
+    "price": "$300.00",
+    "timestamp": "2026-12-30T08:41:15.256500+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
+    "limit": null,
+    "seen_count": 12,
     "msrp_ratio": null
   }
 ]
