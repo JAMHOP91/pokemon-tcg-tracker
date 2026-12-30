@@ -453,9 +453,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8584002666692",
       "8693048377540",
-      "8479841648836"
+      "8479841648836",
+      "8584002666692"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2402,8 +2402,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2553,8 +2553,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2695,6 +2695,7 @@
     "seen_ids": [
       "15471048098099",
       "15563163631923",
+      "15471093776691",
       "10171578286320",
       "9599898976496",
       "15471514386739",
@@ -3288,7 +3289,9 @@
       "7050592714824",
       "7050593370184",
       "7037120610376",
-      "7139898785864"
+      "7037120020552",
+      "7050592714824",
+      "7050593370184"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3357,7 +3360,9 @@
       "15426383839602",
       "15375120269682",
       "15286962225522",
+      "15173465637234",
       "15374854095218",
+      "15375120269682",
       "15375120302450",
       "15173465637234"
     ],
