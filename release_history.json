@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Smoochum 061/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/smoochum-061-147-aquapolis",
-    "price": "$58.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/04576b22-617e-47ef-87d3-687457c66fdc_20221201_large_73dd90ed-5d6f-4f0b-aa38-5c383d116d7c.jpg?v=1796188308",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Porygon2 028/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/porygon2-028-147-aquapolis",
     "price": "$37.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Perfect Order Booster Display (Box)",
+    "url": "https://goblingames.nz/products/perfect-order-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-30T09:40:49.642415+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
+    "limit": null,
+    "seen_count": 9,
     "msrp_ratio": null
   }
 ]
