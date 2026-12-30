@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Porygon2 028/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/porygon2-028-147-aquapolis",
-    "price": "$37.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/e47f37fe-f43d-4bfc-863a-da6a7a8a82ba_20221201_large_3174a835-dca0-403e-b204-054e6ac80728.jpg?v=1796188307",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Hoppip 083/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/hoppip-083-147-aquapolis",
-    "price": "$28.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/521ff5d3-8113-438b-99e5-36accfa1ccad_20221201_large_47848cba-96b2-4db4-87a1-b85b83107849.jpg?v=1796188308",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Aipom 067/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/aipom-067-147-aquapolis",
-    "price": "$20.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/eea4b479-6e11-47e7-af5e-fa52f5e5e13d_20221130_large_59b7e440-585f-4021-99f5-af1254675cb4.jpg?v=1796188307",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Skiploom 060/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/skiploom-060-147-aquapolis",
     "price": "$78.00",
@@ -11997,6 +11961,42 @@
     "image": "http://goblingames.nz/cdn/shop/files/672394.jpg?v=1776145744",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Evolution Delta Reign Elite Trainer Box",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+    "price": "$150.00",
+    "timestamp": "2026-12-30T11:04:54.990406+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box.webp?v=1794007419",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": 1.4
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration ex Tin (Sylveon ex)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-tin-sylveon-ex",
+    "price": "$125.00",
+    "timestamp": "2026-12-30T11:04:54.990406+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/718674_in_1000x1000_8f860779-a020-43ec-a349-2865e8b4a59a.jpg?v=1793996587",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Phantasmal Flames Enhanced 2-Pack Blister (Raikou)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou",
+    "price": "$42.00",
+    "timestamp": "2026-12-30T11:04:54.990406+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou.jpg?v=1795916239",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
