@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Porygon 103b/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/porygon-103b-147-aquapolis",
-    "price": "$25.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/a72e10b2-2aba-414c-b053-bd88f38b8e2c_20221201_large_1d2fcca5-2247-4a82-8c5d-9431b77bf920.jpg?v=1796188310",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Bellsprout  068/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/bellsprout-068-147-aquapolis",
     "price": "$29.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME05_Pitch_Black_Booster_Box.jpg?v=1777870840",
     "limit": null,
     "seen_count": 13,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Bot - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution \u2013 Ascended Heroes Elite Trainer Box",
+    "url": "https://cardbot.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$246.00",
+    "timestamp": "2026-12-30T01:30:50.400631+00:00",
+    "priority": true,
+    "image": "http://cardbot.co.nz/cdn/shop/files/POK1010315101_1_9cc3e4c4-dadb-4b03-8de6-e0c280024af1.jpg?v=1796699286",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
