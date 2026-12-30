@@ -1,54 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dark Omanyte 037/105 (Neo Destiny)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/dark-omanyte-037-105-neo-destiny-unlimited",
-    "price": "$25.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1669665113743_large_5ee77edd-d18f-4f61-9454-d5bcc0cd7afd.webp?v=1796188310",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Gloom 049/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/gloom-049-147-aquapolis",
-    "price": "$95.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/6cca15f0-4ffb-4a9f-a84f-ecdc171777eb_20221130_large_555b3061-5065-4f19-80ef-848669a63f6d.jpg?v=1796188310",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Porygon 103a/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/porygon-103a-147-aquapolis",
-    "price": "$18.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/a9af160c-263c-462e-af15-24a6c7c7a1f0_20221201_large_2ee1af9f-3154-445e-a5cd-7ce7d7fd4f23.jpg?v=1796188309",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Parasect 027/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/parasect-027-147-aquapolis",
-    "price": "$34.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/8532f090-7572-4452-91d6-77d956c6f7c3_20221201_large_41c96f22-c08b-4dd0-b065-b0667bc5f24a.jpg?v=1796188310",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Sentret 107/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/sentret-107-147-aquapolis",
     "price": "$22.00",
@@ -11997,6 +11949,54 @@
     "image": "http://popstop.co.nz/cdn/shop/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976_grande.jpg?v=1771530454",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pokemon TCG",
+    "title": "Flowing Fists Booster Pack | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-pack-pokemon-tcg",
+    "price": "$10.00",
+    "timestamp": "2026-12-30T02:34:43.259156+00:00",
+    "priority": true,
+    "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Assorted-Booster-Wraps_EN.jpg?v=1795128183",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pokemon TCG",
+    "title": "Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$330.00",
+    "timestamp": "2026-12-30T02:34:43.259156+00:00",
+    "priority": true,
+    "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795128079",
+    "limit": null,
+    "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[RESTOCK] Flowing Fists Booster Pack | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-pack-pokemon-tcg",
+    "price": "$10.00",
+    "timestamp": "2026-12-30T02:34:43.259156+00:00",
+    "priority": true,
+    "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Assorted-Booster-Wraps_EN.jpg?v=1795128183",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[RESTOCK] Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$330.00",
+    "timestamp": "2026-12-30T02:34:43.259156+00:00",
+    "priority": true,
+    "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795128079",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
