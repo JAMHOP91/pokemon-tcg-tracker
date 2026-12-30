@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Bellsprout  068/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/bellsprout-068-147-aquapolis",
-    "price": "$29.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/fce5e33a-a03c-4ac6-8ec9-14e5f2d046ed_20221130_large_842b5c6f-7659-4d35-9b82-de39115cf85d.jpg?v=1796188311",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dark Omanyte 037/105 (Neo Destiny)  - Unlimited",
     "url": "https://cardbot.co.nz/products/dark-omanyte-037-105-neo-destiny-unlimited",
     "price": "$25.00",
@@ -11997,6 +11985,18 @@
     "image": "http://cardbot.co.nz/cdn/shop/files/POK1010315101_1_9cc3e4c4-dadb-4b03-8de6-e0c280024af1.jpg?v=1796699286",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014 Ascended Heroes Elite Trainer Box",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$114.99",
+    "timestamp": "2026-12-30T02:16:28.879221+00:00",
+    "priority": true,
+    "image": "http://popstop.co.nz/cdn/shop/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976_grande.jpg?v=1771530454",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
