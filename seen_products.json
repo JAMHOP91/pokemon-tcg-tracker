@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -103,8 +103,8 @@
   },
   "Otakumart - Pokemon TCG": {
     "seen_ids": [
-      "8129992425533",
-      "8129906802749"
+      "8129906802749",
+      "8129992425533"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2576,6 +2576,7 @@
       "9285822251157",
       "15558399131797",
       "15497059926165",
+      "9152299892885",
       "15497208692885",
       "15605217788053",
       "15401415344277",
