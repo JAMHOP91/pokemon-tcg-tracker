@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Scyther 057/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/scyther-057-147-aquapolis",
-    "price": "$84.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/db937a65-7dd3-4f05-9e32-09c2ac781145_20221201_large_1cbbed80-e8a5-4101-b587-c9d80c8c518c.jpg?v=1796188306",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Lickitung 090/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/lickitung-090-147-aquapolis",
     "price": "$80.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/products/100-pokemon-cards-bonus-401398_1200x762.jpg?v=1703483467",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG Mega Forces Tin (All 3)",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-forces-tin",
+    "price": "$150.00",
+    "timestamp": "2026-12-30T15:11:04.781325+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Forces_Tin.jpg?v=1797239097",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
