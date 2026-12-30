@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Tentacool 113/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/tentacool-113-147-aquapolis",
-    "price": "$9.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/f389ae66-a282-4e22-a194-b8cded6128da_20221201_large_8f39a714-974f-4b48-90aa-50ba1b977061.jpg?v=1796188307",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Flareon 19/64 (Jungle)  - Unlimited",
     "url": "https://cardbot.co.nz/products/flareon-19-64-jungle-unlimited",
     "price": "$41.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
     "limit": null,
     "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Surging Sparks Booster Pack",
+    "url": "https://redlinetrading.co.nz/products/surging-sparks-booster-pack",
+    "price": "$16.00",
+    "timestamp": "2026-12-30T13:51:15.417524+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/565604.jpg?v=1795916353",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
