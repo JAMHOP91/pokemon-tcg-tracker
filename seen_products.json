@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -507,9 +507,9 @@
       "https://hobbymaster.co.nz/products/product/46974",
       "https://hobbymaster.co.nz/products/product/48258"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-30T12:41:06.067533+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -767,8 +767,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618623819860",
-      "10618588528724"
+      "10618588528724",
+      "10618623819860"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2402,8 +2402,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2926,6 +2926,43 @@
       "10409448243456",
       "10418917736704",
       "10422356902144",
+      "10563361931520",
+      "10449577214208",
+      "10418917769472",
+      "10563434283264",
+      "10456093524224",
+      "10418917245184",
+      "10320653582592",
+      "10563434086656",
+      "10563411443968",
+      "10418916753664",
+      "10418915180800",
+      "10418914656512",
+      "10563432546560",
+      "10455520313600",
+      "10455514775808",
+      "10532062888192",
+      "10563411509504",
+      "10418917343488",
+      "10418917179648",
+      "10418916557056",
+      "10418915934464",
+      "10418918031616",
+      "10418914623744",
+      "10563434119424",
+      "10418917671168",
+      "10409263464704",
+      "10418918195456",
+      "10563411345664",
+      "10418914918656",
+      "10563432841472",
+      "10563433070848",
+      "10418915082496",
+      "10563411575040",
+      "10418918097152",
+      "10469764890880",
+      "10418917540096",
+      "10360991121664",
       "10563432743168",
       "10449577181440",
       "10455518249216",
