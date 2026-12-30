@@ -35,6 +35,7 @@
   },
   "The Game Tree NZ": {
     "seen_ids": [
+      "7330101002389",
       "7439107129493",
       "7330101002389",
       "7330101624981",
@@ -507,9 +508,9 @@
       "https://hobbymaster.co.nz/products/product/46974",
       "https://hobbymaster.co.nz/products/product/46975"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-30T15:26:26.698349+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
