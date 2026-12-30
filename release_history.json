@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Ditto 18/62 (Fossil)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/ditto-18-62-fossil-unlimited",
-    "price": "$37.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1729872151490_large_90a16dc7-99a1-4e7a-a1d3-0e76a9be7c20.webp?v=1796188307",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Houndour 087/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/houndour-087-147-aquapolis",
     "price": "$37.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-30T05:10:56.426152+00:00",
     "priority": false,
     "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[RESTOCK] Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$330.00",
+    "timestamp": "2026-12-30T06:50:46.654516+00:00",
+    "priority": true,
+    "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795128079",
     "limit": null,
     "seen_count": 0,
     "msrp_ratio": null
