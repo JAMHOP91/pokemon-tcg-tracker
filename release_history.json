@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Tangela 112/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/tangela-112-147-aquapolis",
-    "price": "$52.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/03c65121-878d-40c6-a2d9-cde0f4b236f3_20221201_large_0513e483-a2bf-4126-9210-f3584e7ce17d.jpg?v=1796188305",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Togepi 114/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/togepi-114-147-aquapolis",
     "price": "$53.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
     "limit": null,
     "seen_count": 14,
+    "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "#46 Electabuzz - Pok\u00e9mon League (May 2002) - WotC Black Star Promo (LP+)",
+    "url": "https://thegametree.co.nz/products/46-electabuzz-pokemon-league-may-2002-wotc-black-star-promo",
+    "price": "$86.88",
+    "timestamp": "2026-12-30T22:16:16.620494+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/products/46_Electabuzz.png?v=1642994143",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
