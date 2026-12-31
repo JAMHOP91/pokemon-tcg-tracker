@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Scyther 106/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/scyther-106-147-aquapolis",
-    "price": "$42.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/f67adae7-9b8b-48ae-83c3-15e442f85881_20221201_large_be0dfc4d-38da-4967-b7fb-07b8ed867bed.jpg?v=1796188303",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Smeargle 109/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/smeargle-109-147-aquapolis",
     "price": "$32.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box Pre-Order",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-booster-box-pre-order-pick-up-only-limit-1",
+    "price": "$295.00",
+    "timestamp": "2026-12-31T13:10:53.993194+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffb.jpg?v=1798267098",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
