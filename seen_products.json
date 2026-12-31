@@ -36,6 +36,12 @@
   "The Game Tree NZ": {
     "seen_ids": [
       "7330099691669",
+      "7439084388501",
+      "7330100445333",
+      "7439107129493",
+      "7330101624981",
+      "7330088353941",
+      "7330103165077",
       "7439125512341",
       "7330099200149",
       "7330103165077",
@@ -330,7 +336,8 @@
       "10218488725744",
       "10393464865008",
       "10119290454256",
-      "10383916269808"
+      "10383916269808",
+      "10070962241776"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -688,7 +695,7 @@
   },
   "WP Games - Pre-Orders": {
     "seen_ids": [
-      "9906036736239",
+      "9906036900079",
       "9951353700591",
       "9951353209071",
       "9951353536751",
@@ -817,8 +824,8 @@
   },
   "Collectors Guild - Pokemon Pre-Orders": {
     "seen_ids": [
-      "15629778616553",
       "15629763248361",
+      "15629778616553",
       "15640413700329",
       "15629769933033",
       "15629758464233"
@@ -874,6 +881,8 @@
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-case-of-boxes-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-pok\u00e9mon-day-2027-collection-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-valentine-s-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-flowing-fists-elite-trainer-box-sealed-case-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
@@ -2400,8 +2409,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2618,9 +2627,9 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9141361606679",
       "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9141361606679"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3081,8 +3090,8 @@
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
       "9530379600149",
-      "9690403602709",
-      "9690402259221"
+      "9690402259221",
+      "9690403602709"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3347,6 +3356,8 @@
   },
   "Redline Trading - English Pokemon TCG": {
     "seen_ids": [
+      "15426383839602",
+      "15286962225522",
       "15374854095218",
       "15286962225522",
       "15375120302450",
