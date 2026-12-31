@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Wooper 117/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/wooper-117-147-aquapolis",
-    "price": "$151.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/43ec3c9b-974b-4d09-82a2-234c2e64c05e_20221201_large_c8e64213-fc60-42fb-9a54-4892ad984b7b.jpg?v=1796188303",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Magnemite  052/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/magnemite-052-147-aquapolis",
     "price": "$33.00",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order-pick-up-only-limit-1",
+    "price": "$65.00",
+    "timestamp": "2026-12-31T09:40:50.752201+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbu.jpg?v=1798268161",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
