@@ -1,17 +1,5 @@
 [
   {
-    "site": "TCG NZ",
-    "title": "Pok\u00e9mon TCG: Mega Evolution Phantasmal Flames Booster Box",
-    "url": "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-phantasmal-flames-booster-box",
-    "price": "$750.00",
-    "timestamp": "2026-12-02T06:51:42.379566+00:00",
-    "priority": true,
-    "image": "https://static.wixstatic.com/media/f9a8f0_5f0c075aee234fe993c16575f826e865~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG ME05 Pitch Black Booster Box",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-box-preorder-ship-on-july-17-2026",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
     "limit": null,
     "seen_count": 13,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Three Booster Blister Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-three-booster-blister-pre-order-pick-up-only-limit-1",
+    "price": "$35.00",
+    "timestamp": "2026-12-31T21:46:26.344328+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbl.jpg?v=1798267674",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
