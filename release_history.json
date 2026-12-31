@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Togepi 114/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/togepi-114-147-aquapolis",
-    "price": "$53.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/69ffe87e-0741-4dc2-8cf8-99afeec3b8be_20221201_large_06106c5b-9122-4e6d-ad28-a6b60147f50a.jpg?v=1796188305",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Phanpy 100/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/phanpy-100-147-aquapolis",
     "price": "$35.00",
@@ -11997,6 +11985,18 @@
     "image": "http://thegametree.co.nz/cdn/shop/products/46_Electabuzz.png?v=1642994143",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "GetThoseMons - Sealed Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Zygarde ex Premium Collection",
+    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
+    "price": "$99.99",
+    "timestamp": "2026-12-31T00:40:51.004576+00:00",
+    "priority": false,
+    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
