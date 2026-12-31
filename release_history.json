@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Dodrio 046/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/dodrio-046-147-aquapolis",
-    "price": "$35.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/50b2987e-50d9-4a1c-98c6-82de8d348ab1_20221130_large_beed0fd3-5032-4c5b-819a-7b667943220f.jpg?v=1796188303",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Aerodactyl 16/62 (Fossil)  - Unlimited",
     "url": "https://cardbot.co.nz/products/aerodactyl-16-62-fossil-unlimited",
     "price": "$20.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": null
+  },
+  {
+    "site": "Goblin Games NZ - Pokemon TCG",
+    "title": "Delta Reign Booster Pack",
+    "url": "https://goblingames.nz/products/delta-reign-booster-pack",
+    "price": "$12.00",
+    "timestamp": "2026-12-31T03:46:21.017107+00:00",
+    "priority": false,
+    "image": "http://goblingames.nz/cdn/shop/files/712099.jpg?v=1790976400",
+    "limit": null,
+    "seen_count": 14,
+    "msrp_ratio": 1.24
   }
 ]
