@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Magnemite  052/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/magnemite-052-147-aquapolis",
-    "price": "$33.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/eb779852-cda7-46bb-b83e-a66fac4ed526_20221201_large_4c6ef6a5-a572-49e8-9fe8-ce2f5d55b045.jpg?v=1796188303",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Growlithe  080/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/growlithe-080-147-aquapolis",
     "price": "$75.00",
@@ -11995,6 +11983,18 @@
     "timestamp": "2026-12-31T09:40:50.752201+00:00",
     "priority": true,
     "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbu.jpg?v=1798268161",
+    "limit": null,
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pokemon TCG Mega Evolutions 3 Perfect Order Booster",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-evolutions-3-perfect-order-booster",
+    "price": "$10.99",
+    "timestamp": "2026-12-31T11:20:47.183759+00:00",
+    "priority": false,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Mega-Zygarde_EN.png?v=1774393148",
     "limit": null,
     "seen_count": 2,
     "msrp_ratio": null
