@@ -414,8 +414,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2327,7 +2327,6 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
-      "15533442891939",
       "15533419954339",
       "15533436666019",
       "15533458948259",
@@ -3081,8 +3080,8 @@
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
       "9690402259221",
-      "9690403602709",
-      "9530379600149"
+      "9530379600149",
+      "9690403602709"
     ],
     "zero_streak": 8,
     "warned": false,
