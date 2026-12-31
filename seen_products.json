@@ -48,9 +48,9 @@
       "7330101624981",
       "7330088353941"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "8713055273109": 29.88,
       "8745246556309": 33.88,
@@ -105,9 +105,9 @@
     "seen_ids": [
       "8129992425533"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "7850575986749": 48.0,
       "7850575888445": 48.0,
@@ -151,9 +151,9 @@
       "9107945980067",
       "8850541740195"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "7409030103203": 10.0,
       "8668035317923": 10.0,
@@ -332,9 +332,9 @@
       "10393464865008",
       "10399800885488"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "10176981205232": 30.19,
       "10076303622384": 235.99,
@@ -372,9 +372,9 @@
       "9640491909359",
       "9951353536751"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "8540499149039": 21.99,
       "9328351772911": 359.99,
@@ -414,8 +414,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -451,13 +451,14 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8584002666692",
       "8693048377540",
       "8584002666692",
       "8479841648836"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "8542844682436": 360.0,
       "8479841648836": 360.0,
@@ -505,9 +506,9 @@
       "https://hobbymaster.co.nz/products/product/47974",
       "https://hobbymaster.co.nz/products/product/45463"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -551,6 +552,11 @@
     "seen_ids": [
       "8130001633341",
       "8118256566333",
+      "8130001633341",
+      "8118257647677",
+      "8129906802749",
+      "8118255878205",
+      "8130032828477",
       "8129992425533",
       "8130032828477",
       "8130015068221",
@@ -558,9 +564,9 @@
       "8129906802749",
       "8118255878205"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "7964217802813": 115.0,
       "7964215935037": 30.0,
@@ -698,9 +704,9 @@
       "9951353536751",
       "9906036736239"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "9619080151279": 249.99,
       "9619080216815": 144.99,
@@ -768,9 +774,9 @@
       "10618588528724",
       "10618623819860"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "10276187308116": 150.0,
       "10288263495764": 35.0
@@ -823,9 +829,9 @@
       "15629778616553",
       "15629769933033"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {},
     "availability": {
       "15423821611241": {
@@ -1115,9 +1121,9 @@
       "8238700953800",
       "7591712391368"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "8320457048264": 359.99,
       "8319521259720": 44.99,
@@ -2259,9 +2265,9 @@
       "15432829272360",
       "10213422137640"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "10302497227048": 148.0,
       "10132850377000": 10.8,
@@ -2296,9 +2302,9 @@
   },
   "TCG Collector NZ - Pre-Orders": {
     "seen_ids": [],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "8631859577028": 60.0,
       "8631863279812": 60.0,
@@ -2333,9 +2339,9 @@
       "15533458948259",
       "15533442891939"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "9215569133731": 32.0,
       "9228422611107": 130.0,
@@ -2403,9 +2409,9 @@
       "7672253120558",
       "7672252792878"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "7506199085102": 64.99,
       "7651030859822": 74.99
@@ -2433,9 +2439,9 @@
       "9266891882694",
       "9210561986758"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "8931072311494": 9.99,
       "8970824843462": 11.0,
@@ -2469,9 +2475,9 @@
     "seen_ids": [
       "9814982197488"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "9814982197488": 36.99
     },
@@ -2488,12 +2494,12 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T11:01:25.651159+00:00",
     "prices": {
       "9096634695930": 329.99,
       "9294396063994": 119.99,
@@ -3198,6 +3204,7 @@
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-sealed-booster-box-36",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-binder-collection-box",
+      "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-elite-trainer-box",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-30th-celebration-tin-sylveon",
       "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-booster-blister-pack",
