@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Phanpy 100/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/phanpy-100-147-aquapolis",
-    "price": "$35.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/8d82d3e3-3884-46e3-8397-b83307466973_20221201_large_d30472e5-7e2b-4c1d-b781-80e5058a72b1.jpg?v=1796188304",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Flaaffy 047/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/flaaffy-047-147-aquapolis",
     "price": "$37.00",
@@ -11997,6 +11985,18 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pokemon TCG Mega Evolutions Delta Reign Booster",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-evolutions-delta-reign-booster",
+    "price": "$10.99",
+    "timestamp": "2026-12-31T01:33:28.695005+00:00",
+    "priority": true,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolutions-Delta-Reign-Booster-1.png?v=1793674977",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
