@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -414,8 +414,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -821,7 +821,8 @@
       "15629758464233",
       "15640413700329",
       "15629763248361",
-      "15629778616553"
+      "15629769933033",
+      "15640413700329"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2400,8 +2401,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2792,6 +2793,7 @@
       "10170361905236",
       "10564313219156",
       "10618623819860",
+      "8063603605588",
       "10280790261844",
       "8063603605588",
       "10170166575188"
