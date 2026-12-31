@@ -414,8 +414,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -556,7 +556,8 @@
       "8129992425533",
       "8118257647677",
       "8130001633341",
-      "8118255878205"
+      "8118255878205",
+      "8130015068221"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2642,8 +2643,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
       "9141361606679",
+      "8888685723671",
       "9041950081047"
     ],
     "zero_streak": 0,
@@ -2939,6 +2940,19 @@
       "10563432907008",
       "10563361767680",
       "10456093524224",
+      "10418914754816",
+      "10418916819200",
+      "10418914984192",
+      "10563361800448",
+      "10563411607808",
+      "10418917671168",
+      "10418917540096",
+      "10418916196608",
+      "10563362128128",
+      "10418917802240",
+      "10418917179648",
+      "10418914656512",
+      "10563434086656",
       "10455514775808",
       "10418915180800",
       "10563411443968",
@@ -3131,6 +3145,8 @@
   "Sealed & Slabbed - Pokemon Sealed": {
     "seen_ids": [
       "9206471262326",
+      "8185012945014",
+      "8069235310710",
       "9206464807030",
       "8026257686646",
       "7962983399542",
