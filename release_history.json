@@ -1,53 +1,5 @@
 [
   {
-    "site": "MetaLife - Pokemon TCG",
-    "title": "Pokemon TCG - Pitch Black Single Card",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-pitch-black-single-card",
-    "price": "$286.00",
-    "timestamp": "2026-12-02T08:11:02.656340+00:00",
-    "priority": false,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/pokemon-pitch-black-mega-darkrai-ex-116-084-card.png?v=1790732069",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Masters - Pre-Orders",
-    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
-    "price": "$120.00",
-    "timestamp": "2026-12-02T09:11:02.484816+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Flowing Fists Booster Box | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
-    "price": "$330.00",
-    "timestamp": "2026-12-02T11:11:01.953460+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "The Game Tree NZ",
-    "title": "#37 Hitmontop - Pok\u00e9mon League (July 2001) - WotC Black Star Promo (LP+)",
-    "url": "https://thegametree.co.nz/products/hitmontop-pokemon-league-july-2001-wotc-black-star-promo",
-    "price": "$25.98",
-    "timestamp": "2026-12-02T12:55:05.223153+00:00",
-    "priority": false,
-    "image": "http://thegametree.co.nz/cdn/shop/products/37.png?v=1649199971",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "GetThoseMons - Sealed Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution-Pitch Black Booster Pack",
     "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
@@ -11997,6 +11949,54 @@
     "image": "http://popstop.co.nz/cdn/shop/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976_grande.jpg?v=1771530454",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "PlayX - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Booster Bundle (Limit 2 per Customer) (Pre-Order)",
+    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-booster-bundle-limit-2-per-customer-pre-order",
+    "price": "$64.99",
+    "timestamp": "2026-12-31T23:04:58.567650+00:00",
+    "priority": true,
+    "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Bundle_EN.jpg?v=1798601436",
+    "limit": "Limit 2 per Customer",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "PlayX - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Three Booster Blister (Pre-Order)",
+    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-three-booster-blister-pre-order",
+    "price": "$34.99",
+    "timestamp": "2026-12-31T23:04:58.567650+00:00",
+    "priority": true,
+    "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN.jpg?v=1798601091",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "PlayX - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Elite Trainer Box (Limit 2 per Customer) (Pre-Order)",
+    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-elite-trainer-box-limit-2-per-customer-pre-order",
+    "price": "$134.99",
+    "timestamp": "2026-12-31T23:04:58.567650+00:00",
+    "priority": true,
+    "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Elite-Trainer-Box_EN.jpg?v=1798600712",
+    "limit": "Limit 2 per Customer",
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "PlayX - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Booster Box (Limit 2 per Customer) (Pre-Order)",
+    "url": "https://www.playx.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-booster-box-limit-2-per-customer-pre-order",
+    "price": "$364.99",
+    "timestamp": "2026-12-31T23:04:58.567650+00:00",
+    "priority": true,
+    "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1798599999",
+    "limit": "Limit 2 per Customer",
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
