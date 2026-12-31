@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -451,6 +451,7 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8584002666692",
       "8693048377540",
       "8584002666692",
       "8479841648836"
@@ -694,6 +695,7 @@
       "9951353471215",
       "9906036900079",
       "9951353635055",
+      "9951353700591",
       "9951353372911",
       "9906036834543",
       "9951353209071"
@@ -2400,8 +2402,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3080,9 +3082,9 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9690403602709",
       "9690402259221",
-      "9530379600149"
+      "9530379600149",
+      "9690403602709"
     ],
     "zero_streak": 0,
     "warned": false,
