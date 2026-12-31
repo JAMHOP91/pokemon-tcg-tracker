@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -43,7 +43,9 @@
       "7330088353941",
       "7330099200149",
       "7439125512341",
-      "7330103165077",
+      "7439107129493",
+      "7330101330069",
+      "7330101624981",
       "7439084388501",
       "7330099691669",
       "7330101330069"
@@ -504,9 +506,9 @@
       "https://hobbymaster.co.nz/products/product/48259",
       "https://hobbymaster.co.nz/products/product/46975"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2026-12-31T20:16:37.566694+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -1099,6 +1101,11 @@
       "8283393982664",
       "7757342572744",
       "8020983120072",
+      "8333631586504",
+      "8191527682248",
+      "8269521256648",
+      "7757292699848",
+      "8320457310408",
       "8217226477768",
       "7594462445768",
       "8243868172488",
@@ -2398,8 +2405,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 14,
     "warned": true,
@@ -2792,7 +2799,9 @@
       "10170166575188",
       "10618623819860",
       "8063603605588",
-      "10280790261844"
+      "10280790261844",
+      "10170166575188",
+      "10564313219156"
     ],
     "zero_streak": 32,
     "warned": true,
