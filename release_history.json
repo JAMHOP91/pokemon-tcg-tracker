@@ -1,42 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Growlithe  080/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/growlithe-080-147-aquapolis",
-    "price": "$75.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/addfbc2f-6b6a-4b91-87a7-730069043446_20221201_large_ba947266-a23e-4371-bfe8-b3f55af47bf5.jpg?v=1796188302",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Doduo 073/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/doduo-073-147-aquapolis",
-    "price": "$14.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/7920d742-1ad6-43b6-af9b-f830104a6e06_20221130_large_193854f6-a74f-4851-8c54-4f249fb7d0c9.jpg?v=1796188303",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Golduck 050a/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/golduck-050a-147-aquapolis",
-    "price": "$51.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/c2c6ace1-7f07-4098-bd97-793320001af6_20221201_large_46d057ea-0cd2-485f-8a8a-9c476ae2da22.jpg?v=1796188303",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Scyther 106/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/scyther-106-147-aquapolis",
     "price": "$42.00",
@@ -11997,6 +11961,42 @@
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Mega-Zygarde_EN.png?v=1774393148",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-31T11:40:41.188728+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
+    "limit": null,
+    "seen_count": 8,
+    "msrp_ratio": 1.04
+  },
+  {
+    "site": "TCG Collector NZ",
+    "title": "Pokemon TCG: Mega Evolution: Pitch Black Booster Box *Sealed*",
+    "url": "https://tcgcollectornz.com/products/pokemon-tcg-pitch-black-booster-box",
+    "price": "$360.00",
+    "timestamp": "2026-12-31T11:40:41.188728+00:00",
+    "priority": false,
+    "image": "http://tcgcollectornz.com/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Display_EN-750x1024.jpg?v=1777783295",
+    "limit": "LIMITED TO 1 PER HOUSEHOLD",
+    "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
+    "price": "$340.00",
+    "timestamp": "2026-12-31T11:40:41.188728+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
+    "limit": null,
+    "seen_count": 12,
     "msrp_ratio": null
   }
 ]
