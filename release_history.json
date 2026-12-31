@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Flaaffy 047/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/flaaffy-047-147-aquapolis",
-    "price": "$37.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/15392785-e379-4463-90e0-d797620e4916_20221130_large_a908eac9-444d-4f1d-9c16-c3a439025321.jpg?v=1796188304",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Dodrio 046/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/dodrio-046-147-aquapolis",
     "price": "$35.00",
@@ -11997,6 +11985,18 @@
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolutions-Delta-Reign-Booster-1.png?v=1793674977",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Lumiose City Mini Tin",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-lumiose-city-mini-tin",
+    "price": "$22.99",
+    "timestamp": "2026-12-31T02:10:46.061189+00:00",
+    "priority": false,
+    "image": "http://wpgames.co.nz/cdn/shop/files/158043444707358.jpg?v=1790125899",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
