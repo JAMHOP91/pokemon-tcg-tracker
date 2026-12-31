@@ -414,8 +414,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -765,8 +765,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -869,6 +869,7 @@
   "Magic Red Dragon - Pokemon Pre-Orders": {
     "seen_ids": [
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-rayquaza-ex-premium-tournament-collection-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-complete-set-of-products-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-flowing-fists-elite-trainer-box-sealed-case-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-complete-set-of-products-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
@@ -2581,7 +2582,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "9285795938453": 139.99,
       "9268784496789": 99.99,
@@ -2624,7 +2625,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "8888685723671": 10.99,
       "8847851880471": 29.99,
@@ -2674,7 +2675,7 @@
     "seen_ids": [],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {},
     "availability": {},
     "last_seen": {},
@@ -2716,7 +2717,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "10111551209712": 398.0,
       "10111548522736": 32.9,
@@ -2798,7 +2799,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "10214103613524": 110.0,
       "10214066389076": 25.0,
@@ -2926,7 +2927,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "9554478235904": 147.0,
       "9493316403456": 62.0,
@@ -3054,7 +3055,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "9173828796670": 9.99,
       "9233032642814": 9.99,
@@ -3087,7 +3088,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "9577428353301": 9.95,
       "9577428123925": 359.99,
@@ -3136,7 +3137,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "8069213454454": 9.99,
       "8026253328502": 159.99,
@@ -3288,7 +3289,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "7037120020552": 12.0,
       "7037120610376": 360.0
@@ -3309,7 +3310,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "7716056825974": 420.0,
       "7650220736630": 280.0,
@@ -3359,7 +3360,7 @@
     ],
     "zero_streak": 3,
     "warned": false,
-    "first_failure_at": "2026-12-31T09:46:15.888651+00:00",
+    "first_failure_at": null,
     "prices": {
       "15173456462194": 45.0,
       "15173438570866": 75.0,
