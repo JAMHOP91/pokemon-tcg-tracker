@@ -1,17 +1,5 @@
 [
   {
-    "site": "Cardtopia NZ",
-    "title": "Pokemon 30th Anniversary Booster Pack",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-30th-anniversary-booster-pack",
-    "price": "$20.99",
-    "timestamp": "2026-12-02T06:07:54.355908+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/30thboosterpack.jpg?v=1794797395",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "TCG NZ",
     "title": "Pok\u00e9mon TCG: Mega Evolution Phantasmal Flames Booster Box",
     "url": "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-phantasmal-flames-booster-box",
@@ -11997,6 +11985,18 @@
     "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-2-Pack-Blister-Zarude.jpg?v=1790809018",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pok\u00e9mon TCG ME04 Chaos Rising Booster Box",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
+    "price": "$340.00",
+    "timestamp": "2026-12-31T21:16:47.377010+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_ME03_Chaos_Rising_Booster_Box.jpg?v=1777853291",
+    "limit": null,
+    "seen_count": 13,
     "msrp_ratio": null
   }
 ]
