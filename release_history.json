@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Vulpix 116/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/vulpix-116-147-aquapolis",
-    "price": "$30.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/5ce8959b-62e6-4ee1-8456-b1649efbeb65_20240307_large_519bd640-a7e5-4861-85a9-4690effa3db2.jpg?v=1796188304",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Wooper 117/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/wooper-117-147-aquapolis",
     "price": "$151.00",
@@ -11997,6 +11985,18 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_12.jpg?v=1794797509",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Perfect Order Booster (Single)",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-single",
+    "price": "$9.99",
+    "timestamp": "2026-12-31T04:32:33.179820+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
