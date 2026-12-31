@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -416,8 +416,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -453,9 +453,9 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8584002666692",
       "8693048377540",
-      "8479841648836",
-      "8584002666692"
+      "8479841648836"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2490,8 +2490,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15722866082042",
-      "15543634755834"
+      "15543634755834",
+      "15722866082042"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2704,6 +2704,8 @@
       "9982539989232",
       "10112179831024",
       "10171578286320",
+      "15471048098099",
+      "15471093776691",
       "15563214782771",
       "10112184385776",
       "15471516385587",
@@ -2791,6 +2793,7 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
+      "10618623819860",
       "10170361905236",
       "10280790261844",
       "10618623819860",
@@ -3051,7 +3054,6 @@
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
       "9233032642814",
-      "9173828796670",
       "9135377121534",
       "9190592971006",
       "9381118279934"
