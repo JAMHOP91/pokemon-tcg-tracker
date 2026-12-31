@@ -1,41 +1,5 @@
 [
   {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Larvitar 089/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/larvitar-089-147-aquapolis",
-    "price": "$24.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/ad81276e-7af1-4d28-9ec9-6b220dcc5869_20221201_large_df18f4b7-301b-4073-8a28-87cb6061b8f8.jpg?v=1796188301",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Vileplume 043/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/vileplume-043-147-aquapolis",
-    "price": "$63.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/36a45816-c5da-4dce-a112-cc6f0820b534_20221201_large_986e2eb0-d588-4439-b264-55e8c9f22323.jpg?v=1796188301",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG Mega Zygarde ex Premium Collection",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
-    "price": "$99.99",
-    "timestamp": "2026-12-02T05:47:39.237035+00:00",
-    "priority": false,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1779678921",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": null
-  },
-  {
     "site": "Cardtopia NZ",
     "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
     "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
@@ -11997,6 +11961,42 @@
     "image": "https://static.wixstatic.com/media/6f86e7_5e932841682648a493e0d8a0791cae14~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "The Game Tree NZ",
+    "title": "#45 Scyther - Pok\u00e9mon League (April 2002) - WotC Black Star Promo (LP+)",
+    "url": "https://thegametree.co.nz/products/45-scyther-pokemon-league-april-2002-wotc-black-star-promo",
+    "price": "$119.88",
+    "timestamp": "2026-12-31T20:30:59.796301+00:00",
+    "priority": false,
+    "image": "http://thegametree.co.nz/cdn/shop/products/45_Scyther.png?v=1642993900",
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 30th Anniversary Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-30th-anniversary-booster-pack",
+    "price": "$20.99",
+    "timestamp": "2026-12-31T20:30:59.796301+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/30thboosterpack.jpg?v=1794797395",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.00",
+    "timestamp": "2026-12-31T20:30:59.796301+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
+    "limit": null,
+    "seen_count": 16,
     "msrp_ratio": null
   }
 ]
