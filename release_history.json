@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Aerodactyl 16/62 (Fossil)  - Unlimited",
-    "url": "https://cardbot.co.nz/products/aerodactyl-16-62-fossil-unlimited",
-    "price": "$20.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1770318225570_large_e134ce6f-2b02-4237-9284-50d9db61e47c.webp?v=1796188303",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Vulpix 116/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/vulpix-116-147-aquapolis",
     "price": "$30.00",
@@ -11998,5 +11986,17 @@
     "limit": null,
     "seen_count": 14,
     "msrp_ratio": 1.24
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon Ascended Heroes Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-ascended-heroes-booster-pack",
+    "price": "$21.99",
+    "timestamp": "2026-12-31T03:50:51.691991+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_12.jpg?v=1794797509",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
   }
 ]
