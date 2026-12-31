@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Bot - English Pokemon TCG",
-    "title": "Nidoran M 096/147 (Aquapolis)",
-    "url": "https://cardbot.co.nz/products/nidoran-m-096-147-aquapolis",
-    "price": "$32.00",
-    "timestamp": "2026-12-02T05:10:57.808755+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/035829c6-9244-4a34-b5bd-276679ddd371_20221201_large_d85686af-3fe7-49ae-93c5-5338e7d92275.jpg?v=1796188300",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
     "title": "Larvitar 089/147 (Aquapolis)",
     "url": "https://cardbot.co.nz/products/larvitar-089-147-aquapolis",
     "price": "$24.00",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
     "limit": null,
     "seen_count": 11,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+    "price": "$139.00",
+    "timestamp": "2026-12-31T18:40:50.978233+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/6f86e7_5e932841682648a493e0d8a0791cae14~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
