@@ -1,18 +1,6 @@
 [
   {
     "site": "Cardtopia NZ",
-    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
-    "price": "$360.00",
-    "timestamp": "2026-12-02T06:07:54.355908+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 1.05
-  },
-  {
-    "site": "Cardtopia NZ",
     "title": "Pokemon 30th Anniversary Booster Pack",
     "url": "https://www.cardtopia.co.nz/products/pokemon-30th-anniversary-booster-pack",
     "price": "$20.99",
@@ -11997,6 +11985,18 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
     "limit": null,
     "seen_count": 16,
+    "msrp_ratio": null
+  },
+  {
+    "site": "OCARE NZ - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG Mega Evolution 2-Pack Blister \u2013 Zarude",
+    "url": "https://ocare.co.nz/products/pokemon-tcg-mega-evolution-2-pack-blister-zarude",
+    "price": "$34.99",
+    "timestamp": "2026-12-31T20:50:50.668159+00:00",
+    "priority": true,
+    "image": "https://ocare.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-2-Pack-Blister-Zarude.jpg?v=1790809018",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
