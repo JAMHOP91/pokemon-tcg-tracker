@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Masters - Pre-Orders",
-    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-    "price": "$65.00",
-    "timestamp": "2026-12-03T04:11:13.297342+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "WP Games - Pokemon TCG",
     "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
     "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
@@ -11997,6 +11985,18 @@
     "image": "http://animalkingdoms.co.nz/cdn/shop/files/DeltaReignThree-BoosterBlister.jpg?v=1793950927",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG - Scarlet & Violet - Black Bolt & White Flare - Unova Heavy Hitters Premium Collection",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-scarlet-violet-black-bolt-white-flare-unova-heavy-hitters-premium-collection",
+    "price": "$220.00",
+    "timestamp": "2027-01-01T16:10:54.594385+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/668632_in_1000x1000_a8ac0b0c-5a66-4a41-9bb6-5cbf4a86e575.jpg?v=1797389699",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
