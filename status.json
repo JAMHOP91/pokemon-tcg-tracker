@@ -1,210 +1,210 @@
 {
-  "generated_at": "2027-01-01T04:52:05.824767+00:00",
+  "generated_at": "2027-01-01T05:01:21.964719+00:00",
   "sites": {
     "JB Hi-Fi NZ": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": true,
       "failing_minutes": 0
     },
     "Cool Shit - Pokemon": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": true,
       "failing_minutes": 0
     },
     "The Game Tree NZ": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Otakumart - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Card Masters NZ": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "TCG NZ": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": true,
       "failing_minutes": 0
     },
     "Cardtopia NZ": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "WP Games - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "TCG Collector NZ": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Hobby Master - Pokemon": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 0
+      "failing_minutes": 9
     },
     "Otakumart - Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "WP Games - Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Game Corner - Pokemon Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Collectors Guild - Pokemon Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Magic Red Dragon - Pokemon Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": true,
       "failing_minutes": 0
     },
     "PlayX - Pokemon Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "MetaLife - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "TCG Collector NZ - Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Card Masters - Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "TCG Culture - Pokemon": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Toy Time - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Cardtopia - Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Mr Tofu Card Store - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Hobby Station - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": true,
       "failing_minutes": 0
     },
     "Turtle Island - Pokemon Pre-Orders": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 155341
+      "failing_minutes": 155351
     },
     "OCARE NZ - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Kidzstuffonline - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Parko Cards - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 42001
+      "failing_minutes": 42010
     },
     "Hobby Zone - Pokemon Cards": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Animal Kingdoms - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Game Corner - Pokemon": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Card Bot - English Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Pop Stop - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "GetThoseMons - Sealed Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Sealed & Slabbed - Pokemon Sealed": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Big Potato Collectibles - Pokemon Sealed": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": true,
       "failing_minutes": 0
     },
     "Games Lab - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": true,
       "failing_minutes": 0
     },
     "Goblin Games NZ - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Razor Leaf - Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     },
     "Cool Shit - Watchlist": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": true,
       "failing_minutes": 0
     },
     "Redline Trading - English Pokemon TCG": {
-      "last_checked": "2027-01-01T04:52:05.824767+00:00",
+      "last_checked": "2027-01-01T05:01:21.964719+00:00",
       "healthy": false,
-      "failing_minutes": 48
+      "failing_minutes": 57
     }
   }
 }
