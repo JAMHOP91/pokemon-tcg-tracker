@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -505,9 +505,9 @@
       "https://hobbymaster.co.nz/products/product/47975",
       "https://hobbymaster.co.nz/products/product/46976"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-01T16:01:29.967647+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -765,8 +765,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618623819860",
-      "10618588528724"
+      "10618588528724",
+      "10618623819860"
     ],
     "zero_streak": 1,
     "warned": false,
@@ -2355,7 +2355,10 @@
       "15533410287779",
       "15533442891939",
       "15533458948259",
-      "15533419954339"
+      "15533410287779",
+      "15533436666019",
+      "15533419954339",
+      "15533442891939"
     ],
     "zero_streak": 1,
     "warned": false,
@@ -2815,7 +2818,9 @@
       "10618623819860",
       "10564313219156",
       "10170166575188",
-      "8063603605588"
+      "8063603605588",
+      "10564313219156",
+      "10280790261844"
     ],
     "zero_streak": 1,
     "warned": false,
@@ -3296,7 +3301,10 @@
       "7139898785864",
       "7037120610376",
       "7050593370184",
-      "7050592714824"
+      "7050592714824",
+      "7037120020552",
+      "7139898785864",
+      "7037120610376"
     ],
     "zero_streak": 1,
     "warned": false,
@@ -3367,7 +3375,8 @@
       "15173465637234",
       "15375120302450",
       "15374854095218",
-      "15426383839602"
+      "15173465637234",
+      "15375120269682"
     ],
     "zero_streak": 1,
     "warned": false,
