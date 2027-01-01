@@ -361,6 +361,12 @@
   },
   "WP Games - Pokemon TCG": {
     "seen_ids": [
+      "9951353700591",
+      "9328351772911",
+      "9640491909359",
+      "9951353471215",
+      "9388711182575",
+      "9951353209071",
       "9811362316527",
       "9951353209071",
       "9388711182575",
@@ -414,8 +420,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -505,9 +511,9 @@
       "https://hobbymaster.co.nz/products/product/47223",
       "https://hobbymaster.co.nz/products/product/46971"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-01T11:16:34.428605+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2812,6 +2818,7 @@
   "Game Corner - Pokemon": {
     "seen_ids": [
       "8063603605588",
+      "10280790261844",
       "10564313219156",
       "10280790261844",
       "10618623819860",
@@ -3096,6 +3103,7 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9690402259221",
       "9530379600149",
       "9690402259221",
       "9690403602709"
