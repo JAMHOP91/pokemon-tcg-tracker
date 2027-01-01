@@ -1,17 +1,5 @@
 [
   {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Delta Reign Sleeved Blister Booster Pack",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack",
-    "price": "$9.99",
-    "timestamp": "2026-12-02T23:41:21.824919+00:00",
-    "priority": true,
-    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack-art-1.png?v=1794122726",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 1.05
-  },
-  {
     "site": "GetThoseMons - Sealed Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution-Pitch Black Booster Pack",
     "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Perfect-Order-Booster-Wrap-Meowth_EN_grande.jpg?v=1774554427",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Toy Time - Pokemon TCG",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists ETB Pre-Order",
+    "url": "https://toytime.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-booster-box-pre-order-copy",
+    "price": "$130.00",
+    "timestamp": "2027-01-01T11:01:26.603842+00:00",
+    "priority": true,
+    "image": "http://toytime.co.nz/cdn/shop/files/Screenshot_2026-12-29_112813.png?v=1798496951",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
