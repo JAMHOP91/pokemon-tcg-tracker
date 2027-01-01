@@ -1,17 +1,5 @@
 [
   {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
-    "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
-    "price": "$29.99",
-    "timestamp": "2026-12-02T15:37:17.077620+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/sportcard.png?v=1795396360",
-    "limit": null,
-    "seen_count": 3,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Masters - Pre-Orders",
     "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
     "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
@@ -11997,6 +11985,18 @@
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou.jpg?v=1795916239",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$350.00",
+    "timestamp": "2027-01-01T00:51:07.552350+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
+    "limit": null,
+    "seen_count": 12,
     "msrp_ratio": null
   }
 ]
