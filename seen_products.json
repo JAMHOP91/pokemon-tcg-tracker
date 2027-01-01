@@ -272,6 +272,8 @@
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-phantasmal-flames-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-booster-bundle",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-booster-box",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-booster-bundle",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-checklane-blister",
       "https://www.tcgnz.co.nz/product-page/pokemon-tcg-team-rocket-tin",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-chaos-rising-booster-box"
     ],
@@ -507,9 +509,9 @@
       "https://hobbymaster.co.nz/products/product/46975",
       "https://hobbymaster.co.nz/products/product/47051"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-01T01:41:15.710715+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2645,8 +2647,8 @@
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
       "9041950081047",
-      "8888685723671",
-      "9141361606679"
+      "9141361606679",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3074,7 +3076,7 @@
       "9381118279934",
       "9173828796670",
       "9233032642814",
-      "9135377121534"
+      "9190592971006"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3104,9 +3106,9 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9690403602709",
+      "9690402259221",
       "9530379600149",
-      "9690402259221"
+      "9690403602709"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3374,7 +3376,7 @@
       "15374854095218",
       "15375120269682",
       "15286962225522",
-      "15286962356594",
+      "15173465637234",
       "15375120302450",
       "15426383839602",
       "15173465637234"
