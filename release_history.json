@@ -1,29 +1,5 @@
 [
   {
-    "site": "Card Masters - Pre-Orders",
-    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
-    "price": "$350.00",
-    "timestamp": "2026-12-02T15:41:20.525407+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Redline Trading - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Tin (Mega Feraligatr ex)",
-    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-tin-mega-feraligatr-ex",
-    "price": "$99.00",
-    "timestamp": "2026-12-02T15:41:20.525407+00:00",
-    "priority": true,
-    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-ascended-heroes-tin-mega-feraligatr-ex.webp?v=1795916230",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "Cardtopia NZ",
     "title": "Pokemon Pitch Black Sleeved Booster Pack",
     "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
@@ -11997,6 +11973,30 @@
     "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
     "limit": null,
     "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pokemon TCG",
+    "title": "Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$300.00",
+    "timestamp": "2027-01-01T01:30:53.722445+00:00",
+    "priority": true,
+    "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795128079",
+    "limit": null,
+    "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[RESTOCK] Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$300.00",
+    "timestamp": "2027-01-01T01:30:53.722445+00:00",
+    "priority": true,
+    "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795128079",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
