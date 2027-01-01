@@ -1,17 +1,5 @@
 [
   {
-    "site": "Cardtopia NZ",
-    "title": "Pokemon Terastal Gathering  booster pack",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-terastal-gathering-winner-takes-all",
-    "price": "$23.99",
-    "timestamp": "2026-12-03T12:40:59.237217+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Magic Red Dragon - Pokemon Pre-Orders",
     "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Case of boxes PRE ORDER",
     "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-case-of-boxes-pre-order",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014 Ascended Heroes Elite Trainer Box",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$114.99",
+    "timestamp": "2027-01-01T21:10:49.324945+00:00",
+    "priority": true,
+    "image": "http://popstop.co.nz/cdn/shop/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976_grande.jpg?v=1771530454",
+    "limit": null,
+    "seen_count": 7,
     "msrp_ratio": null
   }
 ]
