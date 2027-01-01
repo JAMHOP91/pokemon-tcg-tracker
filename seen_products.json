@@ -103,8 +103,8 @@
   },
   "Otakumart - Pokemon TCG": {
     "seen_ids": [
-      "8129992425533",
-      "8129906802749"
+      "8129906802749",
+      "8129992425533"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -507,9 +507,9 @@
       "https://hobbymaster.co.nz/products/product/46971",
       "https://hobbymaster.co.nz/products/product/47438"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-01T02:46:33.044414+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2445,6 +2445,7 @@
   },
   "Toy Time - Pokemon TCG": {
     "seen_ids": [
+      "9210561986758",
       "9326846574790",
       "9266858164422",
       "9326731329734",
@@ -2514,8 +2515,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3304,6 +3305,9 @@
       "7050592714824",
       "7139898785864",
       "7037120610376",
+      "7139898785864",
+      "7037120020552",
+      "7050592714824",
       "7050593370184"
     ],
     "zero_streak": 0,
