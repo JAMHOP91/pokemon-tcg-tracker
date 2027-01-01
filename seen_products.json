@@ -505,9 +505,9 @@
       "https://hobbymaster.co.nz/products/product/47431",
       "https://hobbymaster.co.nz/products/product/46976"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-01T00:41:04.021729+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2351,7 +2351,6 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
-      "15533410287779",
       "15533419954339",
       "15533458948259",
       "15533442891939",
@@ -3147,6 +3146,8 @@
       "7760824598646",
       "9145932677238",
       "7852324159606",
+      "8026237894774",
+      "8026242416758",
       "7962983399542",
       "9206464807030",
       "7852334612598",
