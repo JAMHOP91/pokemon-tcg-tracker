@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -263,6 +263,9 @@
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-enhanced-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-phantasmal-flames-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-booster-box",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-8-5-prismatic-evolutions-2-pack-blister",
+      "https://www.tcgnz.co.nz/product-page/pokemon-tcg-team-rocket-tin",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-pitch-black-booster-box",
       "https://www.tcgnz.co.nz/product-page/pre-order-pokemon-tcg-sv-unova-mini-tin-sealed-box-8-tins",
       "https://www.tcgnz.co.nz/product-page/pokemon-tcg-team-rocket-tin",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-checklane-blister",
@@ -549,6 +552,7 @@
   },
   "Otakumart - Pre-Orders": {
     "seen_ids": [
+      "8118256566333",
       "8130001633341",
       "8130032828477",
       "8118255878205",
@@ -688,6 +692,7 @@
   },
   "WP Games - Pre-Orders": {
     "seen_ids": [
+      "9906036834543",
       "9951353635055",
       "9951353536751",
       "9951353372911",
@@ -2512,8 +2517,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
