@@ -505,9 +505,9 @@
       "https://hobbymaster.co.nz/products/product/47438",
       "https://hobbymaster.co.nz/products/product/48238"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-01T13:46:30.806329+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -2354,7 +2354,8 @@
       "15533458948259",
       "15533436666019",
       "15533419954339",
-      "15533442891939"
+      "15533436666019",
+      "15533458948259"
     ],
     "zero_streak": 17,
     "warned": true,
@@ -2641,8 +2642,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
-      "9041950081047"
+      "9041950081047",
+      "8888685723671"
     ],
     "zero_streak": 17,
     "warned": true,
