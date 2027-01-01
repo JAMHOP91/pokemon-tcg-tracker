@@ -416,8 +416,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -767,8 +767,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 7,
     "warned": false,
@@ -2816,7 +2816,6 @@
     "seen_ids": [
       "8063603605588",
       "10618623819860",
-      "10170166575188",
       "10170361905236",
       "10564313219156",
       "10280790261844"
@@ -3370,6 +3369,7 @@
     "seen_ids": [
       "15286962225522",
       "15375120302450",
+      "15286962225522",
       "15173465637234",
       "15374854095218",
       "15286962356594",
