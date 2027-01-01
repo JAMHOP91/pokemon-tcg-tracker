@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -416,8 +416,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -453,6 +453,7 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8479841648836",
       "8584002666692",
       "8479841648836",
       "8693048377540"
@@ -2353,6 +2354,7 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533419954339",
       "15533436666019",
       "15533410287779",
       "15533458948259",
@@ -2643,9 +2645,9 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9141361606679",
       "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9141361606679"
     ],
     "zero_streak": 11,
     "warned": true,
@@ -3370,6 +3372,9 @@
     "seen_ids": [
       "15286962225522",
       "15374854095218",
+      "15173465637234",
+      "15375120302450",
+      "15286962356594",
       "15375120269682",
       "15426383839602",
       "15286962356594",
