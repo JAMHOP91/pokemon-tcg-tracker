@@ -1,17 +1,5 @@
 [
   {
-    "site": "Magic Red Dragon - Pokemon Pre-Orders",
-    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister PRE- ORDER",
-    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-three-booster-blister-pre-order",
-    "price": "$39.00",
-    "timestamp": "2026-12-03T13:11:18.789554+00:00",
-    "priority": true,
-    "image": "https://static.wixstatic.com/media/6f86e7_d1ffc6f9841249b8aa3fecaef3cb95d0~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "GetThoseMons - Sealed Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Binder Collection *PICKUP ONLY*",
     "url": "https://getthosemons.co.nz/products/pokemon-tcg-30th-celebration-binder-collection",
@@ -11997,6 +11985,18 @@
     "image": "http://kidzstuffonline.co.nz/cdn/shop/files/PokemonTCGAscendedHeroesFocusedFighters-PremiumCollection.jpg?v=1793221014",
     "limit": null,
     "seen_count": 7,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pre-Orders",
+    "title": "[SOLD OUT] Pokemon TCG: Mega Rayquaza ex Premium Tournament Collection (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
+    "price": "$129.99",
+    "timestamp": "2027-01-01T23:41:09.888820+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
