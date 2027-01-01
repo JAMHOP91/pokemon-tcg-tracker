@@ -1,17 +1,5 @@
 [
   {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
-    "price": "$369.99",
-    "timestamp": "2026-12-03T07:11:29.166507+00:00",
-    "priority": true,
-    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-booster-box.png?v=1794712563",
-    "limit": "Maximum 6 per person",
-    "seen_count": 1,
-    "msrp_ratio": 1.08
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG ME03 Perfect Order Booster Box",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
@@ -11995,6 +11983,18 @@
     "timestamp": "2027-01-01T16:10:54.594385+00:00",
     "priority": false,
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/668632_in_1000x1000_a8ac0b0c-5a66-4a41-9bb6-5cbf4a86e575.jpg?v=1797389699",
+    "limit": null,
+    "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Big Potato Collectibles - Pokemon Sealed",
+    "title": "Pokemon TCG: Delta Reign Booster Blister Pack",
+    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-delta-reign-booster-blister-pack",
+    "price": "$15.00",
+    "timestamp": "2027-01-01T17:16:14.585675+00:00",
+    "priority": false,
+    "image": "https://static.wixstatic.com/media/beffc4_3e0d0ce12694413397708ed9a503c7d3~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 1,
     "msrp_ratio": null
