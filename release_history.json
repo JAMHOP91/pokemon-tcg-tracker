@@ -1,17 +1,5 @@
 [
   {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution-Pitch Black Booster Pack",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
-    "price": "$9.95",
-    "timestamp": "2026-12-02T13:07:53.572684+00:00",
-    "priority": false,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Pitch-Black-Booster-Wrap-Mega-Darkrai_EN-560x1024.jpg?v=1784445114",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": null
-  },
-  {
     "site": "Toy Time - Pokemon TCG",
     "title": "Topps Flagship Premier League 2026/2027 Eco Pack",
     "url": "https://toytime.co.nz/products/topps-flagship-premier-league-2026-2027-eco-pack",
@@ -11997,6 +11985,18 @@
     "image": "http://www.playx.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1798599999",
     "limit": "Limit 2 per Customer",
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Phantasmal Flames Enhanced 2-Pack Blister (Raikou)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou",
+    "price": "$42.00",
+    "timestamp": "2027-01-01T00:10:51.432966+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/pokemon-tcg-phantasmal-flames-enhanced-2-pack-blister-raikou.jpg?v=1795916239",
+    "limit": null,
+    "seen_count": 3,
     "msrp_ratio": null
   }
 ]
