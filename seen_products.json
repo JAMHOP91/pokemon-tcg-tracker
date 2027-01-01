@@ -505,9 +505,9 @@
       "https://hobbymaster.co.nz/products/product/47438",
       "https://hobbymaster.co.nz/products/product/47431"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-01T23:41:09.888820+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -819,9 +819,9 @@
     "seen_ids": [
       "15629763248361",
       "15629758464233",
-      "15640413700329",
       "15629769933033",
-      "15629778616553"
+      "15629778616553",
+      "15640413700329"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -875,6 +875,7 @@
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-pok\u00e9mon-day-2027-collection-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-case-of-boxes-pre-order",
+      "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-complete-set-of-products-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-box-pre-order",
       "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-booster-bundle-pre-order"
@@ -2642,9 +2643,9 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "8888685723671",
       "9041950081047",
-      "9029914296343"
+      "9029914296343",
+      "8888685723671"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2813,8 +2814,8 @@
   },
   "Game Corner - Pokemon": {
     "seen_ids": [
-      "10618623819860",
       "10564313219156",
+      "10618623819860",
       "8063603605588",
       "10280790261844",
       "10170166575188"
@@ -3293,7 +3294,7 @@
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
       "7050593370184",
-      "7050592714824",
+      "7037120020552",
       "7139898785864",
       "7037120020552",
       "7037120610376"
