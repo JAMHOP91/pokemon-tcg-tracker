@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -507,7 +507,7 @@
     ],
     "zero_streak": 2,
     "warned": false,
-    "first_failure_at": "2027-01-01T09:21:04.184502+00:00",
+    "first_failure_at": null,
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -765,8 +765,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 8,
     "warned": false,
@@ -2452,7 +2452,10 @@
       "9266891882694",
       "9267015024838",
       "9266858164422",
-      "9326731329734",
+      "9326736146630",
+      "9326712193222",
+      "9317902450886",
+      "9266866847942",
       "9326859813062",
       "9326846574790",
       "8931072311494"
@@ -2512,8 +2515,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 8,
     "warned": false,
@@ -2642,8 +2645,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 8,
     "warned": false,
@@ -3293,6 +3296,7 @@
   "Goblin Games NZ - Pokemon TCG": {
     "seen_ids": [
       "7050593370184",
+      "7037120020552",
       "7050592714824",
       "7037120610376",
       "7037120020552",
