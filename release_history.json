@@ -1,29 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Blister Booster Pack",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
-    "price": "$15.00",
-    "timestamp": "2026-12-02T22:11:21.856887+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_7022311f8cad4a2dad2d385cf557b316~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Otakumart - Pokemon TCG",
-    "title": "Delta Reign Booster Pack | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/delta-reign-booster-pack-pokemon-tcg",
-    "price": "$10.00",
-    "timestamp": "2026-12-02T23:16:05.828908+00:00",
-    "priority": false,
-    "image": "http://otakumart.co.nz/cdn/shop/files/10-10446-120-Delta-Reign-Boosters-8.jpg?v=1787291471",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": 1.05
-  },
-  {
     "site": "Cardtopia NZ",
     "title": "Pokemon 151 Booster Pack",
     "url": "https://www.cardtopia.co.nz/products/pokemon-151-booster-pack",
@@ -11997,6 +11973,30 @@
     "image": "https://static.wixstatic.com/media/6f86e7_5e932841682648a493e0d8a0791cae14~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.00",
+    "timestamp": "2027-01-01T07:10:59.026479+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
+    "limit": null,
+    "seen_count": 17,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Ceruledge (Pokemon Day 2024) (Cosmos Holo) (040/091) - Miscellaneous Cards & Products",
+    "url": "https://redlinetrading.co.nz/products/ceruledge-pokemon-day-2024-cosmos-holo-040-091-miscellaneous-cards-products",
+    "price": "$8.00",
+    "timestamp": "2027-01-01T07:10:59.026479+00:00",
+    "priority": false,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/img20261129_10115697.jpg?v=1795905554",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
