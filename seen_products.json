@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -453,6 +453,7 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
+      "8693048377540",
       "8584002666692",
       "8693048377540",
       "8479841648836"
@@ -696,6 +697,9 @@
       "9951353372911",
       "9951353635055",
       "9951353700591",
+      "9906036736239",
+      "9951353471215",
+      "9906036834543",
       "9906036900079",
       "9906036736239",
       "9951353471215"
@@ -2353,6 +2357,7 @@
   },
   "Card Masters - Pre-Orders": {
     "seen_ids": [
+      "15533436666019",
       "15533419954339",
       "15533436666019",
       "15533410287779",
@@ -2425,8 +2430,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672253120558",
-      "7672252792878"
+      "7672252792878",
+      "7672253120558"
     ],
     "zero_streak": 6,
     "warned": false,
@@ -3068,6 +3073,7 @@
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
       "9135377121534",
+      "9173828796670",
       "9381118279934",
       "9190592971006",
       "9173828796670",
