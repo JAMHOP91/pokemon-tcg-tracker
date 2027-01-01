@@ -1,29 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG ME03 Perfect Order Booster Box",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-mega-evolution-perfect-order-booster-box-preorder-ship-on-march-27-2026",
-    "price": "$300.00",
-    "timestamp": "2026-12-03T07:46:36.836655+00:00",
-    "priority": false,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Base_Mega_Evolution_Perfect_Order_Booster_Box.jpg?v=1772363677",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Cardtopia NZ",
-    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
-    "price": "$360.00",
-    "timestamp": "2026-12-03T11:40:57.272030+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": 1.05
-  },
-  {
     "site": "Cardtopia NZ",
     "title": "Pokemon Terastal Gathering  booster pack",
     "url": "https://www.cardtopia.co.nz/products/pokemon-terastal-gathering-winner-takes-all",
@@ -11997,6 +11973,30 @@
     "image": "https://static.wixstatic.com/media/beffc4_3e0d0ce12694413397708ed9a503c7d3~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pokemon TCG Mega Evolutions 7 Flowing Fists Three Booster Blister Pre-Order (Pick up only, Limit 1)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-mega-evolutions-7-flowing-fists-three-booster-blister-pre-order-pick-up-only-limit-1",
+    "price": "$35.00",
+    "timestamp": "2027-01-01T19:21:57.300686+00:00",
+    "priority": true,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/ffbl.jpg?v=1798267674",
+    "limit": null,
+    "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
+    "price": "$40.00",
+    "timestamp": "2027-01-01T19:21:57.300686+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
