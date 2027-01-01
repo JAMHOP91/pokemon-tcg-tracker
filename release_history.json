@@ -1,17 +1,5 @@
 [
   {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Pokemon TCG Delta Reign Booster Box",
-    "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box-pre-order-copy",
-    "price": "$375.00",
-    "timestamp": "2026-12-02T21:35:13.093071+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/images_1_83b2d140-e02d-46a3-8df2-137eaf016a47.jpg?v=1792032128",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": 1.09
-  },
-  {
     "site": "Big Potato Collectibles - Pokemon Sealed",
     "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Blister Booster Pack",
     "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-mega-evolutions-chaos-rising-blister-booster-pack",
@@ -11995,6 +11983,18 @@
     "timestamp": "2027-01-01T01:50:42.213639+00:00",
     "priority": true,
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/718674_in_1000x1000_8f860779-a020-43ec-a349-2865e8b4a59a.jpg?v=1793996587",
+    "limit": null,
+    "seen_count": 5,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Magic Red Dragon - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box PRE ORDER",
+    "url": "https://www.magicreddragon.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
+    "price": "$139.00",
+    "timestamp": "2027-01-01T04:40:50.848160+00:00",
+    "priority": true,
+    "image": "https://static.wixstatic.com/media/6f86e7_5e932841682648a493e0d8a0791cae14~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
     "limit": null,
     "seen_count": 5,
     "msrp_ratio": null
