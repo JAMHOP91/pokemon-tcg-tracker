@@ -1,29 +1,5 @@
 [
   {
-    "site": "Cardtopia NZ",
-    "title": "Pokemon Pitch Black Sleeved Booster Pack",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-pitch-black-sleeved-booster-pack",
-    "price": "$11.00",
-    "timestamp": "2026-12-02T20:11:48.634515+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon_Pitch_Black_Sleeved_Booster_Pack__94314.jpg?v=1784706793",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Mienfoo 052/086 (SV: White Flare)  - Reverse Holofoil",
-    "url": "https://cardbot.co.nz/products/mienfoo-052-086-sv-white-flare-reverse-holofoil",
-    "price": "$1.00",
-    "timestamp": "2026-12-02T21:21:42.113132+00:00",
-    "priority": false,
-    "image": "http://cardbot.co.nz/cdn/shop/files/1774640514157_large_3a53aa17-0a11-415c-9776-9c9b77fd4f88.webp?v=1796246149",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Toy Time - Pokemon TCG",
     "title": "Pokemon TCG Delta Reign Booster Box",
     "url": "https://toytime.co.nz/products/pokemon-tcg-delta-reign-elite-trainer-box-pre-order-copy",
@@ -11997,6 +11973,30 @@
     "image": "http://otakumart.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795128079",
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: Mega Evolution\u2014 Ascended Heroes Elite Trainer Box",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+    "price": "$114.99",
+    "timestamp": "2027-01-01T01:50:42.213639+00:00",
+    "priority": true,
+    "image": "http://popstop.co.nz/cdn/shop/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976_grande.jpg?v=1771530454",
+    "limit": null,
+    "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Redline Trading - English Pokemon TCG",
+    "title": "Pok\u00e9mon TCG: 30th Celebration ex Tin (Sylveon ex)",
+    "url": "https://redlinetrading.co.nz/products/pokemon-tcg-30th-celebration-tin-sylveon-ex",
+    "price": "$125.00",
+    "timestamp": "2027-01-01T01:50:42.213639+00:00",
+    "priority": true,
+    "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/718674_in_1000x1000_8f860779-a020-43ec-a349-2865e8b4a59a.jpg?v=1793996587",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
