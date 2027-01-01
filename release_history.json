@@ -1,41 +1,5 @@
 [
   {
-    "site": "Big Potato Collectibles - Pokemon Sealed",
-    "title": "Pokemon TCG: Scarlet & Violet Surging Sparks Booster Pack",
-    "url": "https://www.bigpotato.co.nz/product-page/pokemon-tcg-scarlet-violet-surging-sparks-booster-pack",
-    "price": "$22.00",
-    "timestamp": "2026-12-03T01:11:17.666168+00:00",
-    "priority": false,
-    "image": "https://static.wixstatic.com/media/beffc4_29486715f0e14063aae908c67227b833~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "MetaLife - Pokemon TCG",
-    "title": "Pokemon TCG - 30th Celebration Ultra Premium Day/Night Collection",
-    "url": "https://www.metalife.co.nz/products/pokemon-tcg-30th-celebration-ultra-premium-day-night-collection",
-    "price": "$748.00",
-    "timestamp": "2026-12-03T01:16:39.268405+00:00",
-    "priority": true,
-    "image": "http://www.metalife.co.nz/cdn/shop/files/pokemon-30th-premium-10-10448-120-original.jpg?v=1791851955",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Masters - Pre-Orders",
-    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
-    "price": "$40.00",
-    "timestamp": "2026-12-03T04:11:13.297342+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Masters - Pre-Orders",
     "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Bundle",
     "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
@@ -11997,6 +11961,42 @@
     "image": "http://getthosecards.co.nz/cdn/shop/files/630699_in_1000x1000_27d3a7ad-774b-4b42-80e5-6e77300003cb.jpg?v=1796777840",
     "limit": null,
     "seen_count": 14,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.00",
+    "timestamp": "2027-01-01T15:34:52.092441+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Three-Booster-Blister_EN_5641e8ca-c0f4-4a75-8e6e-e875aa916338_1200x1102.jpg?v=1795135457",
+    "limit": null,
+    "seen_count": 18,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$350.00",
+    "timestamp": "2027-01-01T15:34:52.092441+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
+    "limit": null,
+    "seen_count": 12,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Animal Kingdoms - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Delta Reign Three-Booster Blister",
+    "url": "https://animalkingdoms.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-three-booster-blister",
+    "price": "$38.00",
+    "timestamp": "2027-01-01T15:34:52.092441+00:00",
+    "priority": true,
+    "image": "http://animalkingdoms.co.nz/cdn/shop/files/DeltaReignThree-BoosterBlister.jpg?v=1793950927",
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
