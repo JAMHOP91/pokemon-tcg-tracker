@@ -1,9 +1,9 @@
 {
   "JB Hi-Fi NZ": {
     "seen_ids": [
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
       "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister"
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-blister",
+      "https://www.jbhifi.co.nz/products/pokemon-tcg-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -19,8 +19,8 @@
   },
   "Cool Shit - Pokemon": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order",
-      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE"
+      "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBUNDLE",
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-mega-evolution-pitch-black-booster-pre-order"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -145,6 +145,12 @@
       "8952687788195",
       "7409030103203",
       "15460958896291",
+      "7409030103203",
+      "9136746102947",
+      "9231223128227",
+      "9227332059299",
+      "8952687788195",
+      "15593381888163",
       "9231224963235",
       "8668035317923",
       "9231080751267",
@@ -368,7 +374,7 @@
       "9951353372911",
       "9328351772911",
       "9951353471215",
-      "9951353536751"
+      "9328351772911"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -412,8 +418,8 @@
   },
   "Collect All Day": {
     "seen_ids": [
-      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection",
-      "https://www.collectallday.com/new/flareon-vmax-premium-collection"
+      "https://www.collectallday.com/new/flareon-vmax-premium-collection",
+      "https://www.collectallday.com/new/vaporeon-vmax-premium-collection"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -763,8 +769,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2422,8 +2428,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2508,8 +2514,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15722866082042",
-      "15543634755834"
+      "15543634755834",
+      "15722866082042"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2803,7 +2809,9 @@
       "8063603605588",
       "10170166575188",
       "10618623819860",
-      "10564313219156"
+      "8063603605588",
+      "10280790261844",
+      "10170166575188"
     ],
     "zero_streak": 0,
     "warned": false,
