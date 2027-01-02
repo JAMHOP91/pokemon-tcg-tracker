@@ -505,9 +505,9 @@
       "https://hobbymaster.co.nz/products/product/45463",
       "https://hobbymaster.co.nz/products/product/48259"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-02T05:46:26.548669+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -765,8 +765,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2424,8 +2424,8 @@
   },
   "TCG Culture - Pokemon": {
     "seen_ids": [
-      "7672252792878",
-      "7672253120558"
+      "7672253120558",
+      "7672252792878"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2444,6 +2444,10 @@
   "Toy Time - Pokemon TCG": {
     "seen_ids": [
       "9317902450886",
+      "9326736146630",
+      "9266858164422",
+      "9326846574790",
+      "9326712193222",
       "9210561986758",
       "8931072311494",
       "9266866847942",
@@ -3349,6 +3353,8 @@
     "seen_ids": [
       "15286962225522",
       "15374854095218",
+      "15286962225522",
+      "15375120269682",
       "15286962356594",
       "15426383839602",
       "15173465637234",
