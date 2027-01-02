@@ -1,18 +1,6 @@
 [
   {
     "site": "Card Masters - Pre-Orders",
-    "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Mega Rayquaza ex Premium Tournament Collection",
-    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
-    "price": "$120.00",
-    "timestamp": "2026-12-03T20:52:48.999507+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Card Masters - Pre-Orders",
     "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Three-Booster Blister",
     "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
     "price": "$32.00",
@@ -11997,6 +11985,18 @@
     "image": "http://goblingames.nz/cdn/shop/files/684446.jpg?v=1777926207",
     "limit": null,
     "seen_count": 9,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$350.00",
+    "timestamp": "2027-01-02T00:52:48.162707+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
+    "limit": null,
+    "seen_count": 13,
     "msrp_ratio": null
   }
 ]
