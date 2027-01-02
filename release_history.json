@@ -1,17 +1,5 @@
 [
   {
-    "site": "GetThoseMons - Sealed Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
-    "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
-    "price": "$15.99",
-    "timestamp": "2026-12-04T19:05:31.497078+00:00",
-    "priority": true,
-    "image": "http://getthosecards.co.nz/cdn/shop/files/AscendedHeroes_BoosterPack_8ed9bca8-9882-4d72-86b6-3119b3c6604a.webp?v=1794434962",
-    "limit": null,
-    "seen_count": 3,
-    "msrp_ratio": null
-  },
-  {
     "site": "Cool Shit - Pokemon",
     "title": "View Pokemon TCG ME2.5 Ascended Heroes Focused Fighters Premium Collection (SEALED CASE OF 6) PRE-ORDER",
     "url": "https://www.coolshit.co.nz/product/copy-of-pokemon-tcg-me25-ascended-heroes-focused-fighters-premium-collection",
@@ -11997,6 +11985,18 @@
     "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
     "limit": null,
     "seen_count": 8,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$350.00",
+    "timestamp": "2027-01-02T16:40:42.575282+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
+    "limit": null,
+    "seen_count": 15,
     "msrp_ratio": null
   }
 ]
