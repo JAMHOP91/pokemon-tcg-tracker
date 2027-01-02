@@ -1,17 +1,5 @@
 [
   {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Flowing Fists Booster Box | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
-    "price": "$330.00",
-    "timestamp": "2026-12-04T13:40:56.031727+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Masters - Pre-Orders",
     "title": "[SOLD OUT] PRE ORDER - Pok\u00e9mon TCG: Valentine\u2019s Box",
     "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-valentine-s-box",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_TCG_Mega_Forces_Tin.jpg?v=1797239097",
     "limit": null,
     "seen_count": 6,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolution - Flowing Fists Three Booster Blister (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-three-booster-blister",
+    "price": "$32.99",
+    "timestamp": "2027-01-02T15:01:06.366233+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/488387-Product-0-I-639307271408223130.jpg?v=1798013592",
+    "limit": null,
+    "seen_count": 5,
     "msrp_ratio": null
   }
 ]
