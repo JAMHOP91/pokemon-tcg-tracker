@@ -1,17 +1,5 @@
 [
   {
-    "site": "Game Corner - Pokemon",
-    "title": "Pokemon TCG ME06 Delta Reign Booster Box",
-    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
-    "price": "$360.00",
-    "timestamp": "2026-12-04T04:51:48.226317+00:00",
-    "priority": false,
-    "image": "http://gamecorner.co.nz/cdn/shop/files/10-10446-120-Delta-Reign-Boosters-2.jpg?v=1787573121",
-    "limit": null,
-    "seen_count": 4,
-    "msrp_ratio": 1.05
-  },
-  {
     "site": "Cardtopia NZ",
     "title": "Pokemon Terastal Gathering  booster pack",
     "url": "https://www.cardtopia.co.nz/products/pokemon-terastal-gathering-winner-takes-all",
@@ -11997,6 +11985,18 @@
     "image": "http://collectorsguild.co.nz/cdn/shop/files/pad.jpg?v=1798518177",
     "limit": null,
     "seen_count": 1,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Hobby Master - Pokemon",
+    "title": "CHAOS RISING - MEGA ZYGARDE EX PREMIUM COLLECTION",
+    "url": "https://hobbymaster.co.nz/products/product/46976",
+    "price": "$150.00 $200.00",
+    "timestamp": "2027-01-02T10:41:03.734251+00:00",
+    "priority": false,
+    "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
