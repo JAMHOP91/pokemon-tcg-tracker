@@ -1,29 +1,5 @@
 [
   {
-    "site": "Cardtopia NZ",
-    "title": "Pokemon Terastal Gathering  booster pack",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-terastal-gathering-winner-takes-all",
-    "price": "$23.99",
-    "timestamp": "2026-12-04T05:11:30.749527+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Mega Forces Tin (Assorted) | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/mega-forces-tin-assorted-pokemon-tcg",
-    "price": "$55.00",
-    "timestamp": "2026-12-04T05:11:30.749527+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Cool Shit - Pokemon",
     "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (PRE-ORDER)",
     "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
@@ -11997,6 +11973,30 @@
     "image": "https://hobbymaster.co.nz/asset/images/hobbymaster_logo_tall3.jpg",
     "limit": null,
     "seen_count": 2,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Card Masters - Pre-Orders",
+    "title": "PRE ORDER - Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster Box",
+    "url": "https://cardmasters.co.nz/products/pre-order-pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$350.00",
+    "timestamp": "2027-01-02T11:51:14.020159+00:00",
+    "priority": true,
+    "image": "https://cardmasters.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN_1200x1633.jpg?v=1795134255",
+    "limit": null,
+    "seen_count": 14,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Game Corner - Pokemon",
+    "title": "Pokemon TCG ME07 Flowing Three Booster Bliter Preorder, ship on February 06 2027",
+    "url": "https://gamecorner.co.nz/products/pokemon-tcg-me07-flowing-three-booster-bliter",
+    "price": "$32.00",
+    "timestamp": "2027-01-02T11:51:14.020159+00:00",
+    "priority": false,
+    "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Three_Booster_Blister.jpg?v=1798287449",
+    "limit": null,
+    "seen_count": 4,
     "msrp_ratio": null
   }
 ]
