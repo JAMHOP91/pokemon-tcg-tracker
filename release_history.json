@@ -1,17 +1,5 @@
 [
   {
-    "site": "Card Bot - English Pokemon TCG",
-    "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
-    "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
-    "price": "$262.00",
-    "timestamp": "2026-12-04T04:18:39.003827+00:00",
-    "priority": true,
-    "image": "http://cardbot.co.nz/cdn/shop/files/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_EN.jpg?v=1795163630",
-    "limit": null,
-    "seen_count": 4,
-    "msrp_ratio": 2.46
-  },
-  {
     "site": "WP Games - Pokemon TCG",
     "title": "Pokemon TCG: Mega Evolution - Delta Reign Sleeved Blister Booster Pack",
     "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack",
@@ -11997,6 +11985,18 @@
     "image": null,
     "limit": null,
     "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pokemon 151 Booster Pack",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-151-booster-pack",
+    "price": "$54.99",
+    "timestamp": "2027-01-02T09:50:54.425088+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
+    "limit": null,
+    "seen_count": 10,
     "msrp_ratio": null
   }
 ]
