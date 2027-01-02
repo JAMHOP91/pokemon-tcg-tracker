@@ -482,6 +482,9 @@
   "Hobby Master - Pokemon": {
     "seen_ids": [
       "https://hobbymaster.co.nz/products/product/48259",
+      "https://hobbymaster.co.nz/products/product/46971",
+      "https://hobbymaster.co.nz/products/product/47974",
+      "https://hobbymaster.co.nz/products/product/47972",
       "https://hobbymaster.co.nz/products/product/46975",
       "https://hobbymaster.co.nz/products/product/46971",
       "https://hobbymaster.co.nz/products/product/47974",
@@ -686,7 +689,6 @@
   },
   "WP Games - Pre-Orders": {
     "seen_ids": [
-      "9951353209071",
       "9951353700591",
       "9906036736239",
       "9951353635055",
@@ -2508,8 +2510,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2636,8 +2638,8 @@
   },
   "Kidzstuffonline - Pokemon TCG": {
     "seen_ids": [
-      "9041950081047",
-      "8888685723671"
+      "8888685723671",
+      "9041950081047"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3076,8 +3078,8 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9530379600149",
       "9690403602709",
+      "9530379600149",
       "9690402259221"
     ],
     "zero_streak": 0,
