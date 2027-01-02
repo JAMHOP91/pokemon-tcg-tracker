@@ -1,29 +1,5 @@
 [
   {
-    "site": "Otakumart - Pre-Orders",
-    "title": "[SOLD OUT] Mega Forces Tin (Assorted) | Pokemon TCG",
-    "url": "https://otakumart.co.nz/products/mega-forces-tin-assorted-pokemon-tcg",
-    "price": "$55.00",
-    "timestamp": "2026-12-04T01:11:11.759270+00:00",
-    "priority": false,
-    "image": null,
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Toy Time - Pokemon TCG",
-    "title": "Pokemon TCG Perfect Order Single Pack",
-    "url": "https://toytime.co.nz/products/pokemon-tcg-perfect-order-single-pack",
-    "price": "$9.99",
-    "timestamp": "2026-12-04T03:40:53.432576+00:00",
-    "priority": false,
-    "image": "http://toytime.co.nz/cdn/shop/files/2026-06-26140207.jpg?v=1782439750",
-    "limit": null,
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
     "site": "Card Bot - English Pokemon TCG",
     "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
     "url": "https://cardbot.co.nz/products/pokemon-tcg-30th-celebration-elite-trainer-box",
@@ -11997,6 +11973,30 @@
     "image": "https://cdn.shopify.com/s/files/1/0990/5422/3730/files/565604.jpg?v=1795916353",
     "limit": null,
     "seen_count": 3,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists 3-Booster Blister | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-3-booster-blister-pokemon-tcg",
+    "price": "$32.00",
+    "timestamp": "2027-01-02T07:40:48.946311+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Otakumart - Pre-Orders",
+    "title": "[SOLD OUT] Flowing Fists Booster Box | Pokemon TCG",
+    "url": "https://otakumart.co.nz/products/flowing-fists-booster-box-pokemon-tcg",
+    "price": "$300.00",
+    "timestamp": "2027-01-02T07:40:48.946311+00:00",
+    "priority": false,
+    "image": null,
+    "limit": null,
+    "seen_count": 0,
     "msrp_ratio": null
   }
 ]
