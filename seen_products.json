@@ -449,8 +449,8 @@
   },
   "TCG Collector NZ": {
     "seen_ids": [
-      "8584002666692",
       "8693048377540",
+      "8584002666692",
       "8479841648836"
     ],
     "zero_streak": 0,
@@ -503,9 +503,9 @@
       "https://hobbymaster.co.nz/products/product/47438",
       "https://hobbymaster.co.nz/products/product/48258"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-02T10:01:20.423291+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -815,7 +815,7 @@
   },
   "Collectors Guild - Pokemon Pre-Orders": {
     "seen_ids": [
-      "15640413700329",
+      "15629778616553",
       "15629769933033",
       "15629763248361",
       "15629778616553",
@@ -2271,6 +2271,7 @@
     "seen_ids": [
       "15522820915496",
       "15522821046568",
+      "15421342122280",
       "15402635297064",
       "10302410391848",
       "15522499854632",
@@ -3078,8 +3079,8 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
-      "9530379600149",
       "9690402259221",
+      "9530379600149",
       "9690403602709"
     ],
     "zero_streak": 0,
