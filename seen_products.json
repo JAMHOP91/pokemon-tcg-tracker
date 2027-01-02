@@ -143,6 +143,10 @@
       "9231224832163",
       "15460993990819",
       "9227332059299",
+      "9231224832163",
+      "9107945980067",
+      "15460958896291",
+      "7409030103203",
       "8850541740195",
       "15460958896291",
       "9231080751267",
@@ -254,6 +258,9 @@
   },
   "TCG NZ": {
     "seen_ids": [
+      "https://www.tcgnz.co.nz/product-page/pokemon-tcg-team-rocket-tin",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-enhanced-booster-box",
+      "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-checklane-blister",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-evolution-pitch-black-booster-box",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-scarlet-violet-9-journey-together-booster-bundle",
       "https://www.tcgnz.co.nz/product-page/pok\u00e9mon-tcg-mega-heroes-mini-tin",
@@ -505,9 +512,9 @@
       "https://hobbymaster.co.nz/products/product/46975",
       "https://hobbymaster.co.nz/products/product/45463"
     ],
-    "zero_streak": 0,
+    "zero_streak": 1,
     "warned": false,
-    "first_failure_at": null,
+    "first_failure_at": "2027-01-02T00:16:35.372618+00:00",
     "prices": {
       "https://hobbymaster.co.nz/products/product/47223": 430.0,
       "https://hobbymaster.co.nz/products/product/47232": 90.0,
@@ -554,6 +561,7 @@
       "8118257647677",
       "8130015068221",
       "8129992425533",
+      "8130032828477",
       "8130001633341",
       "8118256566333",
       "8129906802749"
@@ -765,8 +773,8 @@
   },
   "Game Corner - Pokemon Pre-Orders": {
     "seen_ids": [
-      "10618588528724",
-      "10618623819860"
+      "10618623819860",
+      "10618588528724"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2716,6 +2724,12 @@
   "Animal Kingdoms - Pokemon TCG": {
     "seen_ids": [
       "10111551209712",
+      "9982539989232",
+      "10171578286320",
+      "15471514386739",
+      "15563214782771",
+      "10171560952048",
+      "10112179831024",
       "15472603496755",
       "15471516385587",
       "15563206132019",
