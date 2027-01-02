@@ -1,17 +1,5 @@
 [
   {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Delta Reign Sleeved Blister Booster Pack",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack",
-    "price": "$9.99",
-    "timestamp": "2026-12-04T04:41:24.553609+00:00",
-    "priority": true,
-    "image": "http://wpgames.co.nz/cdn/shop/files/pokemon-tcg-mega-evolution-delta-reign-sleeved-blister-booster-pack-art-1.png?v=1794122726",
-    "limit": null,
-    "seen_count": 2,
-    "msrp_ratio": 1.05
-  },
-  {
     "site": "Game Corner - Pokemon",
     "title": "Pokemon TCG ME06 Delta Reign Booster Box",
     "url": "https://gamecorner.co.nz/products/pokemon-tcg-me06-delta-reign-booster-box",
@@ -11997,6 +11985,18 @@
     "image": "http://www.cardtopia.co.nz/cdn/shop/files/Pokemon151_BoosterPack2_edited_edited_edited.webp?v=1787540578",
     "limit": null,
     "seen_count": 10,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Collectors Guild - Pokemon Pre-Orders",
+    "title": "Pok\u00e9mon TCG: Pok\u00e9mon Day 2027 Collection (Pick up in-store only, Pre-Order)",
+    "url": "https://collectorsguild.co.nz/products/pokemon-tcg-pokemon-day-2027-collection-pre-order",
+    "price": "$40.00",
+    "timestamp": "2027-01-02T10:10:51.254380+00:00",
+    "priority": false,
+    "image": "http://collectorsguild.co.nz/cdn/shop/files/pad.jpg?v=1798518177",
+    "limit": null,
+    "seen_count": 1,
     "msrp_ratio": null
   }
 ]
