@@ -1,29 +1,5 @@
 [
   {
-    "site": "WP Games - Pokemon TCG",
-    "title": "Pokemon TCG: Mega Evolution - Chaos Rising Booster Box",
-    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolutions-chaos-rising-booster-box",
-    "price": "$359.99",
-    "timestamp": "2026-12-04T18:41:43.006479+00:00",
-    "priority": false,
-    "image": "http://wpgames.co.nz/cdn/shop/files/PokemonTradingCardGame-MegaEvolutionME04-ChaosRising-BoosterBox.png?v=1779326682",
-    "limit": "Maximum 1 per person",
-    "seen_count": 0,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Cardtopia NZ",
-    "title": "Pokemon Ascended Heroes Booster Pack",
-    "url": "https://www.cardtopia.co.nz/products/pokemon-ascended-heroes-booster-pack",
-    "price": "$21.99",
-    "timestamp": "2026-12-04T19:05:31.497078+00:00",
-    "priority": false,
-    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_12.jpg?v=1794797509",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
     "site": "GetThoseMons - Sealed Pokemon TCG",
     "title": "Pok\u00e9mon TCG: Mega Evolution - Ascended Heroes Booster Pack",
     "url": "https://getthosemons.co.nz/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
@@ -11997,6 +11973,30 @@
     "image": "http://goblingames.nz/cdn/shop/files/672398.jpg?v=1776145766",
     "limit": null,
     "seen_count": 16,
+    "msrp_ratio": null
+  },
+  {
+    "site": "Cardtopia NZ",
+    "title": "Pok\u00e9mon TCG \u2013 Delta Reign Booster Box",
+    "url": "https://www.cardtopia.co.nz/products/pokemon-tcg-delta-reign-booster-box",
+    "price": "$360.00",
+    "timestamp": "2027-01-02T16:10:55.187621+00:00",
+    "priority": false,
+    "image": "http://www.cardtopia.co.nz/cdn/shop/files/images_13.jpg?v=1795075210",
+    "limit": null,
+    "seen_count": 7,
+    "msrp_ratio": 1.03
+  },
+  {
+    "site": "Pop Stop - Pokemon TCG",
+    "title": "Pokemon TCG: Mega Evolutions - Chaos Rising Booster",
+    "url": "https://popstop.co.nz/products/pokemon-tcg-mega-evolutions-4-chaos-rising-booster",
+    "price": "$9.99",
+    "timestamp": "2027-01-02T16:10:55.187621+00:00",
+    "priority": false,
+    "image": "http://popstop.co.nz/cdn/shop/files/Pokemon-TCG-Mega-Evolution-Chaos-Rising-Booster-Wrap-Mega-Pyroar_EN-560x1024_grande.jpg?v=1779398996",
+    "limit": null,
+    "seen_count": 8,
     "msrp_ratio": null
   }
 ]
