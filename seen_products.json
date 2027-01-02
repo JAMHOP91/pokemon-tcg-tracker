@@ -2510,8 +2510,8 @@
   },
   "Mr Tofu Card Store - Pokemon TCG": {
     "seen_ids": [
-      "15543634755834",
-      "15722866082042"
+      "15722866082042",
+      "15543634755834"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2573,8 +2573,8 @@
   },
   "Cool Shit - Status Watch": {
     "seen_ids": [
-      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)",
-      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP"
+      "https://www.coolshit.co.nz/product/pok%C3%A9mon-tcg-30th-celebration-tin-pe-order::sold_out::View Pok\u00e9mon TCG: 30th Celebration Tin (Pe-Order) STRICTLY 2PP",
+      "https://www.coolshit.co.nz/product/copy-of-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-day-night::sold_out::View Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pre-Order) SEALED CASE OF 10 (STRICTLY 1PP)"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -2852,6 +2852,41 @@
       "10418916819200",
       "10455514775808",
       "10563361931520",
+      "10563411607808",
+      "10418915836160",
+      "10455520313600",
+      "10418916557056",
+      "10563434283264",
+      "10456093524224",
+      "10418916884736",
+      "10503788200192",
+      "10418915541248",
+      "10449577181440",
+      "10563411443968",
+      "10403030368512",
+      "10418916196608",
+      "10418914984192",
+      "10418915934464",
+      "10360991187200",
+      "10563362029824",
+      "10563434643712",
+      "10456014815488",
+      "10418916458752",
+      "10418917146880",
+      "10563434086656",
+      "10418917343488",
+      "10418915180800",
+      "10455506780416",
+      "10563361865984",
+      "10563433103616",
+      "10563411640576",
+      "10563434119424",
+      "10418917572864",
+      "10418917736704",
+      "10563411378432",
+      "10455514775808",
+      "10418916819200",
+      "10418917900544",
       "10418915442944",
       "10563432743168",
       "10418915836160",
@@ -3052,11 +3087,11 @@
   },
   "Pop Stop - Pokemon TCG": {
     "seen_ids": [
+      "9135377121534",
+      "9190592971006",
       "9173828796670",
       "9233032642814",
-      "9381118279934",
-      "9135377121534",
-      "9190592971006"
+      "9381118279934"
     ],
     "zero_streak": 0,
     "warned": false,
@@ -3086,6 +3121,7 @@
   },
   "GetThoseMons - Sealed Pokemon TCG": {
     "seen_ids": [
+      "9530379600149",
       "9690403602709",
       "9530379600149",
       "9690402259221"
