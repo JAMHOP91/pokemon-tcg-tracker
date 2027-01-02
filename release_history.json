@@ -1,18 +1,6 @@
 [
   {
     "site": "Cool Shit - Pokemon",
-    "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (PRE-ORDER)",
-    "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSETB",
-    "price": "NZ$130.00",
-    "timestamp": "2026-12-04T05:40:48.369050+00:00",
-    "priority": true,
-    "image": "https://assets.bigcartel.com/product_images/435460545/Untitled+design+_2_.png?auto=format&amp;fit=max&amp;h=1200&amp;w=1200",
-    "limit": null,
-    "seen_count": 1,
-    "msrp_ratio": null
-  },
-  {
-    "site": "Cool Shit - Pokemon",
     "title": "View Pok\u00e9mon TCG: Mega Evolution - Flowing Fists Booster (PRE-ORDER)",
     "url": "https://www.coolshit.co.nz/product/FLOWINGFISTSBOOSTERBOX",
     "price": "NZ$360.00",
@@ -11997,6 +11985,18 @@
     "image": "http://gamecorner.co.nz/cdn/shop/files/Pokemon_ME07_Flowing_Fists_Three_Booster_Blister.jpg?v=1798287449",
     "limit": null,
     "seen_count": 4,
+    "msrp_ratio": null
+  },
+  {
+    "site": "WP Games - Pre-Orders",
+    "title": "Pokemon TCG: Mega Evolution - Flowing Fists Booster Box (Pre-order)",
+    "url": "https://wpgames.co.nz/products/pokemon-tcg-mega-evolution-flowing-fists-booster-box",
+    "price": "$339.99",
+    "timestamp": "2027-01-02T13:46:28.644699+00:00",
+    "priority": true,
+    "image": "http://wpgames.co.nz/cdn/shop/files/Pokemon_FlowingFists_01_booster-display.jpg?v=1798026241",
+    "limit": null,
+    "seen_count": 2,
     "msrp_ratio": null
   }
 ]
